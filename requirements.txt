@@ -1,3 +1,6 @@
 pymupdf
 pandas
 matplotlib
+requests
+python-dotenv
+openpyxl
