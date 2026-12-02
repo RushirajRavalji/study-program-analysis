@@ -1,0 +1,688 @@
+Answer- 01
+
+Which new EMI study program could attract the most students?
+Recommendation in brief
+For the faculty Elektrotechnik, Medien und Informatik (EMI) at OTH Amberg-Weiden, I would prioritize a new, application-oriented degree in Cybersecurity / IT Security, followed by a degree in Data Science and Business Analytics and one in Digital Health / Medical Informatics.
+
+The key strategic question is not simply which subject is popular. It is which new program can attract students who would not otherwise choose EMI, while making effective use of the faculty's existing expertise in computer science, artificial intelligence, engineering, media, and applied technology.
+
+The estimates below distinguish between potential annual first-year enrollment at OTH Amberg-Weiden and the size of the wider job market. They are planning estimates, not official forecasts or guaranteed enrollment figures.
+1. Top three suggestions, ranked
+
+
+
+
+
+
+
+
+
+
+Rank 1 — Best overall
+Cybersecurity and Industrial IT Security
+
+Bachelor of Science (B.Sc.)
+
+Best combination of a distinct subject, a clear career proposition, industrial relevance, and existing EMI expertise.
+
+
+
+
+
+
+
+
+
+
+
+
+
+Rank 2
+Data Science and Business Analytics
+
+Bachelor of Science (B.Sc.)
+
+A broad appeal to students interested in AI, data, business, and practical problem-solving, but with greater overlap with existing AI degrees.
+
+
+
+
+
+
+
+
+
+
+
+
+
+Rank 3
+Robotics and Autonomous Systems
+
+Bachelor of Engineering (B.Eng.)
+
+A tangible, project-based engineering program that could attract students interested in robots, autonomous vehicles, and intelligent machines.
+
+
+
+The ranking is based on the combination of likely student interest, distinctiveness from the existing EMI portfolio, career opportunities, and the ability to reuse existing faculty resources. It is not a measured ranking of actual student preferences.
+2. Analysis of each suggestion
+Rank 1 — Cybersecurity and Industrial IT Security
+a. Name and degree
+
+Bachelor of Science (B.Sc.), proposed title: Cybersecurity and Industrial IT Security (Cybersecurity und industrielle IT-Sicherheit).
+
+The degree should focus on practical IT security, industrial networks, embedded systems, and the protection of critical infrastructure, rather than only general computer science.
+
+b. Why it could attract many students
+- Cybersecurity has a clear and understandable purpose: protecting people, companies, and infrastructure from digital attacks.
+- Students can see a direct connection between what they learn and real-world problems.
+- The program could appeal to both traditional computer science applicants and engineering-oriented students interested in industrial systems.
+- Cybersecurity offers a strong career narrative, including opportunities in penetration testing, security operations, incident response, and security consulting.
+- It would give EMI a distinctive identity beyond its existing AI and general computer science programs.
+The opportunity is particularly strong because the proposed degree would combine cybersecurity with the faculty's existing industrial and engineering focus. It would be more distinctive than simply adding another general computer science program.
+
+c. Estimated annual first-year enrollment at OTH Amberg-Weiden
+
+Planning estimate: 30–45 new students per year after the program has become established.
+
+This is an estimate, not a published forecast. A new program would need to demonstrate that it attracts students who would not otherwise enroll in an existing EMI program.
+
+For comparison, a published profile of the existing Industrie-4.0-Informatik degree reports 24 first-year students per year. This suggests that a cohort in the range of several dozen students is plausible for an established EMI program, but it does not prove that a new cybersecurity degree would achieve the same result. 
+HeyStudium
+
+
+d. How many universities already offer similar programs?
+- Bavaria: At least one public university of applied sciences offers a dedicated bachelor's program in Cyber Security: the Technische Hochschule Deggendorf. 
+  THD
+- Germany: A study-program directory lists 90 cybersecurity programs at 57 universities for the 2026/27 academic year. This includes different degree levels and study formats, not just public bachelor's programs. 
+  mygermanuniversity.com
+These figures indicate that cybersecurity is an established field, but they do not represent a complete official count of all similar programs. A more precise count would require defining the scope and checking the official German higher-education database.
+
+e. Job-market demand
+
+The demand for cybersecurity skills is substantial.
+
+The Institut der deutschen Wirtschaft (IW) analyzed online job advertisements in Germany and found:
+- 203,324 advertisements with cybersecurity-related requirements in 2024.
+- The number rose from 116,696 in 2019 to 250,832 in 2022, before declining in the following years.
+- Cybersecurity-related advertisements represented 1.59% of all advertisements in 2024.
+- In December 2024, approximately three out of ten vacancies in a relevant IT occupational group had no suitably qualified unemployed candidate available.
+These are measures of job advertisements and labor-market shortages, not the number of unique cybersecurity jobs or graduates needed each year. Nevertheless, they show that cybersecurity is a significant and persistent hiring need. 
+Institut der deutschen Wirtschaft (IW)+1
+
+
+f. Existing EMI courses and strengths it could reuse
+
+The program could reuse existing modules and expertise in:
+- Computer networks, operating systems, programming, and software engineering.
+- Information security, network security, and penetration testing.
+- Industrial communication technology and embedded systems.
+- Cyber-physical systems and real-time operating systems.
+- Cryptology, coding theory, and industrial automation.
+These subjects already appear in the Industrie-4.0-Informatik curriculum. 
+Aufbau
+
+
+The faculty could build on its existing laboratories, industrial partnerships, and applied engineering approach. The main new investment would be in specialized cybersecurity teaching, security laboratories, and industry-oriented practical projects.
+
+g. Sources for numbers
+- 30–45 first-year students: no source; my planning estimate.
+- 24 first-year students in the existing comparator program: 
+  HeyStudium
+- At least one similar Bavarian bachelor's program: 
+  THD
+- 90 programs at 57 German universities: 
+  mygermanuniversity.com
+- 203,324 advertisements, 116,696 advertisements, 250,832 advertisements, 1.59%, and three out of ten vacancies: 
+  Institut der deutschen Wirtschaft (IW)
+Rank 2 — Data Science and Business Analytics
+a. Name and degree
+
+Bachelor of Science (B.Sc.), proposed title: Data Science and Business Analytics (Data Science und Business Analytics).
+
+The degree would teach students how to collect, analyze, and interpret data and use it to support decisions in business, industry, and public services.
+
+b. Why it could attract many students
+- Data is a visible part of modern life, and students increasingly encounter it through AI, digital products, and business applications.
+- The program would be attractive to students who want to work with technology but are less interested in traditional electrical engineering.
+- A combination of mathematics, programming, statistics, visualization, and business applications could appeal to a broad applicant pool.
+- The program could offer a clear alternative to a general AI degree by focusing on practical data analysis and decision-making.
+The principal disadvantage is overlap. EMI already offers Künstliche Intelligenz and KI international, and a Data Science degree would need a clear distinction from those programs.
+
+c. Estimated annual first-year enrollment at OTH Amberg-Weiden
+
+Planning estimate: 25–40 new students per year after the program has become established.
+
+This is a planning estimate, not a published forecast. It assumes that the program can attract students interested in data analysis and business applications who would not otherwise choose the existing AI programs.
+
+d. How many universities already offer similar programs?
+- Bavaria: A study-program directory lists 24 Data Science programs at 14 universities. This includes bachelor's and master's programs and a broader range of titles than the proposed degree. 
+  StudySmarter
+- Germany: Another study-program directory lists 170 Data Science programs at 105 universities. The directory includes different degree levels and study formats. 
+  univillage.de
+The figures show that Data Science is already a competitive field. This is a disadvantage compared with Cybersecurity, where the proposed industrial-security focus could offer a more distinctive identity.
+
+e. Job-market demand
+
+Data Science is relevant to many industries, including manufacturing, finance, consulting, logistics, and healthcare.
+
+A current job-market source reports 2,016 Data Scientist postings in Germany over a recent 90-day period, averaging 150 postings per week. It also reports that 34% of the postings offered remote or hybrid work. 
+Get U Hired
+
+
+These figures are based on a specific job-posting collection and should not be treated as a complete count of all Data Science vacancies. They also include roles that may require professional experience or a master's degree.
+
+f. Existing EMI courses and strengths it could reuse
+
+The program could reuse:
+- Data Analytics and Computer Vision from the AI and industrial informatics areas.
+- Mathematics, statistics, programming, and algorithms.
+- Database systems and software engineering.
+- AI methods, including machine learning and computer vision.
+- Existing industrial projects and applied research partnerships.
+The faculty already has strong AI expertise and a practical engineering orientation. This makes Data Science a relatively efficient program to develop.
+
+g. Sources for numbers
+- 25–40 first-year students: no source; my planning estimate.
+- 24 programs at 14 universities in Bavaria: 
+  StudySmarter
+- 170 programs at 105 universities in Germany: 
+  univillage.de
+- 2,016 job postings, 150 per week, and 34% remote or hybrid: 
+  Get U Hired
+Rank 3 — Robotics and Autonomous Systems
+a. Name and degree
+
+Bachelor of Engineering (B.Eng.), proposed title: Robotics and Autonomous Systems (Robotik und autonome Systeme).
+
+The degree would combine robotics, embedded systems, control engineering, AI, computer vision, and industrial automation.
+
+b. Why it could attract many students
+- Robotics is highly visible and easy for prospective students to understand.
+- The program would appeal to students interested in building physical systems rather than working exclusively with software.
+- Autonomous systems are relevant to manufacturing, logistics, transportation, and intelligent machines.
+- Practical projects, such as building and programming robots, could be attractive to applicants who prefer hands-on learning.
+The major risk is that EMI already has a strong industrial informatics program. The new degree would need a clearly different curriculum, emphasizing robotics, control, and autonomous systems rather than general industrial software.
+
+c. Estimated annual first-year enrollment at OTH Amberg-Weiden
+
+Planning estimate: 20–35 new students per year after the program has become established.
+
+This is a planning estimate, not a published forecast. It assumes that the degree attracts a separate group of applicants interested in robotics and autonomous machines.
+
+d. How many universities already offer similar programs?
+- Bavaria: At least two public universities of applied sciences offer related bachelor's programs: the Technische Hochschule Würzburg-Schweinfurt and the Technische Hochschule Deggendorf. The exact count depends on whether related mechatronics and automation programs are included. 
+  Global Admissions
+- Germany: A study-program directory lists 28 robotics programs at 20 universities, including 11 bachelor's programs. This is a directory count, not a complete official census. 
+  Global Admissions
+The field is less broadly established than Data Science, but the overlap with existing industrial informatics and mechatronics programs would need to be considered carefully.
+
+e. Job-market demand
+
+Robotics and autonomous systems are part of Germany's broader engineering and industrial automation labor market.
+
+The official German government portal reports that more than 76,000 engineering vacancies remained unfilled in Germany in 2025. 
+Make It In Germany
+
+
+This figure covers the engineering sector as a whole, not robotics alone. It indicates a large employment market for engineering graduates, but it should not be interpreted as a robotics-specific vacancy count.
+
+f. Existing EMI courses and strengths it could reuse
+
+The program could reuse:
+- Cyber-physical systems and embedded systems.
+- Industrial communication technology and automation.
+- AI, data analytics, and computer vision.
+- Real-time operating systems and control engineering.
+- Existing practical projects in industrial informatics.
+The current Industrie-4.0-Informatik curriculum already covers many of these subjects. 
+Aufbau
+
+
+This is both an advantage and a disadvantage: the faculty has the necessary expertise, but a new robotics degree would need to avoid duplicating too much of the existing curriculum.
+
+g. Sources for numbers
+- 20–35 first-year students: no source; my planning estimate.
+- At least two related Bavarian bachelor's programs: 
+  Global Admissions
+- 28 programs at 20 universities, including 11 bachelor's programs: 
+  Global Admissions
+- More than 76,000 engineering vacancies in Germany in 2025: 
+  Make It In Germany
+3. Confidence in the ranking
+Confidence: Medium.
+
+I am confident that Cybersecurity and Industrial IT Security is the strongest strategic choice for EMI. It combines a clear career proposition, a substantial labor-market need, and a distinctive industrial focus that fits the faculty's existing strengths.
+
+However, I would not claim that it will definitely attract the most students. The main uncertainties are:
+- The actual preferences of prospective students in the region.
+- The extent to which a new cybersecurity degree would attract students who would otherwise choose an existing EMI program.
+- The number of applicants who would prefer a dedicated cybersecurity degree over a general computer science or AI degree.
+- The actual enrollment potential of a new program, which cannot be inferred reliably from labor-market demand alone.
+The enrollment estimates are therefore indicative planning ranges, not statistical forecasts.
+Final recommendation
+If EMI can start only one new program, I recommend Cybersecurity and Industrial IT Security (B.Sc.).
+
+The program should be positioned as a practical, engineering-oriented cybersecurity degree with a focus on industrial systems and critical infrastructure. This would give EMI a clear new subject area, reuse much of its existing expertise, and create a strong connection between the degree and the employment opportunities available to graduates.
+
+Before making the final decision, the faculty should conduct a prospective-student survey and obtain feedback from regional employers. These would provide the most useful evidence for testing whether the proposed program can attract a sufficiently large new applicant pool.
+
+Answer - 02
+
+Recommendation for EMI: Which new degree could attract the most students?
+The strongest opportunity is a new, clearly defined bachelor's degree in cybersecurity (IT security). My recommendation is to position it as a practical, industry-oriented program that combines software security, networks, industrial systems and digital forensics.
+
+The important distinction is that EMI already offers Artificial Intelligence, Industrial 4.0 Informatics and Electrical and Information Engineering. A new degree should therefore offer students a compelling reason to choose EMI rather than simply adding another general computer science program.
+
+I rank the options below by their potential to attract new students, their fit with EMI's existing expertise, and their differentiation from competing programs.
+
+A note on the estimates: Actual enrollment in a new program cannot be reliably predicted from job-market demand alone. The student numbers below are planning estimates, not official forecasts. I distinguish between verified statistics, estimates and information for which I could not find a reliable source.
+1. Top three suggestions, ranked
+
+
+
+
+
+
+
+
+
+
+Rank 1
+Cybersecurity & IT Security
+
+Bachelor of Science (B.Sc.)
+
+The strongest combination of a recognizable career-oriented subject, an identifiable skills gap and an opportunity to build on EMI's existing computer science and engineering expertise.
+
+
+
+
+
+
+
+
+
+
+
+
+
+Rank 2
+Industrial Data Science & Analytics
+
+Bachelor of Science (B.Sc.)
+
+A practical data science degree that connects AI, industrial applications and engineering. It could attract students who want to work with data without studying a general AI program.
+
+
+
+
+
+
+
+
+
+
+
+
+
+Rank 3
+Embedded Systems & Intelligent Robotics
+
+Bachelor of Engineering (B.Eng.)
+
+A hands-on degree combining electronics, programming, robotics and intelligent devices. It could appeal to students who prefer building physical technology to studying software alone.
+
+
+
+The ranking is a strategic recommendation, not a statistically proven forecast. The strongest direct evidence for the first choice is that cybersecurity is a distinct, well-established field of study and that IT security skills remain in demand. The second and third choices offer a good fit with EMI but have more overlap with the faculty's existing degrees.
+2. Detailed evaluation of each suggestion
+Rank 1 — Cybersecurity & IT Security
+Proposed degree: Bachelor of Science (B.Sc.)
+
+a. Name and degree
+
+Cybersecurity & IT Security (German: IT-Sicherheit und Cybersicherheit).
+
+The degree should focus on secure software, networks, cloud infrastructure, industrial cybersecurity and digital forensics. It should not be a general computer science program with only a few security electives.
+
+b. Why it could attract many students
+- Cybersecurity has a clear career identity. Prospective students can understand what the degree prepares them to do: protect networks, software, devices and organizations from cyberattacks.
+- It has strong relevance across industries. Students are not limited to working in a software company; industrial firms, public administration, financial services and healthcare all need secure IT.
+- It provides a distinctive alternative to AI. A student interested in technology but less interested in machine learning or mathematical AI can choose a security-focused degree.
+- It is suitable for practical, project-based teaching, which is an important strength of a university of applied sciences.
+The field is also sufficiently established to have a substantial higher-education market. A German study-program directory lists cybersecurity and IT security offerings across universities and universities of applied sciences. 
+myStipendium+1
+
+
+c. Estimated first-year students at OTH Amberg-Weiden
+Scenario	Estimated new students per year
+Conservative	20–25
+Base case	30–40
+Strong launch	45–55
+
+These are my estimates, not official enrollment forecasts. I would use approximately 30–40 students per year as the initial planning target.
+
+The estimate assumes a clearly differentiated program, a successful school-recruitment campaign and a curriculum that can reuse existing EMI teaching capacity.
+
+d. How many universities already offer similar programs?
+
+The available directory figures are not fully consistent because they count different combinations of study programs, degrees and institutions.
+Geography	Similar programs
+Bavaria	No source for a complete, verified count
+Germany	54 study programs listed in one directory; 24 bachelor's programs according to another listing
+
+The German count is not a count of universities: one institution may offer more than one program. The directory figures are useful for understanding competition, but they should not be treated as an official national census. 
+myStipendium+1
+
+
+e. Job-market demand
+
+The strongest available quantitative evidence is the German IT labor market.
+
+Bitkom's 2025 study estimated that approximately 109,000 IT professionals were missing in Germany. The survey also found that 85% of companies reported a shortage of IT professionals and 79% expected the shortage to worsen. These are figures for the overall IT workforce, not cybersecurity graduates alone. 
+Bitkom Research+1
+
+
+The Bundesagentur für Arbeit reported that the average number of advertised IKT positions in its records was approximately 13,000 in 2025. It also noted that the number of advertised positions had declined compared with the previous year. This is a useful qualification: the sector has long-term demand, but it is not immune to economic cycles. 
+statistik.arbeitsagentur.de+1
+
+
+f. Existing EMI courses and strengths it could reuse
+
+EMI already has a strong technical foundation for cybersecurity:
+- Elektro- und Informationstechnik offers information and communication technology, cyber-physical systems and embedded systems.
+- Industrie-4.0-Informatik covers industrial networking, cyber-physical systems, data analytics and information security.
+- Künstliche Intelligenz provides programming, algorithms, data engineering and computer science foundations.
+- IT und Automation offers a natural connection to industrial security and secure automation.
+The existing industrial networking and information security content in Industrie-4.0-Informatik is especially relevant. 
+oth-aw.de+2
+
+
+This program could therefore be developed as a focused specialization with a strong practical component, rather than requiring the faculty to establish an entirely new technical discipline.
+
+g. Sources for numbers
+- Student estimates: no source; my planning estimates.
+- German study-program count: myStipendium and Univillage directory listings. 
+  myStipendium+1
+- IT workforce shortage and employer survey: Bitkom's 2025 study. 
+  Bitkom Research+1
+- Advertised IKT positions: Bundesagentur für Arbeit. 
+  statistik.arbeitsagentur.de+1
+Rank 2 — Industrial Data Science & Analytics
+Proposed degree: Bachelor of Science (B.Sc.)
+
+a. Name and degree
+
+Industrial Data Science & Analytics (German: Industrielle Datenwissenschaft und Datenanalyse).
+
+This should be an applied data science program with a clear focus on industrial data, predictive maintenance, optimization, sensor data and data-driven decision-making.
+
+b. Why it could attract many students
+- Data science is relevant to a wide range of industries, giving students more career options than a narrowly specialized degree.
+- It offers a different emphasis from AI: students learn how to collect, clean, analyze, interpret and communicate data, not only how to build machine-learning models.
+- It can attract students interested in mathematics, programming, engineering and business applications.
+- Its industrial focus would give the program a recognizable identity and make it relevant to regional employers.
+A data science degree already exists at Hochschule München, and Universität Augsburg offers a related program. This demonstrates that there is an established market for data-focused degrees in Bavaria. 
+Hochschule München+1
+
+
+c. Estimated first-year students at OTH Amberg-Weiden
+Scenario	Estimated new students per year
+Conservative	15–20
+Base case	25–35
+Strong launch	40–50
+
+These are my estimates, not official forecasts. I would use approximately 25–35 students per year as the planning target.
+
+The main uncertainty is whether the program would attract students who would otherwise choose KI, Industrie-4.0-Informatik or a general computer science degree.
+
+d. How many universities already offer similar programs?
+Geography	Similar programs
+Bavaria	At least two directly relevant university offerings identified
+Germany	No source for a complete, verified count
+
+The two identified Bavarian offerings are the Data Science & Scientific Computing bachelor's degree at Hochschule München and the related KI & Data Science bachelor's degree at Universität Augsburg. They are similar programs, not necessarily exact equivalents. 
+Hochschule München+1
+
+
+e. Job-market demand
+
+The German IT workforce shortage supports the broader case for data science graduates, although it does not establish a shortage of data scientists specifically.
+
+Bitkom's 2025 study estimated a shortage of approximately 109,000 IT professionals in Germany. The study also reported that companies were struggling to fill IT positions and that many expected the shortage to worsen. 
+Bitkom Research+1
+
+
+The Bundesagentur für Arbeit reported approximately 13,000 advertised IKT positions on average in its records in 2025. This is a broad indicator of IT demand, not a direct measure of vacancies for data scientists. 
+statistik.arbeitsagentur.de+1
+
+
+The strongest case for this degree is its flexibility: graduates could work in data engineering, analytics, industrial optimization, software development and applied machine learning.
+
+f. Existing EMI courses and strengths it could reuse
+
+EMI has a strong foundation for this program:
+- Künstliche Intelligenz already teaches data analytics, data engineering, machine learning and computer vision.
+- Industrie-4.0-Informatik provides industrial applications, cyber-physical systems and data analytics.
+- Elektro- und Informationstechnik provides the engineering and sensor-related foundation for industrial data.
+- The faculty's practical orientation and existing industry connections could support applied projects and a substantial practical semester.
+The existing AI curriculum includes data analytics, data engineering, machine learning, cloud technologies and big data. These are directly relevant to an industrial data science program. 
+oth-aw.de+1
+
+
+g. Sources for numbers
+- Student estimates: no source; my planning estimates.
+- Bavarian program examples: Hochschule München and Universität Augsburg. 
+  Hochschule München+1
+- IT labor market: Bitkom and Bundesagentur für Arbeit. 
+  Bitkom Research+3
+
+Rank 3 — Embedded Systems & Intelligent Robotics
+Proposed degree: Bachelor of Engineering (B.Eng.)
+
+a. Name and degree
+
+Embedded Systems & Intelligent Robotics (German: Eingebettete Systeme und intelligente Robotik).
+
+The program should focus on designing, programming and integrating intelligent devices, embedded computers, sensors, actuators and robots.
+
+b. Why it could attract many students
+- It is a practical and tangible field. Students can see the results of their work in robots, autonomous devices and intelligent machines.
+- It combines software and hardware, making it attractive to students who want more than programming alone.
+- It connects to industrial automation, robotics, automotive technology, smart devices and industrial IoT.
+- It could appeal to prospective students who are interested in engineering but do not want a traditional electrical engineering degree.
+The program would have a strong practical identity and could offer a distinctive alternative to a general AI degree.
+
+c. Estimated first-year students at OTH Amberg-Weiden
+Scenario	Estimated new students per year
+Conservative	15–20
+Base case	20–30
+Strong launch	35–45
+
+These are my estimates, not official forecasts. I would use approximately 20–30 students per year as the planning target.
+
+This estimate is more conservative because the program would overlap with Elektro- und Informationstechnik, Industrie-4.0-Informatik and Künstliche Intelligenz.
+
+d. How many universities already offer similar programs?
+Geography	Similar programs
+Bavaria	No source for a complete, verified count
+Germany	No source for a complete, verified count
+
+I would not provide a precise count without a verified national study-program database search. Similar programs can be listed under several names, including Embedded Systems, Robotics, Mechatronics, Autonomous Systems and Electrical Engineering.
+
+e. Job-market demand
+
+The broad IT labor market remains relevant to embedded systems and robotics. Bitkom estimated approximately 109,000 missing IT professionals in Germany in 2025. 
+Bitkom Research+1
+
+
+The Bundesagentur für Arbeit reported approximately 13,000 advertised IKT positions on average in its records in 2025. These figures do not isolate embedded systems or robotics jobs, so they should be treated as broad labor-market indicators rather than direct demand estimates for graduates of this program. 
+statistik.arbeitsagentur.de+1
+
+
+The program's main employment opportunities would be in embedded software, robotics engineering, automation, industrial IoT, device development and systems integration.
+
+f. Existing EMI courses and strengths it could reuse
+
+EMI has particularly strong foundations for this degree:
+- Elektro- und Informationstechnik already includes embedded systems, industrial communication technology, automation and cyber-physical systems.
+- Industrie-4.0-Informatik provides industrial software, networking and cyber-physical systems.
+- Künstliche Intelligenz provides machine learning, computer vision and intelligent applications.
+- IT und Automation provides a direct connection to automation and industrial control.
+The electrical engineering program already has embedded systems, automation, industrial communication technology and cyber-physical systems in its curriculum. This is a particularly strong foundation for an embedded systems degree. 
+oth-aw.de+2
+
+
+g. Sources for numbers
+- Student estimates: no source; my planning estimates.
+- IT labor market: Bitkom and Bundesagentur für Arbeit. 
+  Bitkom Research+3
+- Existing curriculum: OTH Amberg-Weiden's official study-program pages. 
+  oth-aw.de+2
+3. Confidence in the ranking
+Confidence: Medium.
+
+I am reasonably confident that Cybersecurity & IT Security is the strongest option, but I would not claim that it is guaranteed to attract the most students.
+
+The ranking is based on the following considerations:
+Criterion	Why it matters
+Student appeal	Cybersecurity has a recognizable career identity and a clear connection to real-world problems.
+Differentiation	A dedicated security degree is easier to distinguish from existing AI and general informatics programs.
+Faculty fit	EMI already has relevant teaching in information security, networking, industrial systems and computer science.
+Labor-market relevance	IT security is a recognized area of IT recruitment demand, although current hiring conditions are not uniformly strong.
+Enrollment uncertainty	There is no reliable way to predict actual enrollment in a new program without applicant research and a comparison with existing OTH programs.
+
+The most important limitation is that the labor-market figures do not measure student demand. A field can have excellent career prospects and still attract fewer applicants than a more fashionable or accessible study program.
+
+Similarly, the number of competing study programs does not establish how many students are available to recruit. The program counts above should be treated as a preliminary competitive scan, not a definitive market analysis.
+My final recommendation
+I would recommend that EMI develop Cybersecurity & IT Security as a new bachelor's degree, with a particular focus on industrial cybersecurity and secure embedded systems.
+
+This would give the faculty a new, recognizable degree while building on its existing strengths in informatics, electrical engineering, industrial networking and cyber-physical systems. It would also create a natural pathway into the existing master's programs in IT and Automation and Artificial Intelligence.
+
+Before committing to the program, I would recommend a short market-validation study involving prospective students, regional employers and the faculty's existing students. The most useful evidence would be actual interest in a cybersecurity degree compared with the other two proposals, alongside a verified count of competing programs and a realistic estimate of the teaching capacity required.
+
+That would turn the ranking into a stronger basis for a faculty decision.
+
+Answer - 03
+
+New study program for OTH Amberg-Weiden’s EMI faculty
+Recommendation in brief
+The strongest opportunity is a Bachelor’s degree in Cybersecurity and Digital Security. It would build on EMI’s existing strengths in computer science, artificial intelligence, automation and electrical engineering while giving prospective students a clear career-oriented reason to choose OTH Amberg-Weiden.
+
+The key question is not simply which subject is growing fastest. It is which new program can attract a substantial number of students, stand out among competing German universities, and be delivered using the faculty’s existing expertise.
+
+The ranking below considers student appeal, employment prospects, competition from similar programs, and how easily each program could reuse EMI’s current courses and resources.
+How to interpret the estimates
+The enrollment figures below are planning estimates, not official OTH forecasts. They assume that the new program is marketed effectively, has a clear practical focus, and receives the staffing and laboratory resources needed to deliver it well.
+
+For competition, I distinguish between a directly comparable degree and a broader degree with similar content. A university offering a general Computer Science degree with a few security modules is not necessarily a direct competitor to a dedicated Cybersecurity degree.
+
+For employment, I use published job-market indicators rather than treating every IT vacancy as a job that a new graduate could immediately fill. This matters because the German IT market has recently weakened in some areas even while demand for specialist skills remains strong. Federal Employment Agency+1
+
+1. Top 3 suggestions, ranked
+Rank 1 · Best overall
+Cybersecurity and Digital Security
+
+Bachelor of Science (B.Sc.)
+
+The strongest combination of student appeal, specialist job demand, and relevance to EMI’s existing computer science and engineering expertise.
+Rank 2 · Strongest engineering fit
+Robotics and Autonomous Systems
+
+Bachelor of Engineering (B.Eng.)
+
+A highly visible, hands-on engineering degree that combines EMI’s AI, electrical engineering, and Industry 4.0 expertise.
+Rank 3 · Broadest digital appeal
+Applied Data Science and Intelligent Systems
+
+Bachelor of Science (B.Sc.)
+
+A broad, practical degree for students interested in data, programming, AI and solving real-world problems.
+The ranking is a strategic recommendation, not a measured prediction of which program would receive the most applications. Cybersecurity ranks first because it combines a distinct identity with a strong employment rationale. Robotics ranks second because it is an excellent match for the faculty but faces more direct competition in Bavaria. Data Science ranks third because it has broad appeal but overlaps more with the existing AI programs.
+2. Detailed evaluation of each program
+1. Cybersecurity and Digital Security — B.Sc.
+Recommended positioning: A practice-oriented degree focused on securing software, networks, industrial systems and critical infrastructure.
+Evaluation	Recommendation and evidence
+a. Name and degree	Cybersecurity and Digital Security (B.Sc.). A 7-semester, 210-ECTS program with an optional English-language track. The duration and credits are proposed, based on OTH's current bachelor structure. 
+oth-aw.de
+b. Why it attracts students	Students can see a clear career path into security engineering, penetration testing, security operations, digital forensics and industrial cybersecurity. The subject is relevant to businesses, public authorities and critical infrastructure.
+c. Estimated new first-year students	35–55 per year after the program becomes established. This is a planning estimate, not an OTH forecast. The estimate assumes a new degree can recruit students from outside the region as well as from Bavaria.
+d. Existing similar programs	A national study-program directory lists 24 bachelor programs at 21 universities in Cyber Security. The directory is not a complete official census, and counts differ according to how broadly related degrees are included. 
+StudySmarter
+e. Job-market demand	The German Institute for Economic Research (IW) found that annual online job advertisements requiring cybersecurity skills increased from approximately 117,000 in 2019 to 203,000 in 2024. This is a count of advertisements, not unique jobs or unfilled vacancies. 
+Institut der deutschen Wirtschaft (IW)+1
+f. Existing EMI strengths	Programming, computer networks, operating systems, databases, AI, electrical engineering and industrial automation. EMI already offers AI and IT/Automation programs, so security can build on established teaching expertise rather than starting from scratch. 
+oth-aw.de
+Why it fits EMI: Cybersecurity is not limited to protecting websites and personal computers. EMI could differentiate itself by specializing in industrial cybersecurity: securing production lines, automated factories, embedded systems, energy infrastructure and AI applications.
+
+This would give the program a stronger identity than a generic IT-security degree. It also creates a direct connection between the faculty’s computer science and electrical engineering disciplines.
+
+How many similar programs are in Bavaria? No verified, comprehensive count available. The national directory is not sufficient to establish an exact Bavarian total. No source for an exact Bavarian count.
+
+Enrollment estimate rationale: The proposed intake of 35–55 students is a conservative planning target for a new specialist bachelor. It is not derived from an official comparable-program intake dataset. No source for the specific estimate.
+2. Robotics and Autonomous Systems — B.Eng.
+Recommended positioning: A practical engineering degree focused on designing, programming and deploying intelligent robots and autonomous machines.
+Evaluation	Recommendation and evidence
+a. Name and degree	Robotics and Autonomous Systems (B.Eng.). A 7-semester, 210-ECTS bachelor, following OTH's standard bachelor structure. 
+oth-aw.de
+b. Why it attracts students	Robotics has strong appeal for students interested in AI, engineering, programming and hands-on projects. It offers visible practical work with robots, sensors, autonomous vehicles and industrial automation.
+c. Estimated new first-year students	30–50 per year once established. This is an estimate, not an official OTH forecast.
+d. Existing similar programs	BAIosphere identifies four Bavarian institutions with bachelor-level robotics offerings: THWS, Kempten, Coburg and TH Ingolstadt. This is a count of the named institutions in its overview, not an exhaustive national program census. 
+baiosphere.org
+e. Job-market demand	Germany had 278,881 industrial robots in operation in 2024 and generated €15.2 billion in robotics and automation industry turnover that year. These figures indicate the scale of the industry, not the number of graduate vacancies. 
+gtai.de
+f. Existing EMI strengths	AI, electrical engineering, information and communication technology, Industry 4.0 Informatics, and IT and Automation. EMI already has relevant teaching and research capabilities in AI, automation and industrial systems. 
+oth-aw.de
+Why it fits EMI: Robotics is inherently interdisciplinary. Students need programming, electronics, control engineering, sensors, AI and communication systems. EMI already brings these areas together.
+
+A distinctive OTH program could emphasize practical robotics for industrial applications, including machine vision, autonomous mobile robots, human-robot collaboration and AI-supported automation.
+
+How many similar programs are in Germany? No verified, comprehensive count available. The Bavarian overview establishes a minimum of four Bavarian institutions, but it does not provide an exhaustive national list. No source for an exact German count.
+
+Enrollment estimate rationale: The estimate reflects the appeal of a practical engineering program but allows for competition from existing Bavarian robotics degrees. No source for the specific estimate.
+3. Applied Data Science and Intelligent Systems — B.Sc.
+Recommended positioning: A practical degree that teaches students to collect, analyze and use data to build intelligent digital products and business solutions.
+Evaluation	Recommendation and evidence
+a. Name and degree	Applied Data Science and Intelligent Systems (B.Sc.). A 7-semester, 210-ECTS bachelor, following OTH's standard bachelor structure. 
+oth-aw.de
+b. Why it attracts students	Data science appeals to students interested in programming, mathematics, AI, analytics and solving real-world problems. It can attract students who want an AI-related career but prefer a broader degree with multiple career paths.
+c. Estimated new first-year students	25–45 per year once established. This is a planning estimate, not an official OTH forecast.
+d. Existing similar programs	No verified national or Bavarian count available for this exact program title. A broad count of data-science programs would include many degrees with substantially different curricula. No source for an exact count.
+e. Job-market demand	The German Federal Employment Agency reported approximately 1.15 million ICT professionals in employment subject to social security contributions in 2025, an increase of 2% from the previous year. This supports the relevance of digital skills generally, but does not measure demand specifically for data scientists. 
+Federal Employment Agency
+f. Existing EMI strengths	Künstliche Intelligenz, KI international, AI for Industrial Applications, Medieninformatik, and Industry 4.0 Informatics. These programs provide a strong foundation in programming, AI, computer vision and applied digital systems. 
+oth-aw.de
+Why it fits EMI: Data science would connect the faculty’s AI, computer science, media and engineering disciplines. Students could work with industrial sensor data, computer vision, media analytics and intelligent software systems.
+
+The strongest differentiator would be an applied, project-based curriculum rather than a purely mathematical or theoretical data-science degree.
+
+How many similar programs are in Bavaria and Germany? No verified count for a consistently defined, directly comparable program. No source for an exact count.
+
+Enrollment estimate rationale: This estimate assumes a broad audience, but discounts the intake because OTH already offers AI-related programs that may attract many of the same students. No source for the specific estimate.
+3. Final ranking and confidence
+Rank	Program	Estimated annual first-year intake	Confidence in ranking
+1	Cybersecurity and Digital Security	35–55	High
+2	Robotics and Autonomous Systems	30–50	Medium
+3	Applied Data Science and Intelligent Systems	25–45	Medium
+The estimated intakes are not additive forecasts. They represent the potential of each program if launched individually, and the same prospective students could be interested in more than one of them.
+Why Cybersecurity should be the first choice
+Cybersecurity is the strongest candidate because it has a clear and differentiated identity, a compelling employment rationale, and a close connection to EMI's existing expertise.
+
+The most promising version would be a Bachelor's degree in Cybersecurity and Industrial Digital Security, combining:
+- Core computer science and IT security.
+- Industrial cybersecurity and secure automation.
+- Security for embedded systems and connected devices.
+- AI-supported threat detection and digital forensics.
+- Practical laboratory work and industry projects.
+This would give EMI a new program that complements rather than duplicates its current degrees. It would also provide a direct route into specialist security roles while allowing graduates to work across industrial, commercial and public-sector environments.
+How confident is the ranking?
+High confidence that Cybersecurity is the best strategic choice; medium confidence in the exact ranking of the other two programs.
+
+The evidence supports cybersecurity's strong employment relevance and the need for specialist skills. EMI also has a particularly good basis for an industrial-security specialization.
+
+However, the enrollment estimates are necessarily uncertain. I could not verify comparable first-year enrollment figures for the competing programs, and there is no reliable way to predict OTH's future intake without a market survey, competitor analysis and student-interest research.
+
+Before approving the program, I would recommend a feasibility study that includes a survey of prospective students in Bavaria and neighboring regions, interviews with industrial employers, and an assessment of staffing and laboratory costs. This would test whether the proposed industrial-security focus can attract enough students to justify launching the program.
