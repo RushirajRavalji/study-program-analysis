@@ -1,0 +1,71 @@
+# Project plan and progress
+
+Project 3 – Data analytics for potential new study programs (faculty EMI, OTH Amberg-Weiden).
+Team of 2, about 2–3 hours per day each. **Person A:** Steps 2, 3, 6. **Person B:** Steps 4, 5, 7.
+**Together:** Steps 0, 1, 8.
+
+> **Submission deadline: TBD** – fill in the date and move the dates below if needed.
+
+## Timeline
+
+```mermaid
+gantt
+    title Project 3 - new study program for EMI
+    dateFormat YYYY-MM-DD
+    axisFormat %d.%m
+
+    section Together
+    0 Repo setup                       :done,   s0,  2026-12-02, 1d
+    1 LLM baseline                     :done,   s1,  2026-12-02, 1d
+    8 Documentation                    :        s8,  2026-12-28, 2027-01-07
+    Final review and submission        :milestone, m1, 2027-01-09, 0d
+
+    section Person A
+    3a Destatis download and cleaning  :done,   s3a, 2026-12-02, 1d
+    2 Module inventory (timetables)    :active, s2,  2026-12-03, 2026-12-10
+    3b Destatis analysis (notebook)    :        s3b, 2026-12-10, 2026-12-15
+    3c Benchmark programmes (intake)   :        s3c, 2026-12-15, 2026-12-18
+    6 Scoring and comparison with LLMs :crit,   s6,  2026-12-18, 2026-12-23
+
+    section Person B
+    4 Competition (Hochschulkompass)   :active, s4,  2026-12-03, 2026-12-12
+    5 Job market                       :        s5,  2026-12-10, 2026-12-18
+    7 Charts                           :        s7,  2026-12-18, 2026-12-24
+
+    section Break
+    Christmas                          :        brk, 2026-12-24, 2026-12-28
+```
+
+Legend: grey/dark = done, blue outline = in progress, red = critical (everything after it depends on it).
+
+## Progress
+
+| Step | Task | Who | Status | Branch / PR | Notes |
+|---|---|---|---|---|---|
+| 0 | Repo setup | both | ✅ done | – | Old "Ecommerce" branch deleted |
+| 1 | LLM baseline (GPT-6, Claude Opus 5.5, 3 runs each) | both | ✅ done | `baseline` / #3 | All 6 runs rank Cybersecurity first; web search was ON |
+| 2 | Module inventory from timetable PDFs | A | 🔄 next | – | PDFs stay in `data/raw/` (never commit, contain lecturer names) |
+| 3a | Destatis download + cleaning | A | ✅ done | `destatis` / #4 | Only winter semesters; summer adds ~15–20 % |
+| 3b | Destatis analysis: trends per subject, HAW share | A | ⬜ open | – | Treat Bavaria WS 2025/26 as special case (G9 gap) |
+| 3c | Benchmark programmes: real intake numbers | A | ⬜ open | – | Accreditation reports, university reports; check robots.txt |
+| 4 | Competition: programmes in Bavaria/Germany | B | 🔄 started | – | Hochschulkompass down (security maintenance) – retry; also record NC yes/no and start year |
+| 5 | Job market per field | B | ⬜ open | – | Legitimate public source only (no app keys / impersonation) |
+| 6 | Scoring + verdicts in `baseline/summary.md` | A | ⬜ open | – | Needs 2, 3, 4, 5 |
+| 7 | Charts | B | ⬜ open | – | Needs 3, 4, 5 |
+| 8 | Documentation | both | ⬜ open | – | Include "Limitations and how we addressed them" |
+
+Status symbols: ✅ done · 🔄 in progress · ⬜ open · ⚠️ blocked
+
+## Risks
+
+| Risk | Effect | Plan B |
+|---|---|---|
+| Hochschulkompass stays offline | Step 4 delayed | Count programmes on university websites / studieren-studium style portals (check robots.txt) |
+| No public intake numbers for benchmark programmes | Step 3c weaker | Use Destatis subject totals + number of programmes as estimate, mark clearly |
+| Christmas break | Less time | Steps 2–5 planned before 24.12.; documentation after |
+
+## How to update this file
+
+1. Change the status in the **Progress** table (and the `done` / `active` word in the chart).
+2. If a task moves, change its dates in the chart (`start, end`).
+3. Commit on a small branch and open a PR, like any other change.
