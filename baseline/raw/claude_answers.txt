@@ -1,0 +1,405 @@
+Answer - 01
+
+I'll research this now: OTH Amberg-Weiden's current offer, enrolment numbers, how many similar programs exist, and job market data.
+
+I'd recommend these three programs. Every one of them could reuse courses the faculty already teaches. Numbers I could find come with a source. Numbers I estimated myself are marked "no source".
+
+Two things I checked first:
+
+Wirtschaftsinformatik is out. OTH already runs a dual "Angewandte Wirtschaftsinformatik" bachelor, and Digital Business is also taught in Weiden. A new one would compete with an existing OTH program. 
+bibb
+Size of OTH Amberg-Weiden. The yearly report counts 1,123 new students for winter 2024/25 and 608 for summer 2025. That is about 1,700 a year across roughly 30 bachelor programs, so an average program gets around 50 new students a year. My estimates below start from that number. 
+oth-aw
+1. Cybersecurity / IT-Sicherheit
+
+a. Program and degree: Cybersecurity, Bachelor (B.Sc. or B.Eng.). It could later get an English track, like "KI international".
+
+b. Why it would attract many students:
+
+Teenagers already know the topic from news about hacking and data leaks.
+No university in the Oberpfalz offers it. The nearest ones are in Deggendorf, Ingolstadt and Ansbach.
+Local industry (manufacturing, energy, hospitals) needs security staff.
+
+c. Estimated first-year students: about 50–80 per year (no source; my estimate, from the OTH average above).
+
+d. Similar programs:
+
+Bavaria: a study portal lists 5 cyber security bachelor programs, including TH Deggendorf, TH Ingolstadt and Hochschule Ansbach. 
+studieren-studium
+Germany: the same portal finds 28 cyber security bachelor programs nationwide. Counting distance-learning programs, get-in-it puts it at about 80 universities offering IT security. 
+studieren-studium
+get-in-it
+It is still a fairly new subject. TH Ingolstadt's program only started recently: deutschland.de describes it as a newly created bachelor in cybersecurity. 
+deutschland
+
+e. Job market:
+
+Of about 82 million online job ads in Germany from 2019 to 2024, around 1.2 million asked for cybersecurity skills. 
+iwd
+These ads more than doubled between 2019 and 2022, from under 117,000 to over 250,000, then fell in 2023 and 2024 as the economy weakened. 
+iwd
+German firms raised their cybersecurity spending by almost 14% in 2024, to €11.2 billion. 
+iwd
+IT jobs overall: Bitkom counts 79,000 unfilled IT positions in 2026, down from 149,000 in 2023 and 109,000 in 2025. 
+bitkom
+
+f. What the faculty could reuse:
+
+Industrie-4.0-Informatik already has specialisations in Information Security, Process Communication and Industrial Ethernet, and Cyberphysical Systems. 
+daad
+Programming, networks and maths modules from the existing informatics programs.
+The master "IT und Automation" could become the follow-up master.
+A clear niche for this faculty: security for factories and industrial control systems (OT security).
+
+g. Sources: IWD/IW Köln, Bitkom 2026, studieren-studium.com, get-in-it.de, OTH annual report 2024/25. The intake estimate has no source.
+
+2. Informatik (general computer science)
+
+a. Program and degree: Informatik, Bachelor (B.Sc.)
+
+b. Why it would attract many students:
+
+It is one of the biggest subjects in Germany. In winter 2023/24, Informatik had 146,170 students, second only to business administration (232,475). 
+statista
+The faculty has no plain "Informatik" bachelor. Students who search for "Informatik" may never find OTH Amberg-Weiden. Its informatics programs all carry a specialised name (Industrie 4.0, Medien, KI).
+Many school leavers want broad training before they pick a specialisation.
+
+c. Estimated first-year students: about 60–100 per year (no source; my estimate). The big risk is that some students would simply move over from Industrie-4.0-Informatik or Medieninformatik instead of being new.
+
+d. Similar programs:
+
+Bavaria: a study portal lists 70 bachelor programs in the Informatik field (private and distance programs included). Nearby are TH Nürnberg and OTH Regensburg. 
+studieren-studium
+Germany: the Würzburg employment agency counts 1,309 undergraduate informatics programs at state universities: 525 at universities and 744 at universities of applied sciences. That count includes specialised variants. 
+arbeitsagentur
+
+e. Job market:
+
+Still good, but weaker than before. Bitkom reports the number of open IT positions nearly halved from 2023 to 2026, to 79,000. 
+bitkom
+Employers still struggle to hire. 97% of companies with IT vacancies say they have trouble finding staff, and 76% think the shortage will grow again. 
+ingenieur
+
+f. What the faculty could reuse: Almost everything. Programming, algorithms, databases, software engineering, maths and networks are already taught in Industrie-4.0-Informatik, Medieninformatik and KI. This would be the cheapest of the three to start.
+
+g. Sources: Statista (Destatis data), studieren-studium.com, Bundesagentur für Arbeit Würzburg, Bitkom 2026. The intake estimate has no source.
+
+3. Game Engineering / Games & Interactive Media
+
+a. Program and degree: Game Engineering, Bachelor (B.Sc.)
+
+b. Why it would attract many students:
+
+Games are very popular with school leavers. 55% of people aged 16 and over in Germany play games. 
+ingenieur
+It combines three things this faculty already has: media, computer science and design.
+There are few public programs, so it would stand out.
+
+c. Estimated first-year students: about 30–50 per year (no source; my estimate).
+
+d. Similar programs:
+
+Bavaria: Hochschule Kempten runs the bachelor "Informatik – Game Engineering" plus a master in Game Engineering and Visual Computing. Würzburg has a Games Engineering B.Sc. at its Faculty of Mathematics and Computer Science. TUM's Games Engineering bachelor is being phased out and no longer takes applications. 
+kempten games.itch
+ +2
+Germany: no source for an exact count.
+
+e. Job market (this is the weak point):
+
+On 31 March 2026, game developers and publishers in Germany had 12,235 employees, 3% fewer than the year before (12,659). 
+ingenieur
+Including retail, media, education and the public sector, the industry has over 30,000 jobs. 
+ingenieur
+Graduates would need to also target jobs outside games: simulation, VR/AR, digital twins for industry, and e-learning.
+
+f. What the faculty could reuse: Medieninformatik (computer graphics, programming), Medienproduktion und Medientechnik (audio, video, 3D), Digital Design (UI and visual design), and KI modules (AI for games).
+
+g. Sources: game Verband annual report 2026 (via ingenieur.de), HS Kempten, Uni Würzburg, TUM. The intake estimate and the Germany-wide count have no source.
+
+3. Confidence: medium-low
+Why not lower: The ranking rests on clear facts. Informatik is one of the biggest subjects in Germany. Cybersecurity has no program anywhere near the Oberpfalz and fits the faculty's industrial profile. Game Engineering is the only option with a clearly weak job market, so it comes last.
+Why not higher:
+I found no per-program intake numbers for OTH, so all first-year estimates are my own guesses.
+I found no survey of what local school leavers actually want to study.
+The IT job market has cooled a lot since 2023.
+It's not clear how many students a new program would take away from the faculty's existing ones. That matters most for #2.
+Bavaria's switch back to 9-year Gymnasium means one Abitur year was missing for 2025/26, which the Bavarian science minister mentioned. That makes recent intake numbers hard to compare. 
+bayern
+
+If you need stronger numbers, the best next step would be to ask the OTH student office (Studierendenservice) for intake per program over the last 3–5 years. That would turn my estimates into real ones.
+
+Answer - 02
+
+I'll research this: what OTH Amberg-Weiden already offers, how big its intakes are, which programs are popular across Germany, and the job-market figures.
+
+Here's my recommendation. I'd start a Bachelor in Cybersecurity. A general Informatik bachelor comes close second.
+
+1. Top 3, ranked
+B.Sc. Cybersecurity, with a focus on industrial (OT) security
+B.Sc. Informatik, a general computer science degree
+B.Sc. Game & XR Engineering
+
+I left out two other ideas because OTH Amberg-Weiden already covers them. On Wirtschaftsinformatik: the Weiden campus launches a new Angewandte Wirtschaftsinformatik bachelor (B.Sc.) from summer semester 2026. On robotics: the existing Mechatronik und digitale Automation degree already has a chapter on automation and robotics in its module handbook. 
+studyflix
+oth-aw
+
+2. Details
+Suggestion 1: Cybersecurity
+
+a. Name and degree: Cybersecurity (Cybersicherheit), Bachelor (B.Sc.), 7 semesters, with a dual-study option.
+
+b. Why it would attract many students
+
+The job title is clear, and it's easy to sell to school leavers.
+There are few competitors nearby. The Bavarian bachelors are in Deggendorf, Ingolstadt, Ansbach, Erlangen (part-time) and Würzburg. None is in the Upper Palatinate (Oberpfalz). 
+studieren-studium
+An industrial/OT focus would set it apart. It would also match the region's manufacturing companies.
+Students who would otherwise leave the region would have a reason to stay, so most of the intake would be new students rather than moved from existing programs.
+
+c. Estimated first-year students: about 35–50 per year. No source. This is my own estimate. I based it on two reference points. First, OTH Amberg-Weiden's total intake: 1,123 first-semester students in WiSe 2024/25 and 608 in SoSe 2025, spread across about 54 programs. Second, a comparable program: TH Ingolstadt's Cybersicherheit bachelor was planned with 25 places per study year. 
+oth-aw
+thi
+
+d. Similar programs
+
+Bavaria: 5 bachelors, according to studieren-studium.com (Cyber Security Bachelor studieren 5 Bachelor-Studiengänge in Bayern). 
+studieren-studium
+Germany: about 24–28 bachelors. Counts differ between portals: StudySmarter lists 21 universities with 24 bachelor programs, while studieren-studium.com counts 28 in Germany. 
+studysmarter
+studieren-studium
+
+e. Job market demand
+
+All IT jobs: Bitkom counts 79,000 unfilled IT positions in Germany (September 2026), down from 149,000 in 2023 and 109,000 in 2025. 
+bitkom
+Security jobs specifically: according to an October 2025 analysis by the recruiting firm Index, roughly 8,500 cybersecurity positions were open in Q3 2025, 3% more than a year earlier. 
+computerweekly
+So overall IT demand is falling, but security demand was still rising.
+
+f. What the faculty can reuse
+
+Industrie-4.0-Informatik already lists Information Security, Cyberphysical Systems, and Process Communication and Industrial Ethernet among its focus areas. 
+daad
+The faculty's automation department works on IT/OT solutions for connected, intelligent production. 
+ethercat
+OTH-AW already advertises theses at a "Lernlabor Cybersicherheit" (cybersecurity learning lab).
+The Elektro- und Informationstechnik program covers networks and hardware. The AI programs can add AI-for-security modules.
+The Master IT und Automation could be the follow-on master.
+
+g. Sources: Bitkom 2026, Index via Computer Weekly, studieren-studium.com, StudySmarter, the THI module handbook and the OTH-AW annual report 2024/25 (all cited above). Lernlabor thesis posting: https://oth-aw.de/files/oth-aw/Campusleben/Marktplatz/AViS/Dateien/Abschlussarbeit-am-Lernlabor-Cybersicherheit-ChatGPT-Learning-Nugget.pdf. Intake estimate: no source.
+
+Suggestion 2: Informatik (general computer science)
+
+a. Name and degree: Informatik, Bachelor (B.Sc.). An English-taught track, like KI international, would be optional.
+
+b. Why it would attract many students
+
+It's one of Germany's biggest subjects. Computer science accounts for around 5% of all enrolled students, ranking second behind business administration. The Informatik study area had 267,249 students in WiSe 2024. 
+iwd
+stifterverband
+The faculty has specialised computing programs but no plain "Informatik." That's the word most school leavers search for.
+It also appeals to international students. Their three most popular subjects were Informatik, BWL and Elektrotechnik. 
+iwd
+
+c. Estimated first-year students: about 50–80 per year in total. I'd expect roughly 20–30 of them to be students who would otherwise have picked Industrie-4.0-Informatik or Medieninformatik. No source — my estimate, using the same reference points as suggestion 1.
+
+d. Similar programs
+
+Bavaria: about 70 bachelors in the field, per studieren-studium.com (Informatik Bachelor studieren 70 Bachelor-Studiengänge in Bayern). 
+studieren-studium
+Germany: myStipendium counts 302 bachelor programs at 176 universities, leaving out specialised branches of computer science. This is heavy competition, including OTH Regensburg and TH Nürnberg nearby. 
+mystipendium
+
+e. Job market demand: Same Bitkom figures as above: 79,000 unfilled IT positions in 2026. Bitkom also notes that 31% of firms receive practically no applications for their IT vacancies. The demand is real, but the trend is downward. 
+bitkom
+
+f. What the faculty can reuse: Almost everything. The first 2–3 semesters (programming, algorithms, maths, databases) overlap with Industrie-4.0-Informatik, Medieninformatik and KI. Electives could come from those programs too. The dual-study models already run as "Oberpfalz DUAL" (for example, Industrie-4.0-Informatik combined with an IHK qualification as Informatikkaufmann/-frau). 
+bibb
+
+g. Sources: IW (iwd), Stifterverband, studieren-studium.com, myStipendium, Bitkom, BIBB (all cited above). The cannibalisation split in (c): no source.
+
+Suggestion 3: Game & XR Engineering
+
+a. Name and degree: Game & XR Engineering, Bachelor (B.Sc.).
+
+b. Why it would attract many students
+
+Games degrees have a strong pull with young applicants.
+The Bavarian government calls Bavaria Germany's number-one games location. 
+bayern
+Adding XR (virtual and augmented reality) widens it toward industry jobs. An IW study found that industrial firms look for staff who can apply games skills to 3D modelling in industrial product design. 
+iwkoeln
+
+c. Estimated first-year students: about 30–45 per year. No source — my estimate.
+
+d. Similar programs
+
+Bavaria: about 7 bachelors, per studieren-studium.com (Game Design Bachelor studieren 7 Bachelor-Studiengänge in Bayern), including TUM's Informatik: Games Engineering and HS Kempten. 
+studieren-studium
+Germany: no source. I didn't find a reliable national count.
+
+e. Job market demand: This is the weak point. The game industry association reports that 12,235 people worked at German games developers and publishers on 31 March 2026, down from 12,659 a year earlier (−3%). If you include the wider market, its CEO said the industry supports more than 30,000 jobs in Germany. 
+ingenieur
+ingenieur
+
+f. What the faculty can reuse: Medieninformatik, Medienproduktion und Medientechnik, Digital Design, and the KI programs. The annual report also mentions a Labor für Visual Computing (visual computing lab). 
+oth-aw
+
+g. Sources: bayern.de, IW, studieren-studium.com, game association via ingenieur.de (all cited above). Germany count and intake estimate: no source.
+
+3. Confidence: medium
+What's solid: the job-market numbers (Bitkom, Index, game association), the competitor counts, and OTH-AW's overall intake.
+What's weak: my first-year estimates. I couldn't find per-program applicant or enrolment numbers for OTH Amberg-Weiden, so the estimates are educated guesses.
+Why 1 vs 2 is close: Informatik probably brings more applicants in total. Cybersecurity probably brings more new students, because it competes less with the faculty's own programs and with nearby universities. That's why I put it first.
+Why 3 is clearly third: games may attract plenty of applicants, but employment in the industry is shrinking.
+What would raise confidence: the faculty's own applicant numbers per program, and a short survey of school leavers in the region.
+
+Answer - 03
+
+I'll research this: first what OTH Amberg-Weiden already offers, then how often each candidate program exists in Bavaria and Germany, and the job market for each.
+
+I'd rank Cybersecurity first, Medical Informatics second and Games Engineering third, but treat the student numbers as rough estimates.
+
+Two ideas drop out because the university already covers them. A new Angewandte Wirtschaftsinformatik Bachelor was created in the WEBIS faculty, and a Mechatronik und Digitale Automation Bachelor runs in Amberg, which overlaps heavily with Robotics. 
+oth-aw
+studyflix
+
+1. Ranking
+Cybersecurity (Bachelor)
+Medizininformatik / Health Informatics (Bachelor)
+Games Engineering (Bachelor)
+2. Details
+Rank 1: Cybersecurity
+
+a. Program: Cybersecurity (IT-Sicherheit), Bachelor of Science, 7 semesters with a dual option, like the faculty's other Bachelors.
+
+b. Why it would attract students
+
+It leads to a clear job ("I protect companies from hackers"), which is easy to explain at school fairs.
+Northeast Bavaria (Oberpfalz) has no dedicated program. OTH Regensburg teaches IT security only as one topic inside its general Informatik Bachelor. 
+studyflix
+Students tend to study close to home. In winter 2025/26, 69% of first-year students stayed in their home state. A local program can capture people who would otherwise go to Deggendorf or Ingolstadt. 
+destatis
+
+c. Estimated first-year students: about 40–60 per year.
+
+At Deggendorf, the quality report for its Cyber Security Bachelor gives about 50 starters, and the program starts once a year, in the winter semester. 
+th-deg
+OTH Amberg-Weiden had 853 Bachelor starters in WiSe 2024/25 and 458 in SoSe 2025. That is about 1,311 per year across all its Bachelors. 
+oth-aw
+
+d. Similar programs
+
+Bavaria: about 6. A study portal lists TH Ingolstadt, Hochschule Ansbach, FAU Erlangen (part-time) and THWS Würzburg. Deggendorf and Neu-Ulm (Applied Cyber Security) are also active. 
+studieren-studium
+hnu
+Germany: about 26–28 Bachelors. One portal counts 28 Bachelor programs in Germany. Another finds 26 Bachelor and 7 Master programs. If you include distance learning and related programs, the count is around 80 universities. 
+Cyber Security Studium 28 Bachelor-Studiengänge in Deutschland
+ +2
+
+e. Job market
+
+General IT shortage: According to Bitkom, about 79,000 IT jobs cannot be filled right now. The figure was 149,000 in 2023 and 109,000 in 2025. 
+ingenieur
+Caveat on IT overall: The Federal Employment Agency sees a weaker market. It reports that software-development shortages no longer showed up in 2025, but some specialist jobs were still hard to fill. 
+arbeitsagentur
+Security workforce: Germany's cybersecurity workforce shrank from 464,782 in 2021 to 439,243 in 2024 (ISC2). 
+isc2
+Hospitals as one example: About a third of hospitals have unfilled IT-security posts, and 41% plan to hire more security staff within two years. 
+bdo
+
+f. What it could reuse
+
+Programming, maths and networking basics from Industrie-4.0-Informatik and Medieninformatik.
+Embedded systems and communications from Elektro- und Informationstechnik.
+Machine learning from the KI programs, for example for detecting attacks.
+The IT und Automation Master as a follow-on, with an industrial-security angle.
+
+I haven't checked the module handbooks, so these are likely overlaps, not confirmed ones.
+
+g. Sources: Bitkom 2026 (79k / 109k / 149k). Bundesagentur für Arbeit 2025. ISC2 2024 (workforce). BDO/DKI 2025 (hospitals). OTH AW annual report 2024/25 (853 / 458). THD quality report (≈50). studieren-studium.com (28), StudySmarter (26/7), get-in-it (≈80). Destatis (69%). The 40–60 estimate: no source. It is my estimate based on the THD figure and OTH AW's average program size.
+
+Rank 2: Medizininformatik / Health Informatics
+
+a. Program: Medizininformatik (Health Informatics), Bachelor of Science.
+
+b. Why it would attract students
+
+It combines IT with helping people. That often attracts students who would not choose plain computer science, including more women.
+It links naturally to the university's other health programs: Medizintechnik (B.Eng.) and Digital Healthcare Management in Weiden. 
+bibb
+studyflix
+Hospitals are going digital and need people who understand both IT and medicine.
+
+c. Estimated first-year students: about 30–45 per year.
+
+d. Similar programs
+
+Bavaria: about 6–7. A portal lists programs at TH Ingolstadt, TH Deggendorf, TH Aschaffenburg and OTH Regensburg. Uni Augsburg and Hochschule Kempten also offer one. 
+studieren-studium
+hs-kempten
+Germany: about 25. The same portal finds 25 Bachelor programs in Germany. 
+studieren-studium
+Main risk: OTH Regensburg, the nearest competitor, already offers it.
+
+e. Job market
+
+In 2019, almost half of hospitals (47%) struggled to fill IT posts. This figure is old. 
+aerztezeitung
+The 2025 security figures above also apply to this field.
+30% of hospitals now plan to change their hospital information system, up from 27% in 2023. Such a change means years of IT project work. 
+rolandberger
+I found no recent nationwide count of vacancies for medical informatics specifically.
+
+f. What it could reuse
+
+Informatik and AI modules from EMI.
+Medical and healthcare modules shared with the Medizintechnik and Digital Healthcare Management programs in the other faculties.
+
+g. Sources: BDO/DKI 2019 (47%). Roland Berger 2025 (30% / 27%). studieren-studium.com (25 in Germany; Bavarian list). The 30–45 estimate: no source. It is my estimate based on OTH AW's average program size.
+
+Rank 3: Games Engineering
+
+a. Program: Games Engineering (Informatik – Game Engineering), Bachelor of Science.
+
+b. Why it would attract students
+
+Gaming is one of the strongest draws for school leavers into computer science.
+The faculty already has the right mix: Medieninformatik, Digital Design, Medienproduktion and KI. The KI Bachelor already advertises that students can try out the AI used in computer games. 
+bibb
+TU Munich is closing its program: the Games Engineering Bachelor is being phased out and no longer accepts applications. That leaves a gap in Bavaria. 
+tum
+
+c. Estimated first-year students: about 50–80 per year.
+
+At Hochschule Kempten, the established Bachelor averages 85 starters per year. 
+akkreditierungsrat
+Since Kempten's program is well established, a new one at OTH would probably start lower.
+
+d. Similar programs
+
+Bavaria: about 4 public ones (Kempten, Hof, Würzburg, Neu-Ulm), plus private ones. A portal counts 7 game-related Bachelors in Bavaria. 
+studieren-studium
+Germany: 19 Game Design Bachelors. Portals group these programs differently, so the true count is uncertain. 
+studieren-studium
+
+e. Job market: weak, which is why this is only third
+
+The number of people working at game developers and publishers fell 3%, from 12,659 to 12,235, as of 31 March 2026. 
+ingenieur
+Counting the wider ecosystem, the industry accounts for more than 30,000 jobs. 
+ingenieur
+Average pay in game programming is about €53,900. 
+investgame
+Graduates also go into VR, simulation and 3D visualization outside gaming.
+
+f. What it could reuse: Most of Medieninformatik (graphics, interaction), Digital Design (art), Medienproduktion (audio and video) and the KI programs (game AI).
+
+g. Sources: game association annual report 2026, via ingenieur.de (12,235 / 12,659 / 30,000+). Goldmedia 2025 (€53,900). Kempten accreditation report (85). studieren-studium.com (7 / 19). The 50–80 estimate: no source.
+
+3. Confidence: medium
+Ranking order: fairly confident. Cybersecurity is clearly in demand, has no direct competitor in the region, and fits the faculty well. Games would probably attract the most applicants, but its job market is shrinking. That is a risk for an applied-sciences university that sells itself on employability.
+Student numbers: low confidence. I couldn't find OTH's first-year numbers per program, so all three estimates are my own, based on comparison programs. Bavaria also just had a year with almost no school leavers, because of the switch back to 9-year Gymnasium. OTH Regensburg mentions the missing school-leaving cohort in Bavaria, and this distorts recent numbers. 
+oth-regensburg
+One alternative to mention. OTH has no Bachelor simply called "Informatik", which is the most popular subject in the field. Nationally, Informatik had 47,228 first-semester students, up 16% between 2018 and 2024. Launching or renaming one might pull in more students than any niche program. However, it could take students away from Industrie-4.0-Informatik and Medieninformatik, which is why I left it off the list. 
+stifterverband
