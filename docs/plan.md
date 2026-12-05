@@ -44,7 +44,7 @@ Legend: grey/dark = done, blue outline = in progress, red = critical (everything
 |---|---|---|---|---|---|
 | 0 | Repo setup | both | ✅ done | – | Old "Ecommerce" branch deleted |
 | 1 | LLM baseline (GPT-6, Claude Opus 5.5, Gemini free; 3 runs each) | both | ✅ done | `baseline` / #3, `baseline-gemini` | All 9 runs rank Cybersecurity first; web search was ON; Gemini added 05.12. |
-| 2 | Module inventory from timetable PDFs | A | 🔄 next | – | PDFs stay in `data/raw/` (never commit, contain lecturer names) |
+| 2 | Module inventory from timetable PDFs | A | 🔄 in progress | `step2-modules` | 2a done: 255 modules from SS 2026 + WS 2026/27 (`modules.csv`, `modules_by_group.csv`; only the "Fächer" pages are read, no lecturer names). 2b next: map modules to candidate fields. PDFs stay in `data/raw/` (never commit) |
 | 3a | Destatis download + cleaning | A | ✅ done | `destatis` / #4 | Only winter semesters; summer adds ~15–20 % |
 | 3b | Destatis analysis: trends per subject, HAW share | A | ⬜ open | – | Treat Bavaria WS 2025/26 as special case (G9 gap) |
 | 3c | Benchmark programmes: real intake numbers | A | ⬜ open | – | Accreditation reports, university reports; check robots.txt |

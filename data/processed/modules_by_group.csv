@@ -1,0 +1,741 @@
+term,group,programme,level,semester_no,group_extra,code,name,module_code,module_name,teaching_type
+SS 2026,EI 1,Elektro- und Informationstechnik,Bachelor,1.0,,CNW,Computernetzwerke,CNW,Computernetzwerke,
+SS 2026,EI 1,Elektro- und Informationstechnik,Bachelor,1.0,,ET2_Pr,Elektrotechnik 2 (Praktikum),ET2,Elektrotechnik 2,lab
+SS 2026,EI 1,Elektro- und Informationstechnik,Bachelor,1.0,,ET2_VL,Elektrotechnik 2 (Vorlesung),ET2,Elektrotechnik 2,lecture
+SS 2026,EI 1,Elektro- und Informationstechnik,Bachelor,1.0,,INF1_Pr,Informatik 1 (Praktikum),INF1,Informatik 1,lab
+SS 2026,EI 1,Elektro- und Informationstechnik,Bachelor,1.0,,INF1_VL,Informatik 1 (Vorlesung),INF1,Informatik 1,lecture
+SS 2026,EI 1,Elektro- und Informationstechnik,Bachelor,1.0,,KON,Konstruktion,KON,Konstruktion,
+SS 2026,EI 1,Elektro- und Informationstechnik,Bachelor,1.0,,MFI1_Ue,Mathematik für Ingenieure 1 (Übung),MFI1,Mathematik für Ingenieure 1,exercise
+SS 2026,EI 1,Elektro- und Informationstechnik,Bachelor,1.0,,MFI1_Ue_Z,Mathematik für Ingenieure 1 (Zusatzübung),MFI1,Mathematik für Ingenieure 1,extra exercise
+SS 2026,EI 1,Elektro- und Informationstechnik,Bachelor,1.0,,MFI1_VL,Mathematik für Ingenieure 1 (Vorlesung),MFI1,Mathematik für Ingenieure 1,lecture
+SS 2026,EI 2,Elektro- und Informationstechnik,Bachelor,2.0,,CNW,Computernetzwerke,CNW,Computernetzwerke,
+SS 2026,EI 2,Elektro- und Informationstechnik,Bachelor,2.0,,ET2_Pr,Elektrotechnik 2 (Praktikum),ET2,Elektrotechnik 2,lab
+SS 2026,EI 2,Elektro- und Informationstechnik,Bachelor,2.0,,ET2_VL,Elektrotechnik 2 (Vorlesung),ET2,Elektrotechnik 2,lecture
+SS 2026,EI 2,Elektro- und Informationstechnik,Bachelor,2.0,,INF1_Pr,Informatik 1 (Praktikum),INF1,Informatik 1,lab
+SS 2026,EI 2,Elektro- und Informationstechnik,Bachelor,2.0,,INF1_VL,Informatik 1 (Vorlesung),INF1,Informatik 1,lecture
+SS 2026,EI 2,Elektro- und Informationstechnik,Bachelor,2.0,,KON,Konstruktion,KON,Konstruktion,
+SS 2026,EI 2,Elektro- und Informationstechnik,Bachelor,2.0,,MFI1_Ue,Mathematik für Ingenieure 1 (Übung),MFI1,Mathematik für Ingenieure 1,exercise
+SS 2026,EI 2,Elektro- und Informationstechnik,Bachelor,2.0,,MFI1_VL,Mathematik für Ingenieure 1 (Vorlesung),MFI1,Mathematik für Ingenieure 1,lecture
+SS 2026,EI 2,Elektro- und Informationstechnik,Bachelor,2.0,,MFI2_Ue,Mathematik für Ingenieure 2 (Übung),MFI2,Mathematik für Ingenieure 2,exercise
+SS 2026,EI 2,Elektro- und Informationstechnik,Bachelor,2.0,,MFI2_VL,Mathematik für Ingenieure 2 (Vorlesung),MFI2,Mathematik für Ingenieure 2,lecture
+SS 2026,EI 3,Elektro- und Informationstechnik,Bachelor,3.0,,DSV_Pr,Digitale Signalverarbeitung (Praktikum),DSV,Digitale Signalverarbeitung,lab
+SS 2026,EI 3,Elektro- und Informationstechnik,Bachelor,3.0,,DSV_VL,Digitale Signalverarbeitung (Vorlesung),DSV,Digitale Signalverarbeitung,lecture
+SS 2026,EI 3,Elektro- und Informationstechnik,Bachelor,3.0,,EBS2_Pr,Elektronische Bauelemente und Schaltungstechnik 2 (Praktikum),EBS2,Elektronische Bauelemente und Schaltungstechnik 2,lab
+SS 2026,EI 3,Elektro- und Informationstechnik,Bachelor,3.0,,EBS2_VL,Elektronische Bauelemente und Schaltungstechnik 2 (Vorlesung),EBS2,Elektronische Bauelemente und Schaltungstechnik 2,lecture
+SS 2026,EI 3,Elektro- und Informationstechnik,Bachelor,3.0,,EMT_Pr,Elektrische Messtechnik (Praktikum),EMT,Elektrische Messtechnik,lab
+SS 2026,EI 3,Elektro- und Informationstechnik,Bachelor,3.0,,EMT_VL,Elektrische Messtechnik (Vorlesung),EMT,Elektrische Messtechnik,lecture
+SS 2026,EI 3,Elektro- und Informationstechnik,Bachelor,3.0,,ESY_Pr,Embedded Systems (Praktikum),ESY,Embedded Systems,lab
+SS 2026,EI 3,Elektro- und Informationstechnik,Bachelor,3.0,,ESY_VL,Embedded Systems (Vorlesung),ESY,Embedded Systems,lecture
+SS 2026,EI 3,Elektro- und Informationstechnik,Bachelor,3.0,,MFI2_Ue,Mathematik für Ingenieure 2 (Übung),MFI2,Mathematik für Ingenieure 2,exercise
+SS 2026,EI 3,Elektro- und Informationstechnik,Bachelor,3.0,,MFI2_VL,Mathematik für Ingenieure 2 (Vorlesung),MFI2,Mathematik für Ingenieure 2,lecture
+SS 2026,EI 3,Elektro- und Informationstechnik,Bachelor,3.0,,REG,Regelungstechnik,REG,Regelungstechnik,
+SS 2026,EI 3,Elektro- und Informationstechnik,Bachelor,3.0,,SDS,Simulation dynamischer Systeme,SDS,Simulation dynamischer Systeme,
+SS 2026,EI 4,Elektro- und Informationstechnik,Bachelor,4.0,,DSV_Pr,Digitale Signalverarbeitung (Praktikum),DSV,Digitale Signalverarbeitung,lab
+SS 2026,EI 4,Elektro- und Informationstechnik,Bachelor,4.0,,DSV_VL,Digitale Signalverarbeitung (Vorlesung),DSV,Digitale Signalverarbeitung,lecture
+SS 2026,EI 4,Elektro- und Informationstechnik,Bachelor,4.0,,EBS2_Pr,Elektronische Bauelemente und Schaltungstechnik 2 (Praktikum),EBS2,Elektronische Bauelemente und Schaltungstechnik 2,lab
+SS 2026,EI 4,Elektro- und Informationstechnik,Bachelor,4.0,,EBS2_VL,Elektronische Bauelemente und Schaltungstechnik 2 (Vorlesung),EBS2,Elektronische Bauelemente und Schaltungstechnik 2,lecture
+SS 2026,EI 4,Elektro- und Informationstechnik,Bachelor,4.0,,EMT_Pr,Elektrische Messtechnik (Praktikum),EMT,Elektrische Messtechnik,lab
+SS 2026,EI 4,Elektro- und Informationstechnik,Bachelor,4.0,,EMT_VL,Elektrische Messtechnik (Vorlesung),EMT,Elektrische Messtechnik,lecture
+SS 2026,EI 4,Elektro- und Informationstechnik,Bachelor,4.0,,ESY_Pr,Embedded Systems (Praktikum),ESY,Embedded Systems,lab
+SS 2026,EI 4,Elektro- und Informationstechnik,Bachelor,4.0,,ESY_VL,Embedded Systems (Vorlesung),ESY,Embedded Systems,lecture
+SS 2026,EI 4,Elektro- und Informationstechnik,Bachelor,4.0,,FZA,Fahrzeugautomatisierung,FZA,Fahrzeugautomatisierung,
+SS 2026,EI 4,Elektro- und Informationstechnik,Bachelor,4.0,,REG,Regelungstechnik,REG,Regelungstechnik,
+SS 2026,EI 4,Elektro- und Informationstechnik,Bachelor,4.0,,SDS,Simulation dynamischer Systeme,SDS,Simulation dynamischer Systeme,
+SS 2026,EI 4,Elektro- und Informationstechnik,Bachelor,4.0,,WA,Wissenschaftliches Arbeiten,WA,Wissenschaftliches Arbeiten,
+SS 2026,EI 5,Elektro- und Informationstechnik,Bachelor,5.0,,WA,Wissenschaftliches Arbeiten,WA,Wissenschaftliches Arbeiten,
+SS 2026,EI 6,Elektro- und Informationstechnik,Bachelor,6.0,,AUT,Automatisierungstechnik Grundlagen,AUT,Automatisierungstechnik Grundlagen,
+SS 2026,EI 6,Elektro- und Informationstechnik,Bachelor,6.0,,CPS_2,Cyberphysische Systeme 2,CPS_2,Cyberphysische Systeme 2,
+SS 2026,EI 6,Elektro- und Informationstechnik,Bachelor,6.0,,EET_Pr,Elektrische Energietechnik (Praktikum),EET,Elektrische Energietechnik,lab
+SS 2026,EI 6,Elektro- und Informationstechnik,Bachelor,6.0,,EET_VL,Elektrische Energietechnik (Vorlesung),EET,Elektrische Energietechnik,lecture
+SS 2026,EI 6,Elektro- und Informationstechnik,Bachelor,6.0,,EMA_Pr,Elektrische Maschinen und Antriebe (Praktikum),EMA,Elektrische Maschinen und Antriebe,lab
+SS 2026,EI 6,Elektro- und Informationstechnik,Bachelor,6.0,,EMA_VL,Elektrische Maschinen und Antriebe (Vorlesung),EMA,Elektrische Maschinen und Antriebe,lecture
+SS 2026,EI 6,Elektro- und Informationstechnik,Bachelor,6.0,,FZA,Fahrzeugautomatisierung,FZA,Fahrzeugautomatisierung,
+SS 2026,EI 6,Elektro- und Informationstechnik,Bachelor,6.0,,HFT,Hochfrequenztechnik,HFT,Hochfrequenztechnik,
+SS 2026,EI 6,Elektro- und Informationstechnik,Bachelor,6.0,,IKT_Pr,Industrielle Kommunikationstechnik (Praktikum),IKT,Industrielle Kommunikationstechnik,lab
+SS 2026,EI 6,Elektro- und Informationstechnik,Bachelor,6.0,,IKT_VL,Industrielle Kommunikationstechnik (Vorlesung),IKT,Industrielle Kommunikationstechnik,lecture
+SS 2026,EI 6,Elektro- und Informationstechnik,Bachelor,6.0,,OES,Optoelektronische Systeme,OES,Optoelektronische Systeme,
+SS 2026,EI 6,Elektro- und Informationstechnik,Bachelor,6.0,,PS,Praxisseminar,PS,Praxisseminar,
+SS 2026,EI 6,Elektro- und Informationstechnik,Bachelor,6.0,,SPS,Speicherprogrammierbare Steuerungen,SPS,Speicherprogrammierbare Steuerungen,
+SS 2026,GI 2,Geoinformatik und Landmanagement,Bachelor,2.0,,CAD,CAD,CAD,CAD,
+SS 2026,GI 2,Geoinformatik und Landmanagement,Bachelor,2.0,,DBS,Datenbanksysteme,DBS,Datenbanksysteme,
+SS 2026,GI 2,Geoinformatik und Landmanagement,Bachelor,2.0,,GMATH,Geo-Mathematik,GMATH,Geo-Mathematik,
+SS 2026,GI 2,Geoinformatik und Landmanagement,Bachelor,2.0,,GPROG,Geo-Programmierung,GPROG,Geo-Programmierung,
+SS 2026,GI 2,Geoinformatik und Landmanagement,Bachelor,2.0,,MFI1_Ue,Mathematik für Ingenieure 1 (Übung),MFI1,Mathematik für Ingenieure 1,exercise
+SS 2026,GI 2,Geoinformatik und Landmanagement,Bachelor,2.0,,MFI1_VL,Mathematik für Ingenieure 1 (Vorlesung),MFI1,Mathematik für Ingenieure 1,lecture
+SS 2026,GI 2,Geoinformatik und Landmanagement,Bachelor,2.0,,VK2_Pr,Vermessungskunde 2 (Praktikum),VK2,Vermessungskunde 2,lab
+SS 2026,GI 2,Geoinformatik und Landmanagement,Bachelor,2.0,,VK2_VL,Vermessungskunde 2 (Vorlesung),VK2,Vermessungskunde 2,lecture
+SS 2026,GI 4 - GI,Geoinformatik und Landmanagement,Bachelor,4.0,GI,FE,Fernerkundung,FE,Fernerkundung,
+SS 2026,GI 4 - GI,Geoinformatik und Landmanagement,Bachelor,4.0,GI,PHOTO,Photogrammetrie,PHOTO,Photogrammetrie,
+SS 2026,GI 4 - GI,Geoinformatik und Landmanagement,Bachelor,4.0,GI,PMA,Projektmanagement und agile Entwicklungsmethoden,PMA,Projektmanagement und agile Entwicklungsmethoden,
+SS 2026,GI 4 - GI,Geoinformatik und Landmanagement,Bachelor,4.0,GI,PRP,"Projektmanagement, Rhetorik und Präsentation",PRP,"Projektmanagement, Rhetorik und Präsentation",
+SS 2026,GI 4 - GI,Geoinformatik und Landmanagement,Bachelor,4.0,GI,SATPOS,Satellitenpositionierung,SATPOS,Satellitenpositionierung,
+SS 2026,GI 6 - GI,Geoinformatik und Landmanagement,Bachelor,6.0,GI,BAS,Bachelorseminar,BAS,Bachelorseminar,
+SS 2026,GI 6 - GI,Geoinformatik und Landmanagement,Bachelor,6.0,GI,CNW,Computernetzwerke,CNW,Computernetzwerke,
+SS 2026,GI 6 - GI,Geoinformatik und Landmanagement,Bachelor,6.0,GI,GDA,Geo Data Analytics,GDA,Geo Data Analytics,
+SS 2026,GI 6 - GI,Geoinformatik und Landmanagement,Bachelor,6.0,GI,GDM,Geodatenmanagement,GDM,Geodatenmanagement,
+SS 2026,GI 6 - GI,Geoinformatik und Landmanagement,Bachelor,6.0,GI,GIP,Geoinformatik-Projekt,GIP,Geoinformatik-Projekt,
+SS 2026,GI 6 - GI,Geoinformatik und Landmanagement,Bachelor,6.0,GI,IV_Pr,Informationsvisualisierung (Praktikum),IV,Informationsvisualisierung,lab
+SS 2026,GI 6 - GI,Geoinformatik und Landmanagement,Bachelor,6.0,GI,IV_VL,Informationsvisualisierung (Vorlesung),IV,Informationsvisualisierung,lecture
+SS 2026,GI 6 - GI,Geoinformatik und Landmanagement,Bachelor,6.0,GI,KRY,Kryptographie,KRY,Kryptographie,
+SS 2026,GI 6 - GI,Geoinformatik und Landmanagement,Bachelor,6.0,GI,LEW,Ländliche Entwicklung,LEW,Ländliche Entwicklung,
+SS 2026,GI 6 - GI,Geoinformatik und Landmanagement,Bachelor,6.0,GI,ML1,Machine Learning 1,ML1,Machine Learning 1,
+SS 2026,GI 6 - GI,Geoinformatik und Landmanagement,Bachelor,6.0,GI,PS,Praxisseminar,PS,Praxisseminar,
+SS 2026,GI 6 - GI,Geoinformatik und Landmanagement,Bachelor,6.0,GI,WAE,Web-Anwendungsentwicklung,WAE,Web-Anwendungsentwicklung,
+SS 2026,GI 6 - GI,Geoinformatik und Landmanagement,Bachelor,6.0,GI,WBS_Pr,Websysteme (Praktikum),WBS,Websysteme,lab
+SS 2026,GI 6 - GI,Geoinformatik und Landmanagement,Bachelor,6.0,GI,WBS_VL,Websysteme (Vorlesung),WBS,Websysteme,lecture
+SS 2026,GI 6 - GI,Geoinformatik und Landmanagement,Bachelor,6.0,GI,WCT_Pr,Web-Client-Technologien (Praktikum),WCT,Web-Client-Technologien,lab
+SS 2026,GI 6 - GI,Geoinformatik und Landmanagement,Bachelor,6.0,GI,WCT_VL,Web-Client-Technologien (Vorlesung),WCT,Web-Client-Technologien,lecture
+SS 2026,GI 4 - LM,Geoinformatik und Landmanagement,Bachelor,4.0,LM,FE,Fernerkundung,FE,Fernerkundung,
+SS 2026,GI 4 - LM,Geoinformatik und Landmanagement,Bachelor,4.0,LM,LEW,Ländliche Entwicklung,LEW,Ländliche Entwicklung,
+SS 2026,GI 4 - LM,Geoinformatik und Landmanagement,Bachelor,4.0,LM,PHOTO,Photogrammetrie,PHOTO,Photogrammetrie,
+SS 2026,GI 4 - LM,Geoinformatik und Landmanagement,Bachelor,4.0,LM,PMA,Projektmanagement und agile Entwicklungsmethoden,PMA,Projektmanagement und agile Entwicklungsmethoden,
+SS 2026,GI 4 - LM,Geoinformatik und Landmanagement,Bachelor,4.0,LM,PRP,"Projektmanagement, Rhetorik und Präsentation",PRP,"Projektmanagement, Rhetorik und Präsentation",
+SS 2026,GI 4 - LM,Geoinformatik und Landmanagement,Bachelor,4.0,LM,RM,Regionalmanagement,RM,Regionalmanagement,
+SS 2026,GI 4 - LM,Geoinformatik und Landmanagement,Bachelor,4.0,LM,SATPOS,Satellitenpositionierung,SATPOS,Satellitenpositionierung,
+SS 2026,GI 6 - LM,Geoinformatik und Landmanagement,Bachelor,6.0,LM,BAS,Bachelorseminar,BAS,Bachelorseminar,
+SS 2026,GI 6 - LM,Geoinformatik und Landmanagement,Bachelor,6.0,LM,GDM,Geodatenmanagement,GDM,Geodatenmanagement,
+SS 2026,GI 6 - LM,Geoinformatik und Landmanagement,Bachelor,6.0,LM,INB,Ingenieurbau,INB,Ingenieurbau,
+SS 2026,GI 6 - LM,Geoinformatik und Landmanagement,Bachelor,6.0,LM,IVS,Ingenieurvermessung und Sensorik,IVS,Ingenieurvermessung und Sensorik,
+SS 2026,GI 6 - LM,Geoinformatik und Landmanagement,Bachelor,6.0,LM,PS,Praxisseminar,PS,Praxisseminar,
+SS 2026,GI 6 - LM,Geoinformatik und Landmanagement,Bachelor,6.0,LM,RM,Regionalmanagement,RM,Regionalmanagement,
+SS 2026,GI 6 - LM,Geoinformatik und Landmanagement,Bachelor,6.0,LM,VK3,Vermessungskunde 3,VK3,Vermessungskunde 3,
+SS 2026,GI 6 - LM,Geoinformatik und Landmanagement,Bachelor,6.0,LM,VPGL,Vertiefungsprojekt,VPGL,Vertiefungsprojekt,
+SS 2026,II 2,Industrie-4.0-Informatik,Bachelor,2.0,,BSY,Betriebssysteme,BSY,Betriebssysteme,
+SS 2026,II 2,Industrie-4.0-Informatik,Bachelor,2.0,,DBS,Datenbanksysteme,DBS,Datenbanksysteme,
+SS 2026,II 2,Industrie-4.0-Informatik,Bachelor,2.0,,IETP,Informationsethik und Technikphilosophie,IETP,Informationsethik und Technikphilosophie,
+SS 2026,II 2,Industrie-4.0-Informatik,Bachelor,2.0,,MA2_Ue,Mathematik 2 (Übung),MA2,Mathematik 2,exercise
+SS 2026,II 2,Industrie-4.0-Informatik,Bachelor,2.0,,MA2_Ue_Z,Mathematik 2 (Zusatzübung),MA2,Mathematik 2,extra exercise
+SS 2026,II 2,Industrie-4.0-Informatik,Bachelor,2.0,,MA2_VL,Mathematik 2 (Vorlesung),MA2,Mathematik 2,lecture
+SS 2026,II 2,Industrie-4.0-Informatik,Bachelor,2.0,,MFI1_Ue,Mathematik für Ingenieure 1 (Übung),MFI1,Mathematik für Ingenieure 1,exercise
+SS 2026,II 2,Industrie-4.0-Informatik,Bachelor,2.0,,MFI1_VL,Mathematik für Ingenieure 1 (Vorlesung),MFI1,Mathematik für Ingenieure 1,lecture
+SS 2026,II 2,Industrie-4.0-Informatik,Bachelor,2.0,,PGM2_Pr,Programmierung 2 (Praktikum),PGM2,Programmierung 2,lab
+SS 2026,II 2,Industrie-4.0-Informatik,Bachelor,2.0,,PGM2_VL,Programmierung 2 (Vorlesung),PGM2,Programmierung 2,lecture
+SS 2026,II 2,Industrie-4.0-Informatik,Bachelor,2.0,,STO_Ue,Stochastik (Übung),STO,Stochastik,exercise
+SS 2026,II 2,Industrie-4.0-Informatik,Bachelor,2.0,,STO_VL,Stochastik (Vorlesung),STO,Stochastik,lecture
+SS 2026,II 4,Industrie-4.0-Informatik,Bachelor,4.0,,BCN,"BigData, Cloud & NoSQL",BCN,"BigData, Cloud & NoSQL",
+SS 2026,II 4,Industrie-4.0-Informatik,Bachelor,4.0,,BOP,Benutzeroberflächenprogrammierung,BOP,Benutzeroberflächenprogrammierung,
+SS 2026,II 4,Industrie-4.0-Informatik,Bachelor,4.0,,ESY_Pr,Embedded Systems (Praktikum),ESY,Embedded Systems,lab
+SS 2026,II 4,Industrie-4.0-Informatik,Bachelor,4.0,,ESY_VL,Embedded Systems (Vorlesung),ESY,Embedded Systems,lecture
+SS 2026,II 4,Industrie-4.0-Informatik,Bachelor,4.0,,IKT_Pr,Industrielle Kommunikationstechnik (Praktikum),IKT,Industrielle Kommunikationstechnik,lab
+SS 2026,II 4,Industrie-4.0-Informatik,Bachelor,4.0,,IKT_VL,Industrielle Kommunikationstechnik (Vorlesung),IKT,Industrielle Kommunikationstechnik,lecture
+SS 2026,II 4,Industrie-4.0-Informatik,Bachelor,4.0,,KRY,Kryptographie,KRY,Kryptographie,
+SS 2026,II 4,Industrie-4.0-Informatik,Bachelor,4.0,,MAUC_Pr,Mobile and Ubiquitous Computing (Praktikum),MAUC,Mobile and Ubiquitous Computing,lab
+SS 2026,II 4,Industrie-4.0-Informatik,Bachelor,4.0,,MAUC_VL,Mobile and Ubiquitous Computing (Vorlesung),MAUC,Mobile and Ubiquitous Computing,lecture
+SS 2026,II 4,Industrie-4.0-Informatik,Bachelor,4.0,,ML1,Machine Learning 1,ML1,Machine Learning 1,
+SS 2026,II 4,Industrie-4.0-Informatik,Bachelor,4.0,,PC,Physical Computing,PC,Physical Computing,
+SS 2026,II 4,Industrie-4.0-Informatik,Bachelor,4.0,,PMA,Projektmanagement und agile Entwicklungsmethoden,PMA,Projektmanagement und agile Entwicklungsmethoden,
+SS 2026,II 4,Industrie-4.0-Informatik,Bachelor,4.0,,RTI,Einführung in die Systemtheorie und Regelungstechnik,RTI,Einführung in die Systemtheorie und Regelungstechnik,
+SS 2026,II 6,Industrie-4.0-Informatik,Bachelor,6.0,,BAS,Bachelorseminar,BAS,Bachelorseminar,
+SS 2026,II 6,Industrie-4.0-Informatik,Bachelor,6.0,,CPS_2,Cyberphysische Systeme 2,CPS_2,Cyberphysische Systeme 2,
+SS 2026,II 6,Industrie-4.0-Informatik,Bachelor,6.0,,EMOB,Grundlagen Elektromobilität,EMOB,Grundlagen Elektromobilität,
+SS 2026,II 6,Industrie-4.0-Informatik,Bachelor,6.0,,FZA,Fahrzeugautomatisierung,FZA,Fahrzeugautomatisierung,
+SS 2026,II 6,Industrie-4.0-Informatik,Bachelor,6.0,,KRY,Kryptographie,KRY,Kryptographie,
+SS 2026,II 6,Industrie-4.0-Informatik,Bachelor,6.0,,PS,Praxisseminar,PS,Praxisseminar,
+SS 2026,II 6,Industrie-4.0-Informatik,Bachelor,6.0,,SWE_2,Software-Engineering 2,SWE_2,Software-Engineering 2,
+SS 2026,II 6,Industrie-4.0-Informatik,Bachelor,6.0,,SWP,Software-Projekt,SWP,Software-Projekt,
+SS 2026,II 6,Industrie-4.0-Informatik,Bachelor,6.0,,WAE,Web-Anwendungsentwicklung,WAE,Web-Anwendungsentwicklung,
+SS 2026,MI 2,Medieninformatik,Bachelor,2.0,,BSY,Betriebssysteme,BSY,Betriebssysteme,
+SS 2026,MI 2,Medieninformatik,Bachelor,2.0,,DBS,Datenbanksysteme,DBS,Datenbanksysteme,
+SS 2026,MI 2,Medieninformatik,Bachelor,2.0,,MA2_Ue,Mathematik 2 (Übung),MA2,Mathematik 2,exercise
+SS 2026,MI 2,Medieninformatik,Bachelor,2.0,,MA2_Ue_Z,Mathematik 2 (Zusatzübung),MA2,Mathematik 2,extra exercise
+SS 2026,MI 2,Medieninformatik,Bachelor,2.0,,MA2_VL,Mathematik 2 (Vorlesung),MA2,Mathematik 2,lecture
+SS 2026,MI 2,Medieninformatik,Bachelor,2.0,,MFI1_Ue,Mathematik für Ingenieure 1 (Übung),MFI1,Mathematik für Ingenieure 1,exercise
+SS 2026,MI 2,Medieninformatik,Bachelor,2.0,,MFI1_VL,Mathematik für Ingenieure 1 (Vorlesung),MFI1,Mathematik für Ingenieure 1,lecture
+SS 2026,MI 2,Medieninformatik,Bachelor,2.0,,PGM2_Pr,Programmierung 2 (Praktikum),PGM2,Programmierung 2,lab
+SS 2026,MI 2,Medieninformatik,Bachelor,2.0,,PGM2_VL,Programmierung 2 (Vorlesung),PGM2,Programmierung 2,lecture
+SS 2026,MI 2,Medieninformatik,Bachelor,2.0,,STO_Ue,Stochastik (Übung),STO,Stochastik,exercise
+SS 2026,MI 2,Medieninformatik,Bachelor,2.0,,STO_VL,Stochastik (Vorlesung),STO,Stochastik,lecture
+SS 2026,MI 2,Medieninformatik,Bachelor,2.0,,WBS_Pr,Websysteme (Praktikum),WBS,Websysteme,lab
+SS 2026,MI 2,Medieninformatik,Bachelor,2.0,,WBS_VL,Websysteme (Vorlesung),WBS,Websysteme,lecture
+SS 2026,MI 2,Medieninformatik,Bachelor,2.0,,WCT_Pr,Web-Client-Technologien (Praktikum),WCT,Web-Client-Technologien,lab
+SS 2026,MI 2,Medieninformatik,Bachelor,2.0,,WCT_VL,Web-Client-Technologien (Vorlesung),WCT,Web-Client-Technologien,lecture
+SS 2026,MI 4,Medieninformatik,Bachelor,4.0,,BOP,Benutzeroberflächenprogrammierung,BOP,Benutzeroberflächenprogrammierung,
+SS 2026,MI 4,Medieninformatik,Bachelor,4.0,,IETP,Informationsethik und Technikphilosophie,IETP,Informationsethik und Technikphilosophie,
+SS 2026,MI 4,Medieninformatik,Bachelor,4.0,,IV_Pr,Informationsvisualisierung (Praktikum),IV,Informationsvisualisierung,lab
+SS 2026,MI 4,Medieninformatik,Bachelor,4.0,,IV_VL,Informationsvisualisierung (Vorlesung),IV,Informationsvisualisierung,lecture
+SS 2026,MI 4,Medieninformatik,Bachelor,4.0,,MAUC_Pr,Mobile and Ubiquitous Computing (Praktikum),MAUC,Mobile and Ubiquitous Computing,lab
+SS 2026,MI 4,Medieninformatik,Bachelor,4.0,,MAUC_VL,Mobile and Ubiquitous Computing (Vorlesung),MAUC,Mobile and Ubiquitous Computing,lecture
+SS 2026,MI 4,Medieninformatik,Bachelor,4.0,,ML1,Machine Learning 1,ML1,Machine Learning 1,
+SS 2026,MI 4,Medieninformatik,Bachelor,4.0,,PC,Physical Computing,PC,Physical Computing,
+SS 2026,MI 4,Medieninformatik,Bachelor,4.0,,PMA,Projektmanagement und agile Entwicklungsmethoden,PMA,Projektmanagement und agile Entwicklungsmethoden,
+SS 2026,MI 4,Medieninformatik,Bachelor,4.0,,SD,Screen Design,SD,Screen Design,
+SS 2026,MI 6,Medieninformatik,Bachelor,6.0,,BAS,Bachelorseminar,BAS,Bachelorseminar,
+SS 2026,MI 6,Medieninformatik,Bachelor,6.0,,MCI,Mensch-Computer-Interaktion,MCI,Mensch-Computer-Interaktion,
+SS 2026,MI 6,Medieninformatik,Bachelor,6.0,,PC,Physical Computing,PC,Physical Computing,
+SS 2026,MI 6,Medieninformatik,Bachelor,6.0,,PS,Praxisseminar,PS,Praxisseminar,
+SS 2026,MI 6,Medieninformatik,Bachelor,6.0,,SWE_2,Software-Engineering 2,SWE_2,Software-Engineering 2,
+SS 2026,MI 6,Medieninformatik,Bachelor,6.0,,SWP,Software-Projekt,SWP,Software-Projekt,
+SS 2026,MI 6,Medieninformatik,Bachelor,6.0,,WAE,Web-Anwendungsentwicklung,WAE,Web-Anwendungsentwicklung,
+SS 2026,MT 1,Medienproduktion und Medientechnik,Bachelor,1.0,,ET,Elektrotechnik,ET,Elektrotechnik,
+SS 2026,MT 1,Medienproduktion und Medientechnik,Bachelor,1.0,,MA2_Ue,Mathematik 2 (Übung),MA2,Mathematik 2,exercise
+SS 2026,MT 1,Medienproduktion und Medientechnik,Bachelor,1.0,,MA2_VL,Mathematik 2 (Vorlesung),MA2,Mathematik 2,lecture
+SS 2026,MT 1,Medienproduktion und Medientechnik,Bachelor,1.0,,MM,Medienmarketing,MM,Medienmarketing,
+SS 2026,MT 1,Medienproduktion und Medientechnik,Bachelor,1.0,,MPT_Pr,Grundlagen der Medienproduktion und Medientechnik (Praktikum),MPT,Grundlagen der Medienproduktion und Medientechnik,lab
+SS 2026,MT 1,Medienproduktion und Medientechnik,Bachelor,1.0,,MPT_VL,Grundlagen der Medienproduktion und Medientechnik (Vorlesung),MPT,Grundlagen der Medienproduktion und Medientechnik,lecture
+SS 2026,MT 1,Medienproduktion und Medientechnik,Bachelor,1.0,,WBS_Pr,Websysteme (Praktikum),WBS,Websysteme,lab
+SS 2026,MT 1,Medienproduktion und Medientechnik,Bachelor,1.0,,WBS_VL,Websysteme (Vorlesung),WBS,Websysteme,lecture
+SS 2026,MT 1,Medienproduktion und Medientechnik,Bachelor,1.0,,WCT_Pr,Web-Client-Technologien (Praktikum),WCT,Web-Client-Technologien,lab
+SS 2026,MT 1,Medienproduktion und Medientechnik,Bachelor,1.0,,WCT_VL,Web-Client-Technologien (Vorlesung),WCT,Web-Client-Technologien,lecture
+SS 2026,MT 2,Medienproduktion und Medientechnik,Bachelor,2.0,,ET,Elektrotechnik,ET,Elektrotechnik,
+SS 2026,MT 2,Medienproduktion und Medientechnik,Bachelor,2.0,,GDSV,Grundlagen der digitalen Signalverarbeitung,GDSV,Grundlagen der digitalen Signalverarbeitung,
+SS 2026,MT 2,Medienproduktion und Medientechnik,Bachelor,2.0,,MA2_Ue,Mathematik 2 (Übung),MA2,Mathematik 2,exercise
+SS 2026,MT 2,Medienproduktion und Medientechnik,Bachelor,2.0,,MA2_Ue_Z,Mathematik 2 (Zusatzübung),MA2,Mathematik 2,extra exercise
+SS 2026,MT 2,Medienproduktion und Medientechnik,Bachelor,2.0,,MA2_VL,Mathematik 2 (Vorlesung),MA2,Mathematik 2,lecture
+SS 2026,MT 2,Medienproduktion und Medientechnik,Bachelor,2.0,,MLG_Pr,Medienlehre und Mediengestaltung (Praktikum),MLG,Medienlehre und Mediengestaltung,lab
+SS 2026,MT 2,Medienproduktion und Medientechnik,Bachelor,2.0,,MLG_VL,Medienlehre und Mediengestaltung (Vorlesung),MLG,Medienlehre und Mediengestaltung,lecture
+SS 2026,MT 2,Medienproduktion und Medientechnik,Bachelor,2.0,,MPT_Pr,Grundlagen der Medienproduktion und Medientechnik (Praktikum),MPT,Grundlagen der Medienproduktion und Medientechnik,lab
+SS 2026,MT 2,Medienproduktion und Medientechnik,Bachelor,2.0,,MPT_VL,Grundlagen der Medienproduktion und Medientechnik (Vorlesung),MPT,Grundlagen der Medienproduktion und Medientechnik,lecture
+SS 2026,MT 2,Medienproduktion und Medientechnik,Bachelor,2.0,,WBS_Pr,Websysteme (Praktikum),WBS,Websysteme,lab
+SS 2026,MT 2,Medienproduktion und Medientechnik,Bachelor,2.0,,WBS_VL,Websysteme (Vorlesung),WBS,Websysteme,lecture
+SS 2026,MT 2,Medienproduktion und Medientechnik,Bachelor,2.0,,WCT_Pr,Web-Client-Technologien (Praktikum),WCT,Web-Client-Technologien,lab
+SS 2026,MT 2,Medienproduktion und Medientechnik,Bachelor,2.0,,WCT_VL,Web-Client-Technologien (Vorlesung),WCT,Web-Client-Technologien,lecture
+SS 2026,MT 3,Medienproduktion und Medientechnik,Bachelor,3.0,,CMDD,Crossmedia,CMDD,Crossmedia,
+SS 2026,MT 3,Medienproduktion und Medientechnik,Bachelor,3.0,,GDSV,Grundlagen der digitalen Signalverarbeitung,GDSV,Grundlagen der digitalen Signalverarbeitung,
+SS 2026,MT 3,Medienproduktion und Medientechnik,Bachelor,3.0,,MLG_Pr,Medienlehre und Mediengestaltung (Praktikum),MLG,Medienlehre und Mediengestaltung,lab
+SS 2026,MT 3,Medienproduktion und Medientechnik,Bachelor,3.0,,MLG_VL,Medienlehre und Mediengestaltung (Vorlesung),MLG,Medienlehre und Mediengestaltung,lecture
+SS 2026,MT 3,Medienproduktion und Medientechnik,Bachelor,3.0,,MPT_Pr,Grundlagen der Medienproduktion und Medientechnik (Praktikum),MPT,Grundlagen der Medienproduktion und Medientechnik,lab
+SS 2026,MT 3,Medienproduktion und Medientechnik,Bachelor,3.0,,MPT_VL,Grundlagen der Medienproduktion und Medientechnik (Vorlesung),MPT,Grundlagen der Medienproduktion und Medientechnik,lecture
+SS 2026,MT 4,Medienproduktion und Medientechnik,Bachelor,4.0,,AMD,Projekt: Animation / Motion Design,AMD,Projekt: Animation / Motion Design,
+SS 2026,MT 4,Medienproduktion und Medientechnik,Bachelor,4.0,,APV,Audioproduktion für Veranstaltungen,APV,Audioproduktion für Veranstaltungen,
+SS 2026,MT 4,Medienproduktion und Medientechnik,Bachelor,4.0,,CE,Content-Entwicklung,CE,Content-Entwicklung,
+SS 2026,MT 4,Medienproduktion und Medientechnik,Bachelor,4.0,,CE_VL,Content-Entwicklung (Vorlesung),CE,Content-Entwicklung,lecture
+SS 2026,MT 4,Medienproduktion und Medientechnik,Bachelor,4.0,,CMDD,Crossmedia,CMDD,Crossmedia,
+SS 2026,MT 4,Medienproduktion und Medientechnik,Bachelor,4.0,,CTV,1-2-3 Campus TV,CTV,1-2-3 Campus TV,
+SS 2026,MT 4,Medienproduktion und Medientechnik,Bachelor,4.0,,GCM,Grundlagen Compositing und Motiondesign,GCM,Grundlagen Compositing und Motiondesign,
+SS 2026,MT 4,Medienproduktion und Medientechnik,Bachelor,4.0,,KBT,Kreatitivät in der Beleuchtungstechnik,KBT,Kreatitivät in der Beleuchtungstechnik,
+SS 2026,MT 4,Medienproduktion und Medientechnik,Bachelor,4.0,,SAM,Sounddesign bei AV-Medien,SAM,Sounddesign bei AV-Medien,
+SS 2026,MT 4,Medienproduktion und Medientechnik,Bachelor,4.0,,TVP,TV-Produktion und -Redaktion,TVP,TV-Produktion und -Redaktion,
+SS 2026,MT 4,Medienproduktion und Medientechnik,Bachelor,4.0,,VFX,Visuelle Effekte für Bewegtbild,VFX,Visuelle Effekte für Bewegtbild,
+SS 2026,MT 5,Medienproduktion und Medientechnik,Bachelor,5.0,,CE,Content-Entwicklung,CE,Content-Entwicklung,
+SS 2026,MT 5,Medienproduktion und Medientechnik,Bachelor,5.0,,CE_VL,Content-Entwicklung (Vorlesung),CE,Content-Entwicklung,lecture
+SS 2026,MT 5,Medienproduktion und Medientechnik,Bachelor,5.0,,COG,Color Grading,COG,Color Grading,
+SS 2026,MT 5,Medienproduktion und Medientechnik,Bachelor,5.0,,TVP,TV-Produktion und -Redaktion,TVP,TV-Produktion und -Redaktion,
+SS 2026,MT 5,Medienproduktion und Medientechnik,Bachelor,5.0,,UK,Unternehmenskommunikation,UK,Unternehmenskommunikation,
+SS 2026,MT 5,Medienproduktion und Medientechnik,Bachelor,5.0,,VC_Pr,Visual Computing (Praktikum),VC,Visual Computing,lab
+SS 2026,MT 5,Medienproduktion und Medientechnik,Bachelor,5.0,,VC_VL,Visual Computing (Vorlesung),VC,Visual Computing,lecture
+SS 2026,MT 6,Medienproduktion und Medientechnik,Bachelor,6.0,,AMD,Projekt: Animation / Motion Design,AMD,Projekt: Animation / Motion Design,
+SS 2026,MT 6,Medienproduktion und Medientechnik,Bachelor,6.0,,BAS_MT,Bachelorseminar für Medientechnik,BAS_MT,Bachelorseminar für Medientechnik,
+SS 2026,MT 6,Medienproduktion und Medientechnik,Bachelor,6.0,,COG,Color Grading,COG,Color Grading,
+SS 2026,MT 6,Medienproduktion und Medientechnik,Bachelor,6.0,,CTV,1-2-3 Campus TV,CTV,1-2-3 Campus TV,
+SS 2026,MT 6,Medienproduktion und Medientechnik,Bachelor,6.0,,ETH,Ethik in der Medientechnik,ETH,Ethik in der Medientechnik,
+SS 2026,MT 6,Medienproduktion und Medientechnik,Bachelor,6.0,,GCM,Grundlagen Compositing und Motiondesign,GCM,Grundlagen Compositing und Motiondesign,
+SS 2026,MT 6,Medienproduktion und Medientechnik,Bachelor,6.0,,KBT,Kreatitivät in der Beleuchtungstechnik,KBT,Kreatitivät in der Beleuchtungstechnik,
+SS 2026,MT 6,Medienproduktion und Medientechnik,Bachelor,6.0,,MM,Medienmarketing,MM,Medienmarketing,
+SS 2026,MT 6,Medienproduktion und Medientechnik,Bachelor,6.0,,SAM,Sounddesign bei AV-Medien,SAM,Sounddesign bei AV-Medien,
+SS 2026,MT 6,Medienproduktion und Medientechnik,Bachelor,6.0,,UK,Unternehmenskommunikation,UK,Unternehmenskommunikation,
+SS 2026,MT 6,Medienproduktion und Medientechnik,Bachelor,6.0,,VC_Pr,Visual Computing (Praktikum),VC,Visual Computing,lab
+SS 2026,MT 6,Medienproduktion und Medientechnik,Bachelor,6.0,,VC_VL,Visual Computing (Vorlesung),VC,Visual Computing,lecture
+SS 2026,MT 6,Medienproduktion und Medientechnik,Bachelor,6.0,,VFX,Visuelle Effekte für Bewegtbild,VFX,Visuelle Effekte für Bewegtbild,
+SS 2026,KI 2,Künstliche Intelligenz,Bachelor,2.0,,DBS,Datenbanksysteme,DBS,Datenbanksysteme,
+SS 2026,KI 2,Künstliche Intelligenz,Bachelor,2.0,,MA2_Ue,Mathematik 2 (Übung),MA2,Mathematik 2,exercise
+SS 2026,KI 2,Künstliche Intelligenz,Bachelor,2.0,,MA2_VL,Mathematik 2 (Vorlesung),MA2,Mathematik 2,lecture
+SS 2026,KI 2,Künstliche Intelligenz,Bachelor,2.0,,MFI1_Ue,Mathematik für Ingenieure 1 (Übung),MFI1,Mathematik für Ingenieure 1,exercise
+SS 2026,KI 2,Künstliche Intelligenz,Bachelor,2.0,,MFI1_VL,Mathematik für Ingenieure 1 (Vorlesung),MFI1,Mathematik für Ingenieure 1,lecture
+SS 2026,KI 2,Künstliche Intelligenz,Bachelor,2.0,,PK,2,PK,2,
+SS 2026,KI 2,Künstliche Intelligenz,Bachelor,2.0,,Programmieren,für KI 2,Programmieren,für KI 2,
+SS 2026,KI 2,Künstliche Intelligenz,Bachelor,2.0,,SK2_Ue,Symbolische Künstliche Intelligenz 2 (Übung),SK2,Symbolische Künstliche Intelligenz 2,exercise
+SS 2026,KI 2,Künstliche Intelligenz,Bachelor,2.0,,SK2_VL,Symbolische Künstliche Intelligenz 2 (Vorlesung),SK2,Symbolische Künstliche Intelligenz 2,lecture
+SS 2026,KI 2,Künstliche Intelligenz,Bachelor,2.0,,STO_Ue,Stochastik (Übung),STO,Stochastik,exercise
+SS 2026,KI 2,Künstliche Intelligenz,Bachelor,2.0,,STO_VL,Stochastik (Vorlesung),STO,Stochastik,lecture
+SS 2026,KI 2,Künstliche Intelligenz,Bachelor,2.0,,WEB_Ue,Web-Technologies (Übung),WEB,Web-Technologies,exercise
+SS 2026,KI 2,Künstliche Intelligenz,Bachelor,2.0,,WEB_VL,Web-Technologies (Vorlesung),WEB,Web-Technologies,lecture
+SS 2026,KI 4,Künstliche Intelligenz,Bachelor,4.0,,BCN,"BigData, Cloud & NoSQL",BCN,"BigData, Cloud & NoSQL",
+SS 2026,KI 4,Künstliche Intelligenz,Bachelor,4.0,,ELC,Elektrotechnik & Cyber-Physische Systeme,ELC,Elektrotechnik & Cyber-Physische Systeme,
+SS 2026,KI 4,Künstliche Intelligenz,Bachelor,4.0,,GRO,Grundlagen der Robotik,GRO,Grundlagen der Robotik,
+SS 2026,KI 4,Künstliche Intelligenz,Bachelor,4.0,,MAUC_Pr,Mobile and Ubiquitous Computing (Praktikum),MAUC,Mobile and Ubiquitous Computing,lab
+SS 2026,KI 4,Künstliche Intelligenz,Bachelor,4.0,,MAUC_VL,Mobile and Ubiquitous Computing (Vorlesung),MAUC,Mobile and Ubiquitous Computing,lecture
+SS 2026,KI 4,Künstliche Intelligenz,Bachelor,4.0,,ML1,Machine Learning 1,ML1,Machine Learning 1,
+SS 2026,KI 4,Künstliche Intelligenz,Bachelor,4.0,,PMA,Projektmanagement und agile Entwicklungsmethoden,PMA,Projektmanagement und agile Entwicklungsmethoden,
+SS 2026,KI 6,Künstliche Intelligenz,Bachelor,6.0,,BAS,Bachelorseminar,BAS,Bachelorseminar,
+SS 2026,KI 6,Künstliche Intelligenz,Bachelor,6.0,,CVI,Computer Vision,CVI,Computer Vision,
+SS 2026,KI 6,Künstliche Intelligenz,Bachelor,6.0,,IV_Pr,Informationsvisualisierung (Praktikum),IV,Informationsvisualisierung,lab
+SS 2026,KI 6,Künstliche Intelligenz,Bachelor,6.0,,IV_VL,Informationsvisualisierung (Vorlesung),IV,Informationsvisualisierung,lecture
+SS 2026,KI 6,Künstliche Intelligenz,Bachelor,6.0,,KPG,KI-Projekt Gaming,KPG,KI-Projekt Gaming,
+SS 2026,KI 6,Künstliche Intelligenz,Bachelor,6.0,,KRY,Kryptographie,KRY,Kryptographie,
+SS 2026,KI 6,Künstliche Intelligenz,Bachelor,6.0,,ML2,Machine Learning 2,ML2,Machine Learning 2,
+SS 2026,KI 6,Künstliche Intelligenz,Bachelor,6.0,,RLE,Reinforcement Learning,RLE,Reinforcement Learning,
+SS 2026,IK 1,KI international,Bachelor,1.0,,FL1,Foreign Language 1,FL1,Foreign Language 1,
+SS 2026,IK 1,KI international,Bachelor,1.0,,GTS,German for Technical Studies,GTS,German for Technical Studies,
+SS 2026,IK 1,KI international,Bachelor,1.0,,INT,International Affairs & Intercultural Meeting,INT,International Affairs & Intercultural Meeting,
+SS 2026,IK 1,KI international,Bachelor,1.0,,MAT,Mathematics Starter & Technical Language,MAT,Mathematics Starter & Technical Language,
+SS 2026,IK 1,KI international,Bachelor,1.0,,PRS,Programming Starter,PRS,Programming Starter,
+SS 2026,IK 1,KI international,Bachelor,1.0,,ROS,Robotics Starter,ROS,Robotics Starter,
+SS 2026,IK 1,KI international,Bachelor,1.0,,WEB_Ue,Web-Technologies (Übung),WEB,Web-Technologies,exercise
+SS 2026,IK 1,KI international,Bachelor,1.0,,WEB_VL,Web-Technologies (Vorlesung),WEB,Web-Technologies,lecture
+SS 2026,IK 3,KI international,Bachelor,3.0,,DBS,Datenbanksysteme,DBS,Datenbanksysteme,
+SS 2026,IK 3,KI international,Bachelor,3.0,,FL1,Foreign Language 1,FL1,Foreign Language 1,
+SS 2026,IK 3,KI international,Bachelor,3.0,,GTS,German for Technical Studies,GTS,German for Technical Studies,
+SS 2026,IK 3,KI international,Bachelor,3.0,,MA2_Ue,Mathematik 2 (Übung),MA2,Mathematik 2,exercise
+SS 2026,IK 3,KI international,Bachelor,3.0,,MFI1_Ue,Mathematik für Ingenieure 1 (Übung),MFI1,Mathematik für Ingenieure 1,exercise
+SS 2026,IK 3,KI international,Bachelor,3.0,,MFI1_VL,Mathematik für Ingenieure 1 (Vorlesung),MFI1,Mathematik für Ingenieure 1,lecture
+SS 2026,IK 3,KI international,Bachelor,3.0,,PK,2,PK,2,
+SS 2026,IK 3,KI international,Bachelor,3.0,,Programmieren,für KI 2,Programmieren,für KI 2,
+SS 2026,IK 3,KI international,Bachelor,3.0,,RLE,Reinforcement Learning,RLE,Reinforcement Learning,
+SS 2026,IK 3,KI international,Bachelor,3.0,,SK2_Ue,Symbolische Künstliche Intelligenz 2 (Übung),SK2,Symbolische Künstliche Intelligenz 2,exercise
+SS 2026,IK 3,KI international,Bachelor,3.0,,SK2_VL,Symbolische Künstliche Intelligenz 2 (Vorlesung),SK2,Symbolische Künstliche Intelligenz 2,lecture
+SS 2026,IK 3,KI international,Bachelor,3.0,,STO_Ue,Stochastik (Übung),STO,Stochastik,exercise
+SS 2026,IK 3,KI international,Bachelor,3.0,,STO_VL,Stochastik (Vorlesung),STO,Stochastik,lecture
+SS 2026,IK 5,KI international,Bachelor,5.0,,BCN,"BigData, Cloud & NoSQL",BCN,"BigData, Cloud & NoSQL",
+SS 2026,IK 5,KI international,Bachelor,5.0,,FL1,Foreign Language 1,FL1,Foreign Language 1,
+SS 2026,IK 5,KI international,Bachelor,5.0,,GRO,Grundlagen der Robotik,GRO,Grundlagen der Robotik,
+SS 2026,IK 5,KI international,Bachelor,5.0,,MAUC_Pr,Mobile and Ubiquitous Computing (Praktikum),MAUC,Mobile and Ubiquitous Computing,lab
+SS 2026,IK 5,KI international,Bachelor,5.0,,MAUC_VL,Mobile and Ubiquitous Computing (Vorlesung),MAUC,Mobile and Ubiquitous Computing,lecture
+SS 2026,IK 5,KI international,Bachelor,5.0,,ML1,Machine Learning 1,ML1,Machine Learning 1,
+SS 2026,IK 5,KI international,Bachelor,5.0,,PMA,Projektmanagement und agile Entwicklungsmethoden,PMA,Projektmanagement und agile Entwicklungsmethoden,
+SS 2026,IK 5,KI international,Bachelor,5.0,,RLE,Reinforcement Learning,RLE,Reinforcement Learning,
+SS 2026,IK 7,KI international,Bachelor,7.0,,BAS,Bachelorseminar,BAS,Bachelorseminar,
+SS 2026,IK 7,KI international,Bachelor,7.0,,IV_Pr,Informationsvisualisierung (Praktikum),IV,Informationsvisualisierung,lab
+SS 2026,IK 7,KI international,Bachelor,7.0,,IV_VL,Informationsvisualisierung (Vorlesung),IV,Informationsvisualisierung,lecture
+SS 2026,IK 7,KI international,Bachelor,7.0,,KPG,KI-Projekt Gaming,KPG,KI-Projekt Gaming,
+SS 2026,IK 7,KI international,Bachelor,7.0,,ML2,Machine Learning 2,ML2,Machine Learning 2,
+SS 2026,IPE 2,Ingenieurpädagogik,Bachelor,2.0,,CNW,Computernetzwerke,CNW,Computernetzwerke,
+SS 2026,IPE 2,Ingenieurpädagogik,Bachelor,2.0,,ET2_Pr,Elektrotechnik 2 (Praktikum),ET2,Elektrotechnik 2,lab
+SS 2026,IPE 2,Ingenieurpädagogik,Bachelor,2.0,,ET2_VL,Elektrotechnik 2 (Vorlesung),ET2,Elektrotechnik 2,lecture
+SS 2026,IPE 2,Ingenieurpädagogik,Bachelor,2.0,,INF1_Pr,Informatik 1 (Praktikum),INF1,Informatik 1,lab
+SS 2026,IPE 2,Ingenieurpädagogik,Bachelor,2.0,,INF1_VL,Informatik 1 (Vorlesung),INF1,Informatik 1,lecture
+SS 2026,IPE 2,Ingenieurpädagogik,Bachelor,2.0,,KON,Konstruktion,KON,Konstruktion,
+SS 2026,IPE 2,Ingenieurpädagogik,Bachelor,2.0,,MA2_Ue_Z,Mathematik 2 (Zusatzübung),MA2,Mathematik 2,extra exercise
+SS 2026,IPE 2,Ingenieurpädagogik,Bachelor,2.0,,MFI1_Ue,Mathematik für Ingenieure 1 (Übung),MFI1,Mathematik für Ingenieure 1,exercise
+SS 2026,IPE 2,Ingenieurpädagogik,Bachelor,2.0,,MFI1_VL,Mathematik für Ingenieure 1 (Vorlesung),MFI1,Mathematik für Ingenieure 1,lecture
+SS 2026,IPE 2,Ingenieurpädagogik,Bachelor,2.0,,MFI2_Ue,Mathematik für Ingenieure 2 (Übung),MFI2,Mathematik für Ingenieure 2,exercise
+SS 2026,IPE 2,Ingenieurpädagogik,Bachelor,2.0,,MFI2_VL,Mathematik für Ingenieure 2 (Vorlesung),MFI2,Mathematik für Ingenieure 2,lecture
+SS 2026,IPE 2,Ingenieurpädagogik,Bachelor,2.0,,TM_M,Technische Mechanik (II) (Zweitfach Mechatronik),TM_M,Technische Mechanik (II) (Zweitfach Mechatronik),
+SS 2026,IPE 4,Ingenieurpädagogik,Bachelor,4.0,,EBS2_Pr,Elektronische Bauelemente und Schaltungstechnik 2 (Praktikum),EBS2,Elektronische Bauelemente und Schaltungstechnik 2,lab
+SS 2026,IPE 4,Ingenieurpädagogik,Bachelor,4.0,,EBS2_VL,Elektronische Bauelemente und Schaltungstechnik 2 (Vorlesung),EBS2,Elektronische Bauelemente und Schaltungstechnik 2,lecture
+SS 2026,IPE 4,Ingenieurpädagogik,Bachelor,4.0,,EMT_Pr,Elektrische Messtechnik (Praktikum),EMT,Elektrische Messtechnik,lab
+SS 2026,IPE 4,Ingenieurpädagogik,Bachelor,4.0,,EMT_VL,Elektrische Messtechnik (Vorlesung),EMT,Elektrische Messtechnik,lecture
+SS 2026,IPE 4,Ingenieurpädagogik,Bachelor,4.0,,ESY_Pr,Embedded Systems (Praktikum),ESY,Embedded Systems,lab
+SS 2026,IPE 4,Ingenieurpädagogik,Bachelor,4.0,,ESY_VL,Embedded Systems (Vorlesung),ESY,Embedded Systems,lecture
+SS 2026,IPE 4,Ingenieurpädagogik,Bachelor,4.0,,GBD,Grundlagen der Berufspädagogik und Didaktik,GBD,Grundlagen der Berufspädagogik und Didaktik,
+SS 2026,IPE 4,Ingenieurpädagogik,Bachelor,4.0,,REG,Regelungstechnik,REG,Regelungstechnik,
+SS 2026,IPE 4,Ingenieurpädagogik,Bachelor,4.0,,SDS,Simulation dynamischer Systeme,SDS,Simulation dynamischer Systeme,
+SS 2026,IPE 6,Ingenieurpädagogik,Bachelor,6.0,,AUT,Automatisierungstechnik Grundlagen,AUT,Automatisierungstechnik Grundlagen,
+SS 2026,IPE 6,Ingenieurpädagogik,Bachelor,6.0,,BOP,Benutzeroberflächenprogrammierung,BOP,Benutzeroberflächenprogrammierung,
+SS 2026,IPE 6,Ingenieurpädagogik,Bachelor,6.0,,BWP,Berufliche Weiterbildung und Lernen im Prozess der Arbeit,BWP,Berufliche Weiterbildung und Lernen im Prozess der Arbeit,
+SS 2026,IPE 6,Ingenieurpädagogik,Bachelor,6.0,,CNC_M,CNC-Programmierung & Koordinatenmesstechnik (Zweitfach Mechatronik),CNC_M,CNC-Programmierung & Koordinatenmesstechnik (Zweitfach Mechatronik),
+SS 2026,IPE 6,Ingenieurpädagogik,Bachelor,6.0,,DBS,Datenbanksysteme,DBS,Datenbanksysteme,
+SS 2026,IPE 6,Ingenieurpädagogik,Bachelor,6.0,,EEPF,Einführung in die empirisch-pädagogische Forschung,EEPF,Einführung in die empirisch-pädagogische Forschung,
+SS 2026,IPE 6,Ingenieurpädagogik,Bachelor,6.0,,EMA_VL,Elektrische Maschinen und Antriebe (Vorlesung),EMA,Elektrische Maschinen und Antriebe,lecture
+SS 2026,IPE 6,Ingenieurpädagogik,Bachelor,6.0,,FT_M,Fertigungstechnik (Zweitfach Mechatronik),FT_M,Fertigungstechnik (Zweitfach Mechatronik),
+SS 2026,IPE 6,Ingenieurpädagogik,Bachelor,6.0,,HFT,Hochfrequenztechnik,HFT,Hochfrequenztechnik,
+SS 2026,IPE 6,Ingenieurpädagogik,Bachelor,6.0,,MAUC_Pr,Mobile and Ubiquitous Computing (Praktikum),MAUC,Mobile and Ubiquitous Computing,lab
+SS 2026,IPE 6,Ingenieurpädagogik,Bachelor,6.0,,MAUC_VL,Mobile and Ubiquitous Computing (Vorlesung),MAUC,Mobile and Ubiquitous Computing,lecture
+SS 2026,DD 2,Digital Design,Bachelor,2.0,,CMDD,Crossmedia,CMDD,Crossmedia,
+SS 2026,DD 2,Digital Design,Bachelor,2.0,,DBS,Datenbanksysteme,DBS,Datenbanksysteme,
+SS 2026,DD 2,Digital Design,Bachelor,2.0,,FD_Pr,Fotodesign (Praktikum),FD,Fotodesign,lab
+SS 2026,DD 2,Digital Design,Bachelor,2.0,,FD_VL,Fotodesign (Vorlesung),FD,Fotodesign,lecture
+SS 2026,DD 2,Digital Design,Bachelor,2.0,,MPT_Pr,Grundlagen der Medienproduktion und Medientechnik (Praktikum),MPT,Grundlagen der Medienproduktion und Medientechnik,lab
+SS 2026,DD 2,Digital Design,Bachelor,2.0,,MPT_VL,Grundlagen der Medienproduktion und Medientechnik (Vorlesung),MPT,Grundlagen der Medienproduktion und Medientechnik,lecture
+SS 2026,DD 2,Digital Design,Bachelor,2.0,,SD,Screen Design,SD,Screen Design,
+SS 2026,DD 2,Digital Design,Bachelor,2.0,,VFX,Visuelle Effekte für Bewegtbild,VFX,Visuelle Effekte für Bewegtbild,
+SS 2026,DD 2,Digital Design,Bachelor,2.0,,VKS,Visuelle Konzeption und Skizze,VKS,Visuelle Konzeption und Skizze,
+SS 2026,DD 2,Digital Design,Bachelor,2.0,,WBS_VL,Websysteme (Vorlesung),WBS,Websysteme,lecture
+SS 2026,DD 2,Digital Design,Bachelor,2.0,,WCT_VL,Web-Client-Technologien (Vorlesung),WCT,Web-Client-Technologien,lecture
+SS 2026,IA,IT und Automation,Master,,,AURE,Autonomous robots,AURE,Autonomous robots,
+SS 2026,IA,IT und Automation,Master,,,AUS,Automatisierungssysteme,AUS,Automatisierungssysteme,
+SS 2026,IA,IT und Automation,Master,,,CCT,Cloud-Computing Technologie,CCT,Cloud-Computing Technologie,
+SS 2026,IA,IT und Automation,Master,,,DPLE,Deep Learning,DPLE,Deep Learning,
+SS 2026,IA,IT und Automation,Master,,,DRT,Digitale Regelungstechnik,DRT,Digitale Regelungstechnik,
+SS 2026,IA,IT und Automation,Master,,,DSF,Digitale Signalverarbeitung (fortgeschritten),DSF,Digitale Signalverarbeitung (fortgeschritten),
+SS 2026,IA,IT und Automation,Master,,,EMI,Embedded Intelligence,EMI,Embedded Intelligence,
+SS 2026,IA,IT und Automation,Master,,,IFS,Grundlagen der Informationssicherheit & Funktionalen Sicherheit,IFS,Grundlagen der Informationssicherheit & Funktionalen Sicherheit,
+SS 2026,IA,IT und Automation,Master,,,IKS,Industrielle Kommunikationssysteme,IKS,Industrielle Kommunikationssysteme,
+SS 2026,IA,IT und Automation,Master,,,MAK,Moderne Anwendungen der Kryptographie,MAK,Moderne Anwendungen der Kryptographie,
+SS 2026,IA,IT und Automation,Master,,,NLP,Natural Language Processing,NLP,Natural Language Processing,
+SS 2026,MKI,Künstliche Intelligenz,Master,,,ADL,Advanced Deep Learning,ADL,Advanced Deep Learning,
+SS 2026,MKI,Künstliche Intelligenz,Master,,,AISP,AI Security and Privacy,AISP,AI Security and Privacy,
+SS 2026,MKI,Künstliche Intelligenz,Master,,,AURE,Autonomous robots,AURE,Autonomous robots,
+SS 2026,MKI,Künstliche Intelligenz,Master,,,CCT,Cloud-Computing Technologie,CCT,Cloud-Computing Technologie,
+SS 2026,MKI,Künstliche Intelligenz,Master,,,CVAE,Computer Vision and AI,CVAE,Computer Vision and AI,
+SS 2026,MKI,Künstliche Intelligenz,Master,,,DEV,Deep Vision,DEV,Deep Vision,
+SS 2026,MKI,Künstliche Intelligenz,Master,,,DPLE,Deep Learning,DPLE,Deep Learning,
+SS 2026,MKI,Künstliche Intelligenz,Master,,,EMI,Embedded Intelligence,EMI,Embedded Intelligence,
+SS 2026,MKI,Künstliche Intelligenz,Master,,,FOS,Forschungsseminar,FOS,Forschungsseminar,
+SS 2026,MKI,Künstliche Intelligenz,Master,,,IFS,Grundlagen der Informationssicherheit & Funktionalen Sicherheit,IFS,Grundlagen der Informationssicherheit & Funktionalen Sicherheit,
+SS 2026,MKI,Künstliche Intelligenz,Master,,,MAK,Moderne Anwendungen der Kryptographie,MAK,Moderne Anwendungen der Kryptographie,
+SS 2026,MKI,Künstliche Intelligenz,Master,,,NLP,Natural Language Processing,NLP,Natural Language Processing,
+SS 2026,MKI,Künstliche Intelligenz,Master,,,SARA,Symbolic AI & Rule Based Agents,SARA,Symbolic AI & Rule Based Agents,
+SS 2026,MAI,AI for Industrial Applications,Master,,,ADL,Advanced Deep Learning,ADL,Advanced Deep Learning,
+SS 2026,MAI,AI for Industrial Applications,Master,,,AICO,AI Conference,AICO,AI Conference,
+SS 2026,MAI,AI for Industrial Applications,Master,,,AISP,AI Security and Privacy,AISP,AI Security and Privacy,
+SS 2026,MAI,AI for Industrial Applications,Master,,,AURE,Autonomous robots,AURE,Autonomous robots,
+SS 2026,MAI,AI for Industrial Applications,Master,,,CVAE,Computer Vision and AI,CVAE,Computer Vision and AI,
+SS 2026,MAI,AI for Industrial Applications,Master,,,DEV,Deep Vision,DEV,Deep Vision,
+SS 2026,MAI,AI for Industrial Applications,Master,,,DPLE,Deep Learning,DPLE,Deep Learning,
+SS 2026,MAI,AI for Industrial Applications,Master,,,EMI,Embedded Intelligence,EMI,Embedded Intelligence,
+SS 2026,MAI,AI for Industrial Applications,Master,,,FL2,Foreign Language 2,FL2,Foreign Language 2,
+SS 2026,MAI,AI for Industrial Applications,Master,,,GTS,German for Technical Studies,GTS,German for Technical Studies,
+SS 2026,MAI,AI for Industrial Applications,Master,,,SARA,Symbolic AI & Rule Based Agents,SARA,Symbolic AI & Rule Based Agents,
+SS 2026,MAI,AI for Industrial Applications,Master,,,SCWR,Scientific Writing,SCWR,Scientific Writing,
+SS 2026,MP,Medientechnik und Medienproduktion,Master,,,APD,Applikationsdesign,APD,Applikationsdesign,
+SS 2026,MP,Medientechnik und Medienproduktion,Master,,,GUE,Geschäftsmodellinnovation und Entrepreneurship,GUE,Geschäftsmodellinnovation und Entrepreneurship,
+SS 2026,MP,Medientechnik und Medienproduktion,Master,,,IM,Innovationsmanagement,IM,Innovationsmanagement,
+SS 2026,MP,Medientechnik und Medienproduktion,Master,,,MK,Medienkunst,MK,Medienkunst,
+SS 2026,MP,Medientechnik und Medienproduktion,Master,,,MdV,Methoden der Visualisierung,MdV,Methoden der Visualisierung,
+SS 2026,MP,Medientechnik und Medienproduktion,Master,,,SDE,Story- und Drehbuchentwicklung,SDE,Story- und Drehbuchentwicklung,
+SS 2026,MP,Medientechnik und Medienproduktion,Master,,,WE_Pr,Web Engineering (Praktikum),WE,Web Engineering,lab
+SS 2026,MP,Medientechnik und Medienproduktion,Master,,,WE_VL,Web Engineering (Vorlesung),WE,Web Engineering,lecture
+SS 2026,EDU,Educational Technology,Master,,,AVL,"Audio, Video, Licht",AVL,"Audio, Video, Licht",
+SS 2026,EDU,Educational Technology,Master,,,GUE,Geschäftsmodellinnovation und Entrepreneurship,GUE,Geschäftsmodellinnovation und Entrepreneurship,
+SS 2026,EDU,Educational Technology,Master,,,IM,Innovationsmanagement,IM,Innovationsmanagement,
+SS 2026,EDU,Educational Technology,Master,,,KIB,KI in der Lehre und Bildungstechnologien in Unternehmen,KIB,KI in der Lehre und Bildungstechnologien in Unternehmen,
+SS 2026,EDU,Educational Technology,Master,,,MAS,Masterseminar,MAS,Masterseminar,
+SS 2026,EDU,Educational Technology,Master,,,MDB,Multimedia-Didaktik B,MDB,Multimedia-Didaktik B,
+SS 2026,EDU,Educational Technology,Master,,,OKE-B,Onlinekursentwicklung B,OKE-B,Onlinekursentwicklung B,
+SS 2026,EDU,Educational Technology,Master,,,PUA,Psychoakkustik und Audiokommunikation,PUA,Psychoakkustik und Audiokommunikation,
+SS 2026,EDU,Educational Technology,Master,,,VRAR,Augmented/Virtual Reality in der Weiterbildung,VRAR,Augmented/Virtual Reality in der Weiterbildung,
+SS 2026,MAI BC,AI for Industrial Applications,Master,,BC,INT,International Affairs & Intercultural Meeting,INT,International Affairs & Intercultural Meeting,
+SS 2026,MAI BC,AI for Industrial Applications,Master,,BC,MESE,Medical Systems Engineering,MESE,Medical Systems Engineering,
+SS 2026,MAI BC,AI for Industrial Applications,Master,,BC,PRS,Programming Starter,PRS,Programming Starter,
+SS 2026,MAI BC,AI for Industrial Applications,Master,,BC,ROS,Robotics Starter,ROS,Robotics Starter,
+SS 2026,MAI BC,AI for Industrial Applications,Master,,BC,WEB_Ue,Web-Technologies (Übung),WEB,Web-Technologies,exercise
+SS 2026,MAI BC,AI for Industrial Applications,Master,,BC,WEB_VL,Web-Technologies (Vorlesung),WEB,Web-Technologies,lecture
+WS 2026/27,EI 1,Elektro- und Informationstechnik,Bachelor,1.0,,ET1_Pr,Elektrotechnik (Praktikum),ET1,Elektrotechnik,lab
+WS 2026/27,EI 1,Elektro- und Informationstechnik,Bachelor,1.0,,ET1_VL,Elektrotechnik 1 (Vorlesung),ET1,Elektrotechnik 1,lecture
+WS 2026/27,EI 1,Elektro- und Informationstechnik,Bachelor,1.0,,GDI,Grundlagen der Informatik,GDI,Grundlagen der Informatik,
+WS 2026/27,EI 1,Elektro- und Informationstechnik,Bachelor,1.0,,MFI1_Ue,Mathematik für Ingenieurwesen 1 (Übung),MFI1,Mathematik für Ingenieurwesen 1,exercise
+WS 2026/27,EI 1,Elektro- und Informationstechnik,Bachelor,1.0,,MFI1_Ue_Z,Mathematik für Ingenieurwesen 1 (Zusatzübung),MFI1,Mathematik für Ingenieurwesen 1,extra exercise
+WS 2026/27,EI 1,Elektro- und Informationstechnik,Bachelor,1.0,,MFI1_VL,Mathematik für Ingenieurwesen 1 (Vorlesung),MFI1,Mathematik für Ingenieurwesen 1,lecture
+WS 2026/27,EI 1,Elektro- und Informationstechnik,Bachelor,1.0,,PHY1_Pr,Physik 1 (Praktikum),PHY1,Physik 1,lab
+WS 2026/27,EI 1,Elektro- und Informationstechnik,Bachelor,1.0,,PHY1_VL,Physik 1 (Vorlesung),PHY1,Physik 1,lecture
+WS 2026/27,EI 1,Elektro- und Informationstechnik,Bachelor,1.0,,PRET1,Programmieren für Elektrotechniker 1,PRET1,Programmieren für Elektrotechniker 1,
+WS 2026/27,EI 3,Elektro- und Informationstechnik,Bachelor,3.0,,AST,Angewandte Systemtechnik,AST,Angewandte Systemtechnik,
+WS 2026/27,EI 3,Elektro- und Informationstechnik,Bachelor,3.0,,DIG_Pr,Digitaltechnik (Praktikum),DIG,Digitaltechnik,lab
+WS 2026/27,EI 3,Elektro- und Informationstechnik,Bachelor,3.0,,DIG_VL,Digitaltechnik (Vorlesung),DIG,Digitaltechnik,lecture
+WS 2026/27,EI 3,Elektro- und Informationstechnik,Bachelor,3.0,,EBS1_Pr,Elektronische Bauelemente und Schaltungstechnik 1 (Praktikum),EBS1,Elektronische Bauelemente und Schaltungstechnik 1,lab
+WS 2026/27,EI 3,Elektro- und Informationstechnik,Bachelor,3.0,,EBS1_VL,Elektronische Bauelemente und Schaltungstechnik 1 (Vorlesung),EBS1,Elektronische Bauelemente und Schaltungstechnik 1,lecture
+WS 2026/27,EI 3,Elektro- und Informationstechnik,Bachelor,3.0,,ET3,Elektrotechnik 3,ET3,Elektrotechnik 3,
+WS 2026/27,EI 3,Elektro- und Informationstechnik,Bachelor,3.0,,INF2,Informatik 2,INF2,Informatik 2,
+WS 2026/27,EI 3,Elektro- und Informationstechnik,Bachelor,3.0,,MFI3_Ue,Mathematik für Ingenieure 3 (Übung),MFI3,Mathematik für Ingenieure 3,exercise
+WS 2026/27,EI 3,Elektro- und Informationstechnik,Bachelor,3.0,,MFI3_VL,Mathematik für Ingenieure 3 (Vorlesung),MFI3,Mathematik für Ingenieure 3,lecture
+WS 2026/27,EI 3,Elektro- und Informationstechnik,Bachelor,3.0,,SDS,Simulation dynamischer Systeme,SDS,Simulation dynamischer Systeme,
+WS 2026/27,EI 3,Elektro- und Informationstechnik,Bachelor,3.0,,SE,Schaltplanerstellung und Platinenlayout,SE,Schaltplanerstellung und Platinenlayout,
+WS 2026/27,EI 4,Elektro- und Informationstechnik,Bachelor,4.0,,AST,Angewandte Systemtechnik,AST,Angewandte Systemtechnik,
+WS 2026/27,EI 4,Elektro- und Informationstechnik,Bachelor,4.0,,DIG_Pr,Digitaltechnik (Praktikum),DIG,Digitaltechnik,lab
+WS 2026/27,EI 4,Elektro- und Informationstechnik,Bachelor,4.0,,DIG_VL,Digitaltechnik (Vorlesung),DIG,Digitaltechnik,lecture
+WS 2026/27,EI 4,Elektro- und Informationstechnik,Bachelor,4.0,,EBS1_Pr,Elektronische Bauelemente und Schaltungstechnik 1 (Praktikum),EBS1,Elektronische Bauelemente und Schaltungstechnik 1,lab
+WS 2026/27,EI 4,Elektro- und Informationstechnik,Bachelor,4.0,,EBS1_VL,Elektronische Bauelemente und Schaltungstechnik 1 (Vorlesung),EBS1,Elektronische Bauelemente und Schaltungstechnik 1,lecture
+WS 2026/27,EI 4,Elektro- und Informationstechnik,Bachelor,4.0,,ET3,Elektrotechnik 3,ET3,Elektrotechnik 3,
+WS 2026/27,EI 4,Elektro- und Informationstechnik,Bachelor,4.0,,INF2,Informatik 2,INF2,Informatik 2,
+WS 2026/27,EI 4,Elektro- und Informationstechnik,Bachelor,4.0,,SDS,Simulation dynamischer Systeme,SDS,Simulation dynamischer Systeme,
+WS 2026/27,EI 7,Elektro- und Informationstechnik,Bachelor,7.0,,CV_Pr,Computer Vision (Praktikum),CV,Computer Vision,lab
+WS 2026/27,EI 7,Elektro- und Informationstechnik,Bachelor,7.0,,CV_VL,Computer Vision (Vorlesung),CV,Computer Vision,lecture
+WS 2026/27,EI 7,Elektro- und Informationstechnik,Bachelor,7.0,,DKT,Digitale Kommunikationstechnik,DKT,Digitale Kommunikationstechnik,
+WS 2026/27,EI 7,Elektro- und Informationstechnik,Bachelor,7.0,,GCK,Grundlagen der Codierungstheorie und Kryptologie,GCK,Grundlagen der Codierungstheorie und Kryptologie,
+WS 2026/27,EI 7,Elektro- und Informationstechnik,Bachelor,7.0,,GVT,Gesprächsführung u. Vortragstechnik,GVT,Gesprächsführung u. Vortragstechnik,
+WS 2026/27,EI 7,Elektro- und Informationstechnik,Bachelor,7.0,,INFSEC_Ue,Informationssicherheit (Übung),INFSEC,Informationssicherheit,exercise
+WS 2026/27,EI 7,Elektro- und Informationstechnik,Bachelor,7.0,,INFSEC_VL,Informationssicherheit (Vorlesung),INFSEC,Informationssicherheit,lecture
+WS 2026/27,EI 7,Elektro- und Informationstechnik,Bachelor,7.0,,LE,Leistungselektronik,LE,Leistungselektronik,
+WS 2026/27,EI 7,Elektro- und Informationstechnik,Bachelor,7.0,,OES_Pr,Optoelektronische Systeme (Praktikum),OES,Optoelektronische Systeme,lab
+WS 2026/27,EI 7,Elektro- und Informationstechnik,Bachelor,7.0,,RO,Robotik,RO,Robotik,
+WS 2026/27,EI 7,Elektro- und Informationstechnik,Bachelor,7.0,,SWE1,Software Engineering 1,SWE1,Software Engineering 1,
+WS 2026/27,EI 7,Elektro- und Informationstechnik,Bachelor,7.0,,SWE1_Pr,Software Engineering 1 (Praktikum),SWE1,Software Engineering 1,lab
+WS 2026/27,GI 1,Geoinformatik und Landmanagement,Bachelor,1.0,,DIME,Grundlagen digitaler Medien,DIME,Grundlagen digitaler Medien,
+WS 2026/27,GI 1,Geoinformatik und Landmanagement,Bachelor,1.0,,GR,Geodätisches Rechnen,GR,Geodätisches Rechnen,
+WS 2026/27,GI 1,Geoinformatik und Landmanagement,Bachelor,1.0,,KARTO,Kartographie,KARTO,Kartographie,
+WS 2026/27,GI 1,Geoinformatik und Landmanagement,Bachelor,1.0,,MFI1_Ue,Mathematik für Ingenieurwesen 1 (Übung),MFI1,Mathematik für Ingenieurwesen 1,exercise
+WS 2026/27,GI 1,Geoinformatik und Landmanagement,Bachelor,1.0,,MFI1_Ue_Z,Mathematik für Ingenieurwesen 1 (Zusatzübung),MFI1,Mathematik für Ingenieurwesen 1,extra exercise
+WS 2026/27,GI 1,Geoinformatik und Landmanagement,Bachelor,1.0,,MFI1_VL,Mathematik für Ingenieurwesen 1 (Vorlesung),MFI1,Mathematik für Ingenieurwesen 1,lecture
+WS 2026/27,GI 1,Geoinformatik und Landmanagement,Bachelor,1.0,,PHY1_VL,Physik 1 (Vorlesung),PHY1,Physik 1,lecture
+WS 2026/27,GI 1,Geoinformatik und Landmanagement,Bachelor,1.0,,VK1_Ue,Vermessungskunde 1 (Übung),VK1,Vermessungskunde 1,exercise
+WS 2026/27,GI 1,Geoinformatik und Landmanagement,Bachelor,1.0,,VK1_VL,Vermessungskunde 1 (Vorlesung),VK1,Vermessungskunde 1,lecture
+WS 2026/27,GI 3,Geoinformatik und Landmanagement,Bachelor,3.0,,AGR,Ausgleichsrechnung,AGR,Ausgleichsrechnung,
+WS 2026/27,GI 3,Geoinformatik und Landmanagement,Bachelor,3.0,,GIS,Geoinformationssysteme,GIS,Geoinformationssysteme,
+WS 2026/27,GI 3,Geoinformatik und Landmanagement,Bachelor,3.0,,GVIS,Geovisualisierung,GVIS,Geovisualisierung,
+WS 2026/27,GI 3,Geoinformatik und Landmanagement,Bachelor,3.0,,INTT,Internet Technologies,INTT,Internet Technologies,
+WS 2026/27,GI 3,Geoinformatik und Landmanagement,Bachelor,3.0,,LIEGR,"Liegenschaftskataster, Grundbuch und Recht",LIEGR,"Liegenschaftskataster, Grundbuch und Recht",
+WS 2026/27,GI 3,Geoinformatik und Landmanagement,Bachelor,3.0,,RORP,Raumordnung und Raumplanung,RORP,Raumordnung und Raumplanung,
+WS 2026/27,GI 3,Geoinformatik und Landmanagement,Bachelor,3.0,,RSA,Referenzsysteme und Abbildungen,RSA,Referenzsysteme und Abbildungen,
+WS 2026/27,GI 7,Geoinformatik und Landmanagement,Bachelor,7.0,,AUD,Algorithmen und Datenstrukturen,AUD,Algorithmen und Datenstrukturen,
+WS 2026/27,GI 7,Geoinformatik und Landmanagement,Bachelor,7.0,,BAS,Bachelorseminar,BAS,Bachelorseminar,
+WS 2026/27,GI 7,Geoinformatik und Landmanagement,Bachelor,7.0,,DAT,Data Engineering & Data Analytics,DAT,Data Engineering & Data Analytics,
+WS 2026/27,GI 7,Geoinformatik und Landmanagement,Bachelor,7.0,,DA_Pr,Data Analytics (Praktikum),DA,Data Analytics,lab
+WS 2026/27,GI 7,Geoinformatik und Landmanagement,Bachelor,7.0,,DA_VL,Data Analytics (Vorlesung),DA,Data Analytics,lecture
+WS 2026/27,GI 7,Geoinformatik und Landmanagement,Bachelor,7.0,,GDS,Grundlagen digitaler Systeme,GDS,Grundlagen digitaler Systeme,
+WS 2026/27,GI 7,Geoinformatik und Landmanagement,Bachelor,7.0,,INF,Informatik Grundlagen,INF,Informatik Grundlagen,
+WS 2026/27,GI 7,Geoinformatik und Landmanagement,Bachelor,7.0,,INFSEC_Ue,Informationssicherheit (Übung),INFSEC,Informationssicherheit,exercise
+WS 2026/27,GI 7,Geoinformatik und Landmanagement,Bachelor,7.0,,INFSEC_VL,Informationssicherheit (Vorlesung),INFSEC,Informationssicherheit,lecture
+WS 2026/27,GI 7,Geoinformatik und Landmanagement,Bachelor,7.0,,SWE1,Software Engineering 1,SWE1,Software Engineering 1,
+WS 2026/27,GI 7,Geoinformatik und Landmanagement,Bachelor,7.0,,SWE1_Pr,Software Engineering 1 (Praktikum),SWE1,Software Engineering 1,lab
+WS 2026/27,GI 7,Geoinformatik und Landmanagement,Bachelor,7.0,,UN,Umwelt und Natur,UN,Umwelt und Natur,
+WS 2026/27,LM 7,Geoinformatik und Landmanagement,Bachelor,7.0,,BAS,Bachelorseminar,BAS,Bachelorseminar,
+WS 2026/27,LM 7,Geoinformatik und Landmanagement,Bachelor,7.0,,BIM,Building Information Modeling,BIM,Building Information Modeling,
+WS 2026/27,LM 7,Geoinformatik und Landmanagement,Bachelor,7.0,,GN,Geodätische Netze,GN,Geodätische Netze,
+WS 2026/27,LM 7,Geoinformatik und Landmanagement,Bachelor,7.0,,UN,Umwelt und Natur,UN,Umwelt und Natur,
+WS 2026/27,LM 7,Geoinformatik und Landmanagement,Bachelor,7.0,,VK3,Vermessungskunde 3,VK3,Vermessungskunde 3,
+WS 2026/27,II 1,Industrie-4.0-Informatik,Bachelor,1.0,,CPS1_Pr,Cyberphysische Systeme 1 (Praktikum),CPS1,Cyberphysische Systeme 1,lab
+WS 2026/27,II 1,Industrie-4.0-Informatik,Bachelor,1.0,,CPS1_VL,Cyberphysische Systeme 1 (Vorlesung),CPS1,Cyberphysische Systeme 1,lecture
+WS 2026/27,II 1,Industrie-4.0-Informatik,Bachelor,1.0,,GDS,Grundlagen digitaler Systeme,GDS,Grundlagen digitaler Systeme,
+WS 2026/27,II 1,Industrie-4.0-Informatik,Bachelor,1.0,,INF,Informatik Grundlagen,INF,Informatik Grundlagen,
+WS 2026/27,II 1,Industrie-4.0-Informatik,Bachelor,1.0,,INTT,Internet Technologies,INTT,Internet Technologies,
+WS 2026/27,II 1,Industrie-4.0-Informatik,Bachelor,1.0,,MA1_Ue,Mathematik 1 (Übung),MA1,Mathematik 1,exercise
+WS 2026/27,II 1,Industrie-4.0-Informatik,Bachelor,1.0,,MA1_Ue_Z,Mathematik 1 (Zusatzübung),MA1,Mathematik 1,extra exercise
+WS 2026/27,II 1,Industrie-4.0-Informatik,Bachelor,1.0,,MA1_VL,Mathematik 1 (Vorlesung),MA1,Mathematik 1,lecture
+WS 2026/27,II 1,Industrie-4.0-Informatik,Bachelor,1.0,,PGM1_Pr,Programmierung 1 (Praktikum),PGM1,Programmierung 1,lab
+WS 2026/27,II 1,Industrie-4.0-Informatik,Bachelor,1.0,,PGM1_VL,Programmierung 1 (Vorlesung),PGM1,Programmierung 1,lecture
+WS 2026/27,II 1,Industrie-4.0-Informatik,Bachelor,1.0,,THI_Ue,Theoretische Informatik (Übung),THI,Theoretische Informatik,exercise
+WS 2026/27,II 1,Industrie-4.0-Informatik,Bachelor,1.0,,THI_VL,Theoretische Informatik (Vorlesung),THI,Theoretische Informatik,lecture
+WS 2026/27,II 3,Industrie-4.0-Informatik,Bachelor,3.0,,AUD,Algorithmen und Datenstrukturen,AUD,Algorithmen und Datenstrukturen,
+WS 2026/27,II 3,Industrie-4.0-Informatik,Bachelor,3.0,,CNW_Ue,Computernetzwerke (Übung),CNW,Computernetzwerke,exercise
+WS 2026/27,II 3,Industrie-4.0-Informatik,Bachelor,3.0,,CNW_VL,Computernetzwerke (Vorlesung),CNW,Computernetzwerke,lecture
+WS 2026/27,II 3,Industrie-4.0-Informatik,Bachelor,3.0,,DAT,Data Engineering & Data Analytics,DAT,Data Engineering & Data Analytics,
+WS 2026/27,II 3,Industrie-4.0-Informatik,Bachelor,3.0,,DA_Pr,Data Analytics (Praktikum),DA,Data Analytics,lab
+WS 2026/27,II 3,Industrie-4.0-Informatik,Bachelor,3.0,,DA_VL,Data Analytics (Vorlesung),DA,Data Analytics,lecture
+WS 2026/27,II 3,Industrie-4.0-Informatik,Bachelor,3.0,,GCK,Grundlagen der Codierungstheorie und Kryptologie,GCK,Grundlagen der Codierungstheorie und Kryptologie,
+WS 2026/27,II 3,Industrie-4.0-Informatik,Bachelor,3.0,,MA3_Ue,Mathematik 3 (Übung),MA3,Mathematik 3,exercise
+WS 2026/27,II 3,Industrie-4.0-Informatik,Bachelor,3.0,,MA3_VL,Mathematik 3 (Vorlesung),MA3,Mathematik 3,lecture
+WS 2026/27,II 3,Industrie-4.0-Informatik,Bachelor,3.0,,SWE1,Software Engineering 1,SWE1,Software Engineering 1,
+WS 2026/27,II 3,Industrie-4.0-Informatik,Bachelor,3.0,,SWE1_Pr,Software Engineering 1 (Praktikum),SWE1,Software Engineering 1,lab
+WS 2026/27,II 7,Industrie-4.0-Informatik,Bachelor,7.0,,BAS,Bachelorseminar,BAS,Bachelorseminar,
+WS 2026/27,II 7,Industrie-4.0-Informatik,Bachelor,7.0,,CV_Pr,Computer Vision (Praktikum),CV,Computer Vision,lab
+WS 2026/27,II 7,Industrie-4.0-Informatik,Bachelor,7.0,,CV_VL,Computer Vision (Vorlesung),CV,Computer Vision,lecture
+WS 2026/27,II 7,Industrie-4.0-Informatik,Bachelor,7.0,,EZB,Echtzeitbetriebssysteme,EZB,Echtzeitbetriebssysteme,
+WS 2026/27,II 7,Industrie-4.0-Informatik,Bachelor,7.0,,INFSEC_Ue,Informationssicherheit (Übung),INFSEC,Informationssicherheit,exercise
+WS 2026/27,II 7,Industrie-4.0-Informatik,Bachelor,7.0,,INFSEC_VL,Informationssicherheit (Vorlesung),INFSEC,Informationssicherheit,lecture
+WS 2026/27,II 7,Industrie-4.0-Informatik,Bachelor,7.0,,SAP,SAP-Anwendungsentwicklung für Logistik 4.0,SAP,SAP-Anwendungsentwicklung für Logistik 4.0,
+WS 2026/27,MI 1,Medieninformatik,Bachelor,1.0,,DPDM_Pr,Design und Produktion digitaler Medien (Praktikum),DPDM,Design und Produktion digitaler Medien,lab
+WS 2026/27,MI 1,Medieninformatik,Bachelor,1.0,,DPDM_VL,Design und Produktion digitaler Medien (Vorlesung),DPDM,Design und Produktion digitaler Medien,lecture
+WS 2026/27,MI 1,Medieninformatik,Bachelor,1.0,,GDS,Grundlagen digitaler Systeme,GDS,Grundlagen digitaler Systeme,
+WS 2026/27,MI 1,Medieninformatik,Bachelor,1.0,,INF,Informatik Grundlagen,INF,Informatik Grundlagen,
+WS 2026/27,MI 1,Medieninformatik,Bachelor,1.0,,INTT,Internet Technologies,INTT,Internet Technologies,
+WS 2026/27,MI 1,Medieninformatik,Bachelor,1.0,,MA1_Ue,Mathematik 1 (Übung),MA1,Mathematik 1,exercise
+WS 2026/27,MI 1,Medieninformatik,Bachelor,1.0,,MA1_Ue_Z,Mathematik 1 (Zusatzübung),MA1,Mathematik 1,extra exercise
+WS 2026/27,MI 1,Medieninformatik,Bachelor,1.0,,MA1_VL,Mathematik 1 (Vorlesung),MA1,Mathematik 1,lecture
+WS 2026/27,MI 1,Medieninformatik,Bachelor,1.0,,PGM1_Pr,Programmierung 1 (Praktikum),PGM1,Programmierung 1,lab
+WS 2026/27,MI 1,Medieninformatik,Bachelor,1.0,,PGM1_VL,Programmierung 1 (Vorlesung),PGM1,Programmierung 1,lecture
+WS 2026/27,MI 1,Medieninformatik,Bachelor,1.0,,THI_Ue,Theoretische Informatik (Übung),THI,Theoretische Informatik,exercise
+WS 2026/27,MI 1,Medieninformatik,Bachelor,1.0,,THI_VL,Theoretische Informatik (Vorlesung),THI,Theoretische Informatik,lecture
+WS 2026/27,MI 3,Medieninformatik,Bachelor,3.0,,AUD,Algorithmen und Datenstrukturen,AUD,Algorithmen und Datenstrukturen,
+WS 2026/27,MI 3,Medieninformatik,Bachelor,3.0,,CNW_Ue,Computernetzwerke (Übung),CNW,Computernetzwerke,exercise
+WS 2026/27,MI 3,Medieninformatik,Bachelor,3.0,,CNW_VL,Computernetzwerke (Vorlesung),CNW,Computernetzwerke,lecture
+WS 2026/27,MI 3,Medieninformatik,Bachelor,3.0,,DAT,Data Engineering & Data Analytics,DAT,Data Engineering & Data Analytics,
+WS 2026/27,MI 3,Medieninformatik,Bachelor,3.0,,DA_Pr,Data Analytics (Praktikum),DA,Data Analytics,lab
+WS 2026/27,MI 3,Medieninformatik,Bachelor,3.0,,DA_VL,Data Analytics (Vorlesung),DA,Data Analytics,lecture
+WS 2026/27,MI 3,Medieninformatik,Bachelor,3.0,,GCK,Grundlagen der Codierungstheorie und Kryptologie,GCK,Grundlagen der Codierungstheorie und Kryptologie,
+WS 2026/27,MI 3,Medieninformatik,Bachelor,3.0,,MG,Mediengestaltung,MG,Mediengestaltung,
+WS 2026/27,MI 3,Medieninformatik,Bachelor,3.0,,SWE1,Software Engineering 1,SWE1,Software Engineering 1,
+WS 2026/27,MI 3,Medieninformatik,Bachelor,3.0,,SWE1_Pr,Software Engineering 1 (Praktikum),SWE1,Software Engineering 1,lab
+WS 2026/27,MI 7,Medieninformatik,Bachelor,7.0,,APPP,App-Programmierung,APPP,App-Programmierung,
+WS 2026/27,MI 7,Medieninformatik,Bachelor,7.0,,BAS,Bachelorseminar,BAS,Bachelorseminar,
+WS 2026/27,MI 7,Medieninformatik,Bachelor,7.0,,CV_Pr,Computer Vision (Praktikum),CV,Computer Vision,lab
+WS 2026/27,MI 7,Medieninformatik,Bachelor,7.0,,CV_VL,Computer Vision (Vorlesung),CV,Computer Vision,lecture
+WS 2026/27,MI 7,Medieninformatik,Bachelor,7.0,,INFSEC_Ue,Informationssicherheit (Übung),INFSEC,Informationssicherheit,exercise
+WS 2026/27,MI 7,Medieninformatik,Bachelor,7.0,,INFSEC_VL,Informationssicherheit (Vorlesung),INFSEC,Informationssicherheit,lecture
+WS 2026/27,MI 7,Medieninformatik,Bachelor,7.0,,SAP,SAP-Anwendungsentwicklung für Logistik 4.0,SAP,SAP-Anwendungsentwicklung für Logistik 4.0,
+WS 2026/27,MT 1,Medienproduktion und Medientechnik,Bachelor,1.0,,EMP,English for Media Professionals,EMP,English for Media Professionals,
+WS 2026/27,MT 1,Medienproduktion und Medientechnik,Bachelor,1.0,,INF_MT_Ue,Einführung in die Informatik für Medientechniker (Übung),INF_MT,Einführung in die Informatik für Medientechniker,exercise
+WS 2026/27,MT 1,Medienproduktion und Medientechnik,Bachelor,1.0,,INF_MT_VL,Einführung in die Informatik für Medientechniker (Vorlesung),INF_MT,Einführung in die Informatik für Medientechniker,lecture
+WS 2026/27,MT 1,Medienproduktion und Medientechnik,Bachelor,1.0,,MA1_Ue,Mathematik 1 (Übung),MA1,Mathematik 1,exercise
+WS 2026/27,MT 1,Medienproduktion und Medientechnik,Bachelor,1.0,,MA1_Ue_Z,Mathematik 1 (Zusatzübung),MA1,Mathematik 1,extra exercise
+WS 2026/27,MT 1,Medienproduktion und Medientechnik,Bachelor,1.0,,MA1_VL,Mathematik 1 (Vorlesung),MA1,Mathematik 1,lecture
+WS 2026/27,MT 1,Medienproduktion und Medientechnik,Bachelor,1.0,,MLG_Pr,Medienlehre und -gestaltung (Praktikum),MLG,Medienlehre und -gestaltung,lab
+WS 2026/27,MT 1,Medienproduktion und Medientechnik,Bachelor,1.0,,MLG_VL,Medienlehre und -gestaltung (Vorlesung),MLG,Medienlehre und -gestaltung,lecture
+WS 2026/27,MT 1,Medienproduktion und Medientechnik,Bachelor,1.0,,MPT_Pr,Grundlagen der Medienproduktion und Medientechnik (Praktikum),MPT,Grundlagen der Medienproduktion und Medientechnik,lab
+WS 2026/27,MT 1,Medienproduktion und Medientechnik,Bachelor,1.0,,MPT_VL,Grundlagen der Medienproduktion und Medientechnik (Vorlesung),MPT,Grundlagen der Medienproduktion und Medientechnik,lecture
+WS 2026/27,MT 2,Medienproduktion und Medientechnik,Bachelor,2.0,,EMP,English for Media Professionals,EMP,English for Media Professionals,
+WS 2026/27,MT 2,Medienproduktion und Medientechnik,Bachelor,2.0,,INF_MT_Ue,Einführung in die Informatik für Medientechniker (Übung),INF_MT,Einführung in die Informatik für Medientechniker,exercise
+WS 2026/27,MT 2,Medienproduktion und Medientechnik,Bachelor,2.0,,INF_MT_VL,Einführung in die Informatik für Medientechniker (Vorlesung),INF_MT,Einführung in die Informatik für Medientechniker,lecture
+WS 2026/27,MT 2,Medienproduktion und Medientechnik,Bachelor,2.0,,MA1_Ue,Mathematik 1 (Übung),MA1,Mathematik 1,exercise
+WS 2026/27,MT 2,Medienproduktion und Medientechnik,Bachelor,2.0,,MA1_Ue_Z,Mathematik 1 (Zusatzübung),MA1,Mathematik 1,extra exercise
+WS 2026/27,MT 2,Medienproduktion und Medientechnik,Bachelor,2.0,,MA1_VL,Mathematik 1 (Vorlesung),MA1,Mathematik 1,lecture
+WS 2026/27,MT 2,Medienproduktion und Medientechnik,Bachelor,2.0,,MLG_Pr,Medienlehre und -gestaltung (Praktikum),MLG,Medienlehre und -gestaltung,lab
+WS 2026/27,MT 2,Medienproduktion und Medientechnik,Bachelor,2.0,,MLG_VL,Medienlehre und -gestaltung (Vorlesung),MLG,Medienlehre und -gestaltung,lecture
+WS 2026/27,MT 2,Medienproduktion und Medientechnik,Bachelor,2.0,,MPT_Pr,Grundlagen der Medienproduktion und Medientechnik (Praktikum),MPT,Grundlagen der Medienproduktion und Medientechnik,lab
+WS 2026/27,MT 2,Medienproduktion und Medientechnik,Bachelor,2.0,,MPT_VL,Grundlagen der Medienproduktion und Medientechnik (Vorlesung),MPT,Grundlagen der Medienproduktion und Medientechnik,lecture
+WS 2026/27,MT 3,Medienproduktion und Medientechnik,Bachelor,3.0,,AP_Pr,Audioproduktion (Grundlagen) (Praktikum),AP,Audioproduktion (Grundlagen),lab
+WS 2026/27,MT 3,Medienproduktion und Medientechnik,Bachelor,3.0,,AP_VL,Audioproduktion (Grundlagen) (Vorlesung),AP,Audioproduktion (Grundlagen),lecture
+WS 2026/27,MT 3,Medienproduktion und Medientechnik,Bachelor,3.0,,AVM_Pr,Audiovisuelle Medien (Praktikum),AVM,Audiovisuelle Medien,lab
+WS 2026/27,MT 3,Medienproduktion und Medientechnik,Bachelor,3.0,,AVM_VL,Audiovisuelle Medien (Vorlesung),AVM,Audiovisuelle Medien,lecture
+WS 2026/27,MT 3,Medienproduktion und Medientechnik,Bachelor,3.0,,BBP,Bewegtbild-Projekte,BBP,Bewegtbild-Projekte,
+WS 2026/27,MT 3,Medienproduktion und Medientechnik,Bachelor,3.0,,CE_Pr,Content-Entwicklung (Praktikum),CE,Content-Entwicklung,lab
+WS 2026/27,MT 3,Medienproduktion und Medientechnik,Bachelor,3.0,,CE_VL,Content-Entwicklung (Vorlesung),CE,Content-Entwicklung,lecture
+WS 2026/27,MT 3,Medienproduktion und Medientechnik,Bachelor,3.0,,CTV,123 Campus TV,CTV,123 Campus TV,
+WS 2026/27,MT 3,Medienproduktion und Medientechnik,Bachelor,3.0,,DBB_Pr,Digitale Bildbearbeitung (Praktikum),DBB,Digitale Bildbearbeitung,lab
+WS 2026/27,MT 3,Medienproduktion und Medientechnik,Bachelor,3.0,,DBB_VL,Digitale Bildbearbeitung (Vorlesung),DBB,Digitale Bildbearbeitung,lecture
+WS 2026/27,MT 3,Medienproduktion und Medientechnik,Bachelor,3.0,,EMG,Einführung in die Musikgrundlagen,EMG,Einführung in die Musikgrundlagen,
+WS 2026/27,MT 3,Medienproduktion und Medientechnik,Bachelor,3.0,,GCM,Grundlagen Compositing Motiondesign,GCM,Grundlagen Compositing Motiondesign,
+WS 2026/27,MT 3,Medienproduktion und Medientechnik,Bachelor,3.0,,KFT,Kreative Fototechniken,KFT,Kreative Fototechniken,
+WS 2026/27,MT 3,Medienproduktion und Medientechnik,Bachelor,3.0,,KRB,Kreativität in der Beleuchtungstechnik,KRB,Kreativität in der Beleuchtungstechnik,
+WS 2026/27,MT 3,Medienproduktion und Medientechnik,Bachelor,3.0,,LAY,Layout,LAY,Layout,
+WS 2026/27,MT 3,Medienproduktion und Medientechnik,Bachelor,3.0,,NF,Nonfiktionaler Film,NF,Nonfiktionaler Film,
+WS 2026/27,MT 3,Medienproduktion und Medientechnik,Bachelor,3.0,,VFX,Visuelle Effekte für Bewegtbild,VFX,Visuelle Effekte für Bewegtbild,
+WS 2026/27,MT 4,Medienproduktion und Medientechnik,Bachelor,4.0,,AP_Pr,Audioproduktion (Grundlagen) (Praktikum),AP,Audioproduktion (Grundlagen),lab
+WS 2026/27,MT 4,Medienproduktion und Medientechnik,Bachelor,4.0,,AP_VL,Audioproduktion (Grundlagen) (Vorlesung),AP,Audioproduktion (Grundlagen),lecture
+WS 2026/27,MT 4,Medienproduktion und Medientechnik,Bachelor,4.0,,AVM_Pr,Audiovisuelle Medien (Praktikum),AVM,Audiovisuelle Medien,lab
+WS 2026/27,MT 4,Medienproduktion und Medientechnik,Bachelor,4.0,,AVM_VL,Audiovisuelle Medien (Vorlesung),AVM,Audiovisuelle Medien,lecture
+WS 2026/27,MT 4,Medienproduktion und Medientechnik,Bachelor,4.0,,CE_Pr,Content-Entwicklung (Praktikum),CE,Content-Entwicklung,lab
+WS 2026/27,MT 4,Medienproduktion und Medientechnik,Bachelor,4.0,,CE_VL,Content-Entwicklung (Vorlesung),CE,Content-Entwicklung,lecture
+WS 2026/27,MT 4,Medienproduktion und Medientechnik,Bachelor,4.0,,DBB_Pr,Digitale Bildbearbeitung (Praktikum),DBB,Digitale Bildbearbeitung,lab
+WS 2026/27,MT 4,Medienproduktion und Medientechnik,Bachelor,4.0,,DBB_VL,Digitale Bildbearbeitung (Vorlesung),DBB,Digitale Bildbearbeitung,lecture
+WS 2026/27,MT 4,Medienproduktion und Medientechnik,Bachelor,4.0,,NF,Nonfiktionaler Film,NF,Nonfiktionaler Film,
+WS 2026/27,MT 4,Medienproduktion und Medientechnik,Bachelor,4.0,,TA,Technische Akustik,TA,Technische Akustik,
+WS 2026/27,MT 7,Medienproduktion und Medientechnik,Bachelor,7.0,,BAS,Bachelorseminar,BAS,Bachelorseminar,
+WS 2026/27,MT 7,Medienproduktion und Medientechnik,Bachelor,7.0,,BBP,Bewegtbild-Projekte,BBP,Bewegtbild-Projekte,
+WS 2026/27,MT 7,Medienproduktion und Medientechnik,Bachelor,7.0,,CTV,123 Campus TV,CTV,123 Campus TV,
+WS 2026/27,MT 7,Medienproduktion und Medientechnik,Bachelor,7.0,,EMG,Einführung in die Musikgrundlagen,EMG,Einführung in die Musikgrundlagen,
+WS 2026/27,MT 7,Medienproduktion und Medientechnik,Bachelor,7.0,,GCM,Grundlagen Compositing Motiondesign,GCM,Grundlagen Compositing Motiondesign,
+WS 2026/27,MT 7,Medienproduktion und Medientechnik,Bachelor,7.0,,KFT,Kreative Fototechniken,KFT,Kreative Fototechniken,
+WS 2026/27,MT 7,Medienproduktion und Medientechnik,Bachelor,7.0,,KRB,Kreativität in der Beleuchtungstechnik,KRB,Kreativität in der Beleuchtungstechnik,
+WS 2026/27,MT 7,Medienproduktion und Medientechnik,Bachelor,7.0,,LAY,Layout,LAY,Layout,
+WS 2026/27,MT 7,Medienproduktion und Medientechnik,Bachelor,7.0,,TA,Technische Akustik,TA,Technische Akustik,
+WS 2026/27,MT 7,Medienproduktion und Medientechnik,Bachelor,7.0,,VFX,Visuelle Effekte für Bewegtbild,VFX,Visuelle Effekte für Bewegtbild,
+WS 2026/27,KI 1,Künstliche Intelligenz,Bachelor,1.0,,BWI,Betriebswirtschaftslehre & Innovationsmanagement,BWI,Betriebswirtschaftslehre & Innovationsmanagement,
+WS 2026/27,KI 1,Künstliche Intelligenz,Bachelor,1.0,,EKM,"Ethik, Kognition & Meeting",EKM,"Ethik, Kognition & Meeting",
+WS 2026/27,KI 1,Künstliche Intelligenz,Bachelor,1.0,,MA1_Ue,Mathematik 1 (Übung),MA1,Mathematik 1,exercise
+WS 2026/27,KI 1,Künstliche Intelligenz,Bachelor,1.0,,MA1_Ue_Z,Mathematik 1 (Zusatzübung),MA1,Mathematik 1,extra exercise
+WS 2026/27,KI 1,Künstliche Intelligenz,Bachelor,1.0,,MA1_VL,Mathematik 1 (Vorlesung),MA1,Mathematik 1,lecture
+WS 2026/27,KI 1,Künstliche Intelligenz,Bachelor,1.0,,PK1,Programmieren 1 (Python),PK1,Programmieren 1 (Python),
+WS 2026/27,KI 1,Künstliche Intelligenz,Bachelor,1.0,,ROS,Robotics Starter,ROS,Robotics Starter,
+WS 2026/27,KI 1,Künstliche Intelligenz,Bachelor,1.0,,SK1,Symbolische Künstliche Intelligenz 1,SK1,Symbolische Künstliche Intelligenz 1,
+WS 2026/27,KI 1,Künstliche Intelligenz,Bachelor,1.0,,THI_Ue,Theoretische Informatik (Übung),THI,Theoretische Informatik,exercise
+WS 2026/27,KI 1,Künstliche Intelligenz,Bachelor,1.0,,THI_VL,Theoretische Informatik (Vorlesung),THI,Theoretische Informatik,lecture
+WS 2026/27,KI 3,Künstliche Intelligenz,Bachelor,3.0,,AUD,Algorithmen und Datenstrukturen,AUD,Algorithmen und Datenstrukturen,
+WS 2026/27,KI 3,Künstliche Intelligenz,Bachelor,3.0,,CNW_Ue,Computernetzwerke (Übung),CNW,Computernetzwerke,exercise
+WS 2026/27,KI 3,Künstliche Intelligenz,Bachelor,3.0,,CNW_VL,Computernetzwerke (Vorlesung),CNW,Computernetzwerke,lecture
+WS 2026/27,KI 3,Künstliche Intelligenz,Bachelor,3.0,,DAT,Data Engineering & Data Analytics,DAT,Data Engineering & Data Analytics,
+WS 2026/27,KI 3,Künstliche Intelligenz,Bachelor,3.0,,DA_Pr,Data Analytics (Praktikum),DA,Data Analytics,lab
+WS 2026/27,KI 3,Künstliche Intelligenz,Bachelor,3.0,,DA_VL,Data Analytics (Vorlesung),DA,Data Analytics,lecture
+WS 2026/27,KI 3,Künstliche Intelligenz,Bachelor,3.0,,MA3_Ue,Mathematik 3 (Übung),MA3,Mathematik 3,exercise
+WS 2026/27,KI 3,Künstliche Intelligenz,Bachelor,3.0,,MA3_VL,Mathematik 3 (Vorlesung),MA3,Mathematik 3,lecture
+WS 2026/27,KI 3,Künstliche Intelligenz,Bachelor,3.0,,PK3,Programmieren 3,PK3,Programmieren 3,
+WS 2026/27,KI 3,Künstliche Intelligenz,Bachelor,3.0,,SWE1,Software Engineering 1,SWE1,Software Engineering 1,
+WS 2026/27,KI 3,Künstliche Intelligenz,Bachelor,3.0,,SWE1_Pr,Software Engineering 1 (Praktikum),SWE1,Software Engineering 1,lab
+WS 2026/27,KI 5,Künstliche Intelligenz,Bachelor,5.0,,KSS,Kolloquium und Spring School,KSS,Kolloquium und Spring School,
+WS 2026/27,KI 5,Künstliche Intelligenz,Bachelor,5.0,,PRM,Praxisseminar & Praxismeeting,PRM,Praxisseminar & Praxismeeting,
+WS 2026/27,KI 7,Künstliche Intelligenz,Bachelor,7.0,,BAS,Bachelorseminar,BAS,Bachelorseminar,
+WS 2026/27,KI 7,Künstliche Intelligenz,Bachelor,7.0,,DCV,Deep Computer Vision,DCV,Deep Computer Vision,
+WS 2026/27,KI 7,Künstliche Intelligenz,Bachelor,7.0,,INFSEC_Ue,Informationssicherheit (Übung),INFSEC,Informationssicherheit,exercise
+WS 2026/27,KI 7,Künstliche Intelligenz,Bachelor,7.0,,INFSEC_VL,Informationssicherheit (Vorlesung),INFSEC,Informationssicherheit,lecture
+WS 2026/27,KI 7,Künstliche Intelligenz,Bachelor,7.0,,IRN,Natural Language Processing & Information Retrieval,IRN,Natural Language Processing & Information Retrieval,
+WS 2026/27,IPE 3,Ingenieurpädagogik,Bachelor,3.0,,AST,Angewandte Systemtechnik,AST,Angewandte Systemtechnik,
+WS 2026/27,IPE 3,Ingenieurpädagogik,Bachelor,3.0,,DIG_Pr,Digitaltechnik (Praktikum),DIG,Digitaltechnik,lab
+WS 2026/27,IPE 3,Ingenieurpädagogik,Bachelor,3.0,,DIG_VL,Digitaltechnik (Vorlesung),DIG,Digitaltechnik,lecture
+WS 2026/27,IPE 3,Ingenieurpädagogik,Bachelor,3.0,,EBS1_Pr,Elektronische Bauelemente und Schaltungstechnik 1 (Praktikum),EBS1,Elektronische Bauelemente und Schaltungstechnik 1,lab
+WS 2026/27,IPE 3,Ingenieurpädagogik,Bachelor,3.0,,EBS1_VL,Elektronische Bauelemente und Schaltungstechnik 1 (Vorlesung),EBS1,Elektronische Bauelemente und Schaltungstechnik 1,lecture
+WS 2026/27,IPE 3,Ingenieurpädagogik,Bachelor,3.0,,ET3,Elektrotechnik 3,ET3,Elektrotechnik 3,
+WS 2026/27,IPE 3,Ingenieurpädagogik,Bachelor,3.0,,INF2,Informatik 2,INF2,Informatik 2,
+WS 2026/27,IPE 3,Ingenieurpädagogik,Bachelor,3.0,,MADY,Maschinendynamik,MADY,Maschinendynamik,
+WS 2026/27,IPE 3,Ingenieurpädagogik,Bachelor,3.0,,MFI3_Ue,Mathematik für Ingenieure 3 (Übung),MFI3,Mathematik für Ingenieure 3,exercise
+WS 2026/27,IPE 3,Ingenieurpädagogik,Bachelor,3.0,,MFI3_VL,Mathematik für Ingenieure 3 (Vorlesung),MFI3,Mathematik für Ingenieure 3,lecture
+WS 2026/27,IPE 3,Ingenieurpädagogik,Bachelor,3.0,,SDS,Simulation dynamischer Systeme,SDS,Simulation dynamischer Systeme,
+WS 2026/27,IPE 3,Ingenieurpädagogik,Bachelor,3.0,,THI_Ue,Theoretische Informatik (Übung),THI,Theoretische Informatik,exercise
+WS 2026/27,IPE 3,Ingenieurpädagogik,Bachelor,3.0,,THI_VL,Theoretische Informatik (Vorlesung),THI,Theoretische Informatik,lecture
+WS 2026/27,IPE 5,Ingenieurpädagogik,Bachelor,5.0,,SWE1,Software Engineering 1,SWE1,Software Engineering 1,
+WS 2026/27,IPE 5,Ingenieurpädagogik,Bachelor,5.0,,SWE1_Pr,Software Engineering 1 (Praktikum),SWE1,Software Engineering 1,lab
+WS 2026/27,IPE 7,Ingenieurpädagogik,Bachelor,7.0,,BLPA,Berufliche Weiterbildung und Lernen im Prozess der Arbeit,BLPA,Berufliche Weiterbildung und Lernen im Prozess der Arbeit,
+WS 2026/27,IPE 7,Ingenieurpädagogik,Bachelor,7.0,,MS,Mechatronische Systeme,MS,Mechatronische Systeme,
+WS 2026/27,IPE 7,Ingenieurpädagogik,Bachelor,7.0,,OES_Pr,Optoelektronische Systeme (Praktikum),OES,Optoelektronische Systeme,lab
+WS 2026/27,IPE 7,Ingenieurpädagogik,Bachelor,7.0,,RO,Robotik,RO,Robotik,
+WS 2026/27,IK 2,KI international,Bachelor,2.0,,BWI,Betriebswirtschaftslehre & Innovationsmanagement,BWI,Betriebswirtschaftslehre & Innovationsmanagement,
+WS 2026/27,IK 2,KI international,Bachelor,2.0,,EKM,"Ethik, Kognition & Meeting",EKM,"Ethik, Kognition & Meeting",
+WS 2026/27,IK 2,KI international,Bachelor,2.0,,FL2,Foreign Language 2,FL2,Foreign Language 2,
+WS 2026/27,IK 2,KI international,Bachelor,2.0,,GDS,Grundlagen digitaler Systeme,GDS,Grundlagen digitaler Systeme,
+WS 2026/27,IK 2,KI international,Bachelor,2.0,,INF,Informatik Grundlagen,INF,Informatik Grundlagen,
+WS 2026/27,IK 2,KI international,Bachelor,2.0,,MA1_Ue,Mathematik 1 (Übung),MA1,Mathematik 1,exercise
+WS 2026/27,IK 2,KI international,Bachelor,2.0,,MA1_Ue_Z,Mathematik 1 (Zusatzübung),MA1,Mathematik 1,extra exercise
+WS 2026/27,IK 2,KI international,Bachelor,2.0,,MA1_VL,Mathematik 1 (Vorlesung),MA1,Mathematik 1,lecture
+WS 2026/27,IK 2,KI international,Bachelor,2.0,,PK1,Programmieren 1 (Python),PK1,Programmieren 1 (Python),
+WS 2026/27,IK 2,KI international,Bachelor,2.0,,SK1,Symbolische Künstliche Intelligenz 1,SK1,Symbolische Künstliche Intelligenz 1,
+WS 2026/27,IK 4,KI international,Bachelor,4.0,,AUD,Algorithmen und Datenstrukturen,AUD,Algorithmen und Datenstrukturen,
+WS 2026/27,IK 4,KI international,Bachelor,4.0,,CNW_Ue,Computernetzwerke (Übung),CNW,Computernetzwerke,exercise
+WS 2026/27,IK 4,KI international,Bachelor,4.0,,CNW_VL,Computernetzwerke (Vorlesung),CNW,Computernetzwerke,lecture
+WS 2026/27,IK 4,KI international,Bachelor,4.0,,DAT,Data Engineering & Data Analytics,DAT,Data Engineering & Data Analytics,
+WS 2026/27,IK 4,KI international,Bachelor,4.0,,DA_Pr,Data Analytics (Praktikum),DA,Data Analytics,lab
+WS 2026/27,IK 4,KI international,Bachelor,4.0,,DA_VL,Data Analytics (Vorlesung),DA,Data Analytics,lecture
+WS 2026/27,IK 4,KI international,Bachelor,4.0,,FL2,Foreign Language 2,FL2,Foreign Language 2,
+WS 2026/27,IK 4,KI international,Bachelor,4.0,,MA3_Ue,Mathematik 3 (Übung),MA3,Mathematik 3,exercise
+WS 2026/27,IK 4,KI international,Bachelor,4.0,,MA3_VL,Mathematik 3 (Vorlesung),MA3,Mathematik 3,lecture
+WS 2026/27,IK 4,KI international,Bachelor,4.0,,PK3,Programmieren 3,PK3,Programmieren 3,
+WS 2026/27,IK 4,KI international,Bachelor,4.0,,SWE1,Software Engineering 1,SWE1,Software Engineering 1,
+WS 2026/27,IK 4,KI international,Bachelor,4.0,,SWE1_Pr,Software Engineering 1 (Praktikum),SWE1,Software Engineering 1,lab
+WS 2026/27,IK6,KI international,Bachelor,6.0,,BAS,Bachelorseminar,BAS,Bachelorseminar,
+WS 2026/27,IK6,KI international,Bachelor,6.0,,DCV,Deep Computer Vision,DCV,Deep Computer Vision,
+WS 2026/27,IK6,KI international,Bachelor,6.0,,FL2,Foreign Language 2,FL2,Foreign Language 2,
+WS 2026/27,IK6,KI international,Bachelor,6.0,,KSS,Kolloquium und Spring School,KSS,Kolloquium und Spring School,
+WS 2026/27,IK6,KI international,Bachelor,6.0,,PRM,Praxisseminar & Praxismeeting,PRM,Praxisseminar & Praxismeeting,
+WS 2026/27,DD 1,Digital Design,Bachelor,1.0,,DPDM_Pr,Design und Produktion digitaler Medien (Praktikum),DPDM,Design und Produktion digitaler Medien,lab
+WS 2026/27,DD 1,Digital Design,Bachelor,1.0,,DPDM_VL,Design und Produktion digitaler Medien (Vorlesung),DPDM,Design und Produktion digitaler Medien,lecture
+WS 2026/27,DD 1,Digital Design,Bachelor,1.0,,GBI,Grundlagen Bewegtbild & Interaktion,GBI,Grundlagen Bewegtbild & Interaktion,
+WS 2026/27,DD 1,Digital Design,Bachelor,1.0,,GCM,Grundlagen Compositing Motiondesign,GCM,Grundlagen Compositing Motiondesign,
+WS 2026/27,DD 1,Digital Design,Bachelor,1.0,,GRG,Grundlagen Gestaltung,GRG,Grundlagen Gestaltung,
+WS 2026/27,DD 1,Digital Design,Bachelor,1.0,,INF_MT_Ue,Einführung in die Informatik für Medientechniker (Übung),INF_MT,Einführung in die Informatik für Medientechniker,exercise
+WS 2026/27,DD 1,Digital Design,Bachelor,1.0,,INF_MT_VL,Einführung in die Informatik für Medientechniker (Vorlesung),INF_MT,Einführung in die Informatik für Medientechniker,lecture
+WS 2026/27,DD 1,Digital Design,Bachelor,1.0,,MPT_Pr,Grundlagen der Medienproduktion und Medientechnik (Praktikum),MPT,Grundlagen der Medienproduktion und Medientechnik,lab
+WS 2026/27,DD 1,Digital Design,Bachelor,1.0,,MPT_VL,Grundlagen der Medienproduktion und Medientechnik (Vorlesung),MPT,Grundlagen der Medienproduktion und Medientechnik,lecture
+WS 2026/27,DD 1,Digital Design,Bachelor,1.0,,TYL,Typografie & Layout,TYL,Typografie & Layout,
+WS 2026/27,DD 2,Digital Design,Bachelor,2.0,,MPT_Pr,Grundlagen der Medienproduktion und Medientechnik (Praktikum),MPT,Grundlagen der Medienproduktion und Medientechnik,lab
+WS 2026/27,DD 2,Digital Design,Bachelor,2.0,,VFX,Visuelle Effekte für Bewegtbild,VFX,Visuelle Effekte für Bewegtbild,
+WS 2026/27,DD3,Digital Design,Bachelor,3.0,,AP_Pr,Audioproduktion (Grundlagen) (Praktikum),AP,Audioproduktion (Grundlagen),lab
+WS 2026/27,DD3,Digital Design,Bachelor,3.0,,AP_VL,Audioproduktion (Grundlagen) (Vorlesung),AP,Audioproduktion (Grundlagen),lecture
+WS 2026/27,DD3,Digital Design,Bachelor,3.0,,AVM_Pr,Audiovisuelle Medien (Praktikum),AVM,Audiovisuelle Medien,lab
+WS 2026/27,DD3,Digital Design,Bachelor,3.0,,AVM_VL,Audiovisuelle Medien (Vorlesung),AVM,Audiovisuelle Medien,lecture
+WS 2026/27,DD3,Digital Design,Bachelor,3.0,,CE_Pr,Content-Entwicklung (Praktikum),CE,Content-Entwicklung,lab
+WS 2026/27,DD3,Digital Design,Bachelor,3.0,,CE_VL,Content-Entwicklung (Vorlesung),CE,Content-Entwicklung,lecture
+WS 2026/27,DD3,Digital Design,Bachelor,3.0,,DBB_Pr,Digitale Bildbearbeitung (Praktikum),DBB,Digitale Bildbearbeitung,lab
+WS 2026/27,DD3,Digital Design,Bachelor,3.0,,DBB_VL,Digitale Bildbearbeitung (Vorlesung),DBB,Digitale Bildbearbeitung,lecture
+WS 2026/27,DD3,Digital Design,Bachelor,3.0,,EMP,English for Media Professionals,EMP,English for Media Professionals,
+WS 2026/27,DD3,Digital Design,Bachelor,3.0,,MG,Mediengestaltung,MG,Mediengestaltung,
+WS 2026/27,DD3,Digital Design,Bachelor,3.0,,NF,Nonfiktionaler Film,NF,Nonfiktionaler Film,
+WS 2026/27,IA,IT und Automation,Master,,,AMKI,Ausgewählte Methoden der Künstlichen Intelligenz,AMKI,Ausgewählte Methoden der Künstlichen Intelligenz,
+WS 2026/27,IA,IT und Automation,Master,,,BDT,Big Data Technologie,BDT,Big Data Technologie,
+WS 2026/27,IA,IT und Automation,Master,,,CS,Cybersicherheit,CS,Cybersicherheit,
+WS 2026/27,IA,IT und Automation,Master,,,DMF,Digitale Modellfabrik,DMF,Digitale Modellfabrik,
+WS 2026/27,IA,IT und Automation,Master,,,DSE,Digitaler Systementwurf,DSE,Digitaler Systementwurf,
+WS 2026/27,IA,IT und Automation,Master,,,DSF,Digitale Signalverarbeitung (fortgeschritten),DSF,Digitale Signalverarbeitung (fortgeschritten),
+WS 2026/27,IA,IT und Automation,Master,,,ICK,"Informationstheorie, Codierung und Digitale Kommunikationssysteme",ICK,"Informationstheorie, Codierung und Digitale Kommunikationssysteme",
+WS 2026/27,IA,IT und Automation,Master,,,MAL,Machine Learning,MAL,Machine Learning,
+WS 2026/27,IA,IT und Automation,Master,,,MBE,Modellbasierte Entwicklung,MBE,Modellbasierte Entwicklung,
+WS 2026/27,IA,IT und Automation,Master,,,MDIA,Methoden digitaler Automatisierung,MDIA,Methoden digitaler Automatisierung,
+WS 2026/27,IA,IT und Automation,Master,,,MDL,Master Deep Learning,MDL,Master Deep Learning,
+WS 2026/27,IA,IT und Automation,Master,,,NLP,Natural Language Processing,NLP,Natural Language Processing,
+WS 2026/27,IA,IT und Automation,Master,,,REA,Regelung elektrischer Antriebe,REA,Regelung elektrischer Antriebe,
+WS 2026/27,IA,IT und Automation,Master,,,TVS,Technologien verteilter Systeme,TVS,Technologien verteilter Systeme,
+WS 2026/27,MKI,Künstliche Intelligenz,Master,,,ADL,Advanced Deep Learning,ADL,Advanced Deep Learning,
+WS 2026/27,MKI,Künstliche Intelligenz,Master,,,AIPR,AI Project,AIPR,AI Project,
+WS 2026/27,MKI,Künstliche Intelligenz,Master,,,BDT,Big Data Technologie,BDT,Big Data Technologie,
+WS 2026/27,MKI,Künstliche Intelligenz,Master,,,CS,Cybersicherheit,CS,Cybersicherheit,
+WS 2026/27,MKI,Künstliche Intelligenz,Master,,,DRL,Deep Reinforcement Learning,DRL,Deep Reinforcement Learning,
+WS 2026/27,MKI,Künstliche Intelligenz,Master,,,DSF,Digitale Signalverarbeitung (fortgeschritten),DSF,Digitale Signalverarbeitung (fortgeschritten),
+WS 2026/27,MKI,Künstliche Intelligenz,Master,,,MAL,Machine Learning,MAL,Machine Learning,
+WS 2026/27,MKI,Künstliche Intelligenz,Master,,,MBE,Modellbasierte Entwicklung,MBE,Modellbasierte Entwicklung,
+WS 2026/27,MKI,Künstliche Intelligenz,Master,,,MDIA,Methoden digitaler Automatisierung,MDIA,Methoden digitaler Automatisierung,
+WS 2026/27,MKI,Künstliche Intelligenz,Master,,,MDL,Master Deep Learning,MDL,Master Deep Learning,
+WS 2026/27,MKI,Künstliche Intelligenz,Master,,,NLP,Natural Language Processing,NLP,Natural Language Processing,
+WS 2026/27,MKI,Künstliche Intelligenz,Master,,,TVS,Technologien verteilter Systeme,TVS,Technologien verteilter Systeme,
+WS 2026/27,MP,Medientechnik und Medienproduktion,Master,,,A3DA,Anwendungsorientierte 3D-Modellierung und Animation,A3DA,Anwendungsorientierte 3D-Modellierung und Animation,
+WS 2026/27,MP,Medientechnik und Medienproduktion,Master,,,AMKI,Ausgewählte Methoden der Künstlichen Intelligenz,AMKI,Ausgewählte Methoden der Künstlichen Intelligenz,
+WS 2026/27,MP,Medientechnik und Medienproduktion,Master,,,APD,Applikationsdesign,APD,Applikationsdesign,
+WS 2026/27,MP,Medientechnik und Medienproduktion,Master,,,CS,Cybersicherheit,CS,Cybersicherheit,
+WS 2026/27,MP,Medientechnik und Medienproduktion,Master,,,DC,Design Computation,DC,Design Computation,
+WS 2026/27,MP,Medientechnik und Medienproduktion,Master,,,HPA,Hör- und Psychoakustik,HPA,Hör- und Psychoakustik,
+WS 2026/27,MP,Medientechnik und Medienproduktion,Master,,,KUK,Klangerzeugung und Klanggestaltung,KUK,Klangerzeugung und Klanggestaltung,
+WS 2026/27,MP,Medientechnik und Medienproduktion,Master,,,NLP,Natural Language Processing,NLP,Natural Language Processing,
+WS 2026/27,MP,Medientechnik und Medienproduktion,Master,,,WF,Werbefilm,WF,Werbefilm,
+WS 2026/27,EDU,Educational Technology,Master,,,DF,Digitalisierung in der Frühen Bildung,DF,Digitalisierung in der Frühen Bildung,
+WS 2026/27,EDU,Educational Technology,Master,,,EASS,E-Assessments in MINT-Fächern,EASS,E-Assessments in MINT-Fächern,
+WS 2026/27,EDU,Educational Technology,Master,,,EPF,Empirisch-pädagogische Forschung,EPF,Empirisch-pädagogische Forschung,
+WS 2026/27,EDU,Educational Technology,Master,,,IND,Informationsdesign,IND,Informationsdesign,
+WS 2026/27,EDU,Educational Technology,Master,,,MAS,Masterseminar,MAS,Masterseminar,
+WS 2026/27,EDU,Educational Technology,Master,,,MDA,Multimedia-Didaktik A,MDA,Multimedia-Didaktik A,
+WS 2026/27,EDU,Educational Technology,Master,,,OKE-A,Onlinekursentwicklung A,OKE-A,Onlinekursentwicklung A,
+WS 2026/27,EDU,Educational Technology,Master,,,PPA,Animation und Postproduktion,PPA,Animation und Postproduktion,
+WS 2026/27,EDU,Educational Technology,Master,,,PUM,Projektmanagement und Medienrecht,PUM,Projektmanagement und Medienrecht,
+WS 2026/27,EDU,Educational Technology,Master,,,WIMA,Wissensmanagement und Bildungsmanagement,WIMA,Wissensmanagement und Bildungsmanagement,
+WS 2026/27,MAI,AI for Industrial Applications,Master,,,ADL,Advanced Deep Learning,ADL,Advanced Deep Learning,
+WS 2026/27,MAI,AI for Industrial Applications,Master,,,AIPR,AI Project,AIPR,AI Project,
+WS 2026/27,MAI,AI for Industrial Applications,Master,,,AMKI,Ausgewählte Methoden der Künstlichen Intelligenz,AMKI,Ausgewählte Methoden der Künstlichen Intelligenz,
+WS 2026/27,MAI,AI for Industrial Applications,Master,,,DRL,Deep Reinforcement Learning,DRL,Deep Reinforcement Learning,
+WS 2026/27,MAI,AI for Industrial Applications,Master,,,EMAI,Energy Management with AI Methods,EMAI,Energy Management with AI Methods,
+WS 2026/27,MAI,AI for Industrial Applications,Master,,,GTS1,German for technical studies 1,GTS1,German for technical studies 1,
+WS 2026/27,MAI,AI for Industrial Applications,Master,,,MALE,Machine Learning (Englisch),MALE,Machine Learning (Englisch),
+WS 2026/27,MAI,AI for Industrial Applications,Master,,,MDL,Master Deep Learning,MDL,Master Deep Learning,
+WS 2026/27,MAI,AI for Industrial Applications,Master,,,MDN,Modern Databases and NoSQL,MDN,Modern Databases and NoSQL,
+WS 2026/27,MAI,AI for Industrial Applications,Master,,,NLPE,Natural Language Processing (Englisch),NLPE,Natural Language Processing (Englisch),
+WS 2026/27,MAI,AI for Industrial Applications,Master,,,TVS,Technologien verteilter Systeme,TVS,Technologien verteilter Systeme,
+WS 2026/27,MAI_BC,AI for Industrial Applications,Master,,BC,DKT,Digitale Kommunikationstechnik,DKT,Digitale Kommunikationstechnik,
+WS 2026/27,MAI_BC,AI for Industrial Applications,Master,,BC,FL,Foreign Language,FL,Foreign Language,
+WS 2026/27,MAI_BC,AI for Industrial Applications,Master,,BC,INT,International Affairs & Intercultural Meeting,INT,International Affairs & Intercultural Meeting,
+WS 2026/27,MAI_BC,AI for Industrial Applications,Master,,BC,MABC_Ue,Mathematik Brückenkurs (Übung),MABC,Mathematik Brückenkurs,exercise
+WS 2026/27,MAI_BC,AI for Industrial Applications,Master,,BC,MABC_VL,Mathematik Brückenkurs (Vorlesung),MABC,Mathematik Brückenkurs,lecture
+WS 2026/27,MAI_BC,AI for Industrial Applications,Master,,BC,PRS,Programming Starter,PRS,Programming Starter,
+WS 2026/27,MAI_BC,AI for Industrial Applications,Master,,BC,ROS,Robotics Starter,ROS,Robotics Starter,
