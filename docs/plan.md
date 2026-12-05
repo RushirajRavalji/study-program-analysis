@@ -28,7 +28,7 @@ gantt
     6 Scoring and comparison with LLMs :crit,   s6,  2026-12-18, 2026-12-23
 
     section Person B
-    4 Competition (Hochschulkompass)   :active, s4,  2026-12-03, 2026-12-12
+    4 Competition (Hochschulkompass)   :done,   s4,  2026-12-03, 2026-12-12
     5 Job market                       :        s5,  2026-12-10, 2026-12-18
     7 Charts                           :        s7,  2026-12-18, 2026-12-24
 
@@ -48,7 +48,7 @@ Legend: grey/dark = done, blue outline = in progress, red = critical (everything
 | 3a | Destatis download + cleaning | A | ✅ done | `destatis` / #4 | Only winter semesters; summer adds ~15–20 % |
 | 3b | Destatis analysis: trends per subject, HAW share | A | ⬜ open | – | Treat Bavaria WS 2025/26 as special case (G9 gap) |
 | 3c | Benchmark programmes: real intake numbers | A | ⬜ open | – | Accreditation reports, university reports; check robots.txt |
-| 4 | Competition: programmes in Bavaria/Germany | B | 🔄 started | – | Hochschulkompass down (security maintenance) – retry; also record NC yes/no and start year |
+| 4 | Competition: programmes in Bavaria/Germany | B | ✅ done | `step4-competition` | Hochschulkompass blocked in robots.txt → used Plan B (`studieren-studium.com` + verified public Bavarian HAWs); recorded NC & start years in `data/processed/competition_*.csv` |
 | 5 | Job market per field | B | ⬜ open | – | Legitimate public source only (no app keys / impersonation) |
 | 6 | Scoring + verdicts in `baseline/summary.md` | A | ⬜ open | – | Needs 2, 3, 4, 5 |
 | 7 | Charts | B | ⬜ open | – | Needs 3, 4, 5 |
