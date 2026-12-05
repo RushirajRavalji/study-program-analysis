@@ -32,7 +32,7 @@ CANDIDATE_SLUGS = {
 OBERPFALZ_KEYWORDS = {"amberg", "weiden", "regensburg", "neumarkt", "cham", "schwandorf"}
 DISTANCE_PRIVATE_KEYWORDS = {"iu ", "fernstudium", "wilhelm buechner", "fom ", "akad", "macromedia", "srh ", "ism "}
 
-# Checked by hand on the programme's own page (last check 2026-12-05).
+# Checked by hand on the programme's own page (last check 2026-12-05; all 12 links opened and checked).
 # start_year "" = the page does not say when the programme started (we do not guess).
 VERIFIED_PUBLIC_BAVARIA_HAWS = [
     {
@@ -44,10 +44,11 @@ VERIFIED_PUBLIC_BAVARIA_HAWS = [
         "is_oberpfalz": False,
         "program_name": "Cyber Security",
         "degree": "Bachelor",
-        "nc_restricted": "no",
-        "start_year": 2019,
+        "nc_restricted": "no",  # not stated; only entrance qualification needed, applications until 15.09. (typical for admission-free)
+        "start_year": "",
         "source_type": "verified_public_haw",
-        "source_url": "https://www.th-deg.de/cs-b-en",
+        "source_url": "https://www.th-deg.de/cy-b",
+        "note": "NC not stated on the page, inferred as 'no' (application period until 15.09.)",
     },
     {
         "candidate_field": "Cybersecurity",
@@ -56,12 +57,12 @@ VERIFIED_PUBLIC_BAVARIA_HAWS = [
         "university_type": "HAW",
         "is_private_or_distance": False,
         "is_oberpfalz": False,
-        "program_name": "Cyber Security",
+        "program_name": "Cybersicherheit",
         "degree": "Bachelor",
-        "nc_restricted": "no",
-        "start_year": 2022,
+        "nc_restricted": "yes",  # page: "Zulassungsbeschränkt: Ja"
+        "start_year": "",
         "source_type": "verified_public_haw",
-        "source_url": "https://www.thi.de/informatik/studiengaenge/cyber-security-bsc/",
+        "source_url": "https://www.thi.de/informatik/studiengaenge/cybersicherheit-bsc/",
     },
     {
         "candidate_field": "Cybersecurity",
@@ -70,12 +71,13 @@ VERIFIED_PUBLIC_BAVARIA_HAWS = [
         "university_type": "HAW",
         "is_private_or_distance": False,
         "is_oberpfalz": False,
-        "program_name": "Cyber Security",
+        "program_name": "Datenschutz und IT-Sicherheit",
         "degree": "Bachelor",
-        "nc_restricted": "no",
-        "start_year": 2021,
+        "nc_restricted": "no",  # page: "Zulassungsbeschränkung: keine"
+        "start_year": "",
         "source_type": "verified_public_haw",
-        "source_url": "https://www.hs-ansbach.de/bachelor/cyber-security/",
+        "source_url": "https://www.hs-ansbach.de/bachelor/datenschutz-und-it-sicherheit-1",
+        "note": "related, not a dedicated Cybersecurity degree (data protection + IT security; Ansbach has no 'Cyber Security' bachelor)",
     },
     {
         "candidate_field": "Data Science",
@@ -86,10 +88,11 @@ VERIFIED_PUBLIC_BAVARIA_HAWS = [
         "is_oberpfalz": False,
         "program_name": "Data Science in Technik und Wirtschaft",
         "degree": "Bachelor",
-        "nc_restricted": "no",
-        "start_year": 2020,
+        "nc_restricted": "no",  # page: "Zulassungsbeschränkt: Nein"
+        "start_year": "",
         "source_type": "verified_public_haw",
-        "source_url": "https://www.thi.de/informatik/studiengaenge/data-science-in-technik-und-wirtschaft-bsc/",
+        "source_url": "https://www.thi.de/studium/studienangebote/details/data-science-in-technik-und-wirtschaft-beng/",
+        "note": "B.Eng.",
     },
     {
         "candidate_field": "Data Science",
@@ -112,12 +115,12 @@ VERIFIED_PUBLIC_BAVARIA_HAWS = [
         "university_type": "HAW",
         "is_private_or_distance": False,
         "is_oberpfalz": False,
-        "program_name": "Robotik",
+        "program_name": "Robotik und autonome Systeme",
         "degree": "Bachelor",
-        "nc_restricted": "no",
-        "start_year": 2021,
+        "nc_restricted": "no",  # page: "Zulassungsbeschränkt: Nein"
+        "start_year": "",
         "source_type": "verified_public_haw",
-        "source_url": "https://www.thi.de/elektro-und-informationstechnik/studiengaenge/robotik-beng/",
+        "source_url": "https://www.thi.de/elektro-und-informationstechnik/studiengaenge/robotik-und-autonome-systeme-beng/",
     },
     {
         "candidate_field": "Robotics",
@@ -126,7 +129,7 @@ VERIFIED_PUBLIC_BAVARIA_HAWS = [
         "university_type": "HAW",
         "is_private_or_distance": False,
         "is_oberpfalz": False,
-        "program_name": "Robotik (English & German tracks)",
+        "program_name": "Robotik",  # page: "Studiengang: Robotik", "Sprache: Deutsch"
         "degree": "Bachelor",
         "nc_restricted": "no",  # page: "Zulassung: Ohne NC"
         "start_year": "",
