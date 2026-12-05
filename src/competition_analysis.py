@@ -1,5 +1,6 @@
 import re
 import time
+from datetime import date
 from html import unescape
 from pathlib import Path
 from urllib.robotparser import RobotFileParser
@@ -9,6 +10,10 @@ import requests
 
 PROJECT_DIR = Path(__file__).resolve().parent.parent
 OUT_DIR = PROJECT_DIR / "data" / "processed"
+# Every downloaded page is saved here (git ignores data/raw/). If a page is already saved,
+# the script reads the saved copy instead of downloading it again. Delete the folder to refresh.
+RAW_DIR = PROJECT_DIR / "data" / "raw" / "competition"
+VERIFIED_ON = "2026-12-05"  # date of the last hand check of VERIFIED_PUBLIC_BAVARIA_HAWS
 
 BASE_URL = "https://www.studieren-studium.com"
 USER_AGENT = "study-program-analysis (university student project, OTH Amberg-Weiden)"
@@ -18,7 +23,7 @@ WAIT_SECONDS = 3
 CANDIDATE_SLUGS = {
     "Cybersecurity": ["cyber-security"],
     "Data Science": ["data-science"],
-    "Robotics": ["mechatronik", "robotik"],
+    "Robotics (proxy: Mechatronik)": ["mechatronik"], # studieren-studium.com has no "robotik" page (checked 2026-12-05), so Mechatronik is used as the closest field.
     "Informatik": ["informatik"],
     "Games Engineering": ["game-design"],
     "Medizininformatik": ["medizinische-informatik"],
@@ -27,6 +32,8 @@ CANDIDATE_SLUGS = {
 OBERPFALZ_KEYWORDS = {"amberg", "weiden", "regensburg", "neumarkt", "cham", "schwandorf"}
 DISTANCE_PRIVATE_KEYWORDS = {"iu ", "fernstudium", "wilhelm buechner", "fom ", "akad", "macromedia", "srh ", "ism "}
 
+# Checked by hand on the programme's own page (last check 2026-12-05).
+# start_year "" = the page does not say when the programme started (we do not guess).
 VERIFIED_PUBLIC_BAVARIA_HAWS = [
     {
         "candidate_field": "Cybersecurity",
@@ -93,10 +100,10 @@ VERIFIED_PUBLIC_BAVARIA_HAWS = [
         "is_oberpfalz": True,
         "program_name": "Künstliche Intelligenz und Data Science",
         "degree": "Bachelor",
-        "nc_restricted": "no",
-        "start_year": 2020,
+        "nc_restricted": "yes",  # page: "Zulassung: Zulassungsbeschränkt"
+        "start_year": 2020,      # page: "zum Wintersemester 2020/2021 gestartet"
         "source_type": "verified_public_haw",
-        "source_url": "https://www.oth-regensburg.de/",
+        "source_url": "https://www.oth-regensburg.de/studiengang/kuenstliche-intelligenz-und-data-science-studieren-bachelor",
     },
     {
         "candidate_field": "Robotics",
@@ -121,10 +128,10 @@ VERIFIED_PUBLIC_BAVARIA_HAWS = [
         "is_oberpfalz": False,
         "program_name": "Robotik (English & German tracks)",
         "degree": "Bachelor",
-        "nc_restricted": "no",
-        "start_year": 2020,
+        "nc_restricted": "no",  # page: "Zulassung: Ohne NC"
+        "start_year": "",
         "source_type": "verified_public_haw",
-        "source_url": "https://www.thws.de/",
+        "source_url": "https://www.thws.de/studium-an-der-thws/studieren/studiengaenge/robotik/",
     },
     {
         "candidate_field": "Informatik",
@@ -135,10 +142,10 @@ VERIFIED_PUBLIC_BAVARIA_HAWS = [
         "is_oberpfalz": True,
         "program_name": "Informatik",
         "degree": "Bachelor",
-        "nc_restricted": "no",
-        "start_year": 1971,
+        "nc_restricted": "yes",  # page: "Zulassung: Zulassungsbeschränkt"
+        "start_year": "",
         "source_type": "verified_public_haw",
-        "source_url": "https://www.oth-regensburg.de/",
+        "source_url": "https://www.oth-regensburg.de/studiengang/informatik-studieren-bachelor",
     },
     {
         "candidate_field": "Informatik",
@@ -149,10 +156,10 @@ VERIFIED_PUBLIC_BAVARIA_HAWS = [
         "is_oberpfalz": False,
         "program_name": "Informatik",
         "degree": "Bachelor",
-        "nc_restricted": "yes",
-        "start_year": 1971,
+        "nc_restricted": "yes",  # page: "Zulassungsbeschränkung: Numerus Clausus"
+        "start_year": "",
         "source_type": "verified_public_haw",
-        "source_url": "https://www.th-nuernberg.de/",
+        "source_url": "https://www.th-nuernberg.de/studiengang/informatik-bsc/",
     },
     {
         "candidate_field": "Games Engineering",
@@ -163,10 +170,10 @@ VERIFIED_PUBLIC_BAVARIA_HAWS = [
         "is_oberpfalz": False,
         "program_name": "Informatik - Game Engineering",
         "degree": "Bachelor",
-        "nc_restricted": "no",
-        "start_year": 2012,
+        "nc_restricted": "no",  # page: "Zulassungsbeschränkung: nein"
+        "start_year": "",
         "source_type": "verified_public_haw",
-        "source_url": "https://www.hs-kempten.de/",
+        "source_url": "https://www.hs-kempten.de/informatik/bachelor/game-engineering",
     },
     {
         "candidate_field": "Games Engineering",
@@ -177,10 +184,11 @@ VERIFIED_PUBLIC_BAVARIA_HAWS = [
         "is_oberpfalz": False,
         "program_name": "Game-Produktion und Management",
         "degree": "Bachelor",
-        "nc_restricted": "no",
-        "start_year": 2021,
+        "nc_restricted": "no",  # page: "Der Studiengang ist zulassungsfrei"
+        "start_year": "",
         "source_type": "verified_public_haw",
-        "source_url": "https://www.hnu.de/",
+        "source_url": "https://www.hnu.de/studium/studiengaenge/bachelorstudiengaenge/game-produktion-und-management-ba",
+        "note": "B.A. (Bachelor of Arts): production and management focus, not an engineering degree - weak competitor",
     },
     {
         "candidate_field": "Medizininformatik",
@@ -191,25 +199,14 @@ VERIFIED_PUBLIC_BAVARIA_HAWS = [
         "is_oberpfalz": True,
         "program_name": "Medizinische Informatik",
         "degree": "Bachelor",
-        "nc_restricted": "no",
-        "start_year": 2013,
+        "nc_restricted": "no",  # page: "Zulassung: Nicht zulassungsbeschränkt"
+        "start_year": "",
         "source_type": "verified_public_haw",
-        "source_url": "https://www.oth-regensburg.de/",
+        "source_url": "https://www.oth-regensburg.de/studiengang/medizinische-informatik-studieren-bachelor",
     },
-    {
-        "candidate_field": "Medizininformatik",
-        "scope": "Bavaria",
-        "university": "Technische Hochschule Deggendorf",
-        "university_type": "HAW",
-        "is_private_or_distance": False,
-        "is_oberpfalz": False,
-        "program_name": "Angewandte Informatik / Medizininformatik",
-        "degree": "Bachelor",
-        "nc_restricted": "no",
-        "start_year": 2018,
-        "source_type": "verified_public_haw",
-        "source_url": "https://www.th-deg.de/",
-    },
+    # Removed: TH Deggendorf "Angewandte Informatik / Medizininformatik" (th-deg.de/aif-b).
+    # That page is "Angewandte Informatik/Infotronik" (B.Eng.) with the directions Embedded Systems,
+    # Geoinformatik and Internet of Things - no Medizininformatik, so it is not a competitor here.
 ]
 
 
@@ -226,15 +223,32 @@ def check_robots(sample_path: str) -> bool:
         return True
 
 
-def fetch_page(slugs: list[str], bavaria_only: bool) -> tuple[str, str, str]:
+def fetch_page(slugs: list[str], bavaria_only: bool) -> tuple[str, str, str, str, bool]:
+    """Return (slug, url, html, retrieved_on, downloaded).
+
+    retrieved_on = the day the page was downloaded (taken from the saved file's date).
+    downloaded = True only if we really asked the website (then the caller waits before the next request).
+    """
+    scope = "bavaria" if bavaria_only else "germany"
+    RAW_DIR.mkdir(parents=True, exist_ok=True)
+
     for slug in slugs:
         path = f"/studium/{slug}/deutschland/bayern" if bavaria_only else f"/studium/{slug}/deutschland"
         url = f"{BASE_URL}{path}"
+        saved = RAW_DIR / f"{slug}_{scope}.html"
+
+        if saved.exists():
+            print(f"  using saved copy: {saved.name}")
+            day = date.fromtimestamp(saved.stat().st_mtime).isoformat()
+            return slug, url, unescape(saved.read_text(encoding="utf-8")), day, False
+
         resp = requests.get(url, headers=HEADERS, timeout=30)
         if resp.status_code == 200:
-            return slug, url, unescape(resp.text)
+            saved.write_text(resp.text, encoding="utf-8")
+            print(f"  downloaded and saved: {saved.name}")
+            return slug, url, unescape(resp.text), date.today().isoformat(), True
         time.sleep(1)
-    return slugs[0], f"{BASE_URL}/studium/{slugs[0]}", ""
+    return slugs[0], f"{BASE_URL}/studium/{slugs[0]}", "", date.today().isoformat(), True
 
 
 def extract_count(html: str) -> tuple[int, str]:
@@ -326,7 +340,7 @@ def main():
         for bavaria in [False, True]:
             scope = "Bavaria" if bavaria else "Germany"
             print(f"Fetching {field} ({scope})...")
-            used_slug, url, html = fetch_page(slugs, bavaria)
+            used_slug, url, html, retrieved_on, downloaded = fetch_page(slugs, bavaria)
             count, title = extract_count(html)
             summary_rows.append({
                 "candidate_field": field,
@@ -335,13 +349,17 @@ def main():
                 "bachelor_count": count,
                 "page_title": title,
                 "source_url": url,
+                "retrieved_on": retrieved_on,
             })
             if bavaria and html:
-                program_rows.extend(extract_bavaria_programs(html, field))
-            time.sleep(WAIT_SECONDS)
+                for row in extract_bavaria_programs(html, field):
+                    row["retrieved_on"] = retrieved_on
+                    program_rows.append(row)
+            if downloaded:
+                time.sleep(WAIT_SECONDS)  # be polite: pause only after a real request
 
-
-    program_rows.extend(VERIFIED_PUBLIC_BAVARIA_HAWS)
+    for row in VERIFIED_PUBLIC_BAVARIA_HAWS:
+        program_rows.append({**row, "retrieved_on": VERIFIED_ON})
     programs_df = pd.DataFrame(program_rows).drop_duplicates(
         subset=["candidate_field", "university", "program_name"], keep="last"
     )
