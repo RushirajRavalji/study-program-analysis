@@ -1,0 +1,118 @@
+subject_code,subject,first_years_2024,first_years_2025,change_5y_pct,change_10y_pct,german_change_5y_pct,foreign_share_pct
+SF160,Computerlinguistik,607,466,169.8,175.9,38.8,70.5
+SF090,Lernbereich Geisteswissenschaften,1625,1283,110.8,180.7,128.1,3.4
+SF012,Archäologie,1796,1069,73.4,154.0,71.3,8.5
+SF233,Nichtärztliche Heilberufe/Therapien,3996,0,72.9,113.0,74.6,7.4
+SF166,Sportmanagement/Sportökonomie,1375,1477,64.9,131.9,73.7,7.3
+SF294,Materialwissenschaften,504,649,37.0,,-30.5,72.0
+SF175,Volkswirtschaftslehre,4433,4250,32.5,15.5,4.9,45.0
+SF200,Computer- und Kommunikationstechniken,1262,1147,27.7,50.4,-1.5,47.3
+SF256,Rechtspflege (ab 2025 zu SF263),1068,0,27.0,93.8,27.1,0.0
+SF030,Interdisz.Studien (Schwerp.Sozial- u.Verhaltensw.),2800,2366,26.7,51.1,10.4,39.5
+SF057,Luft- und Raumfahrttechnik,1289,1280,24.5,9.9,7.6,32.1
+SF186,Lernbereich Naturwissenschaft/Sachunterricht,1289,1096,21.8,381.0,21.3,2.2
+SF213,Versorgungstechnik,623,601,21.0,-18.5,4.2,24.4
+SF140,Angewandte Systemwissenschaften,514,569,20.9,94.0,-25.2,64.8
+SF079,Informatik,22083,21428,18.8,50.7,-1.0,40.5
+SF365,Kindheitspädagogik,724,1161,18.5,103.9,12.0,14.6
+SF242,Innenarchitektur,691,702,17.9,20.4,14.2,20.8
+SF006,Amerikanistik/Amerikakunde,638,505,17.5,5.6,-2.7,54.9
+SF029,Sportwissenschaft,2718,3075,16.9,18.4,16.5,12.4
+SF115,Grundschul-/Primärstufenpädagogik,1503,1329,14.6,127.4,14.4,3.1
+SF042,Wirtschaftsrecht,3302,3341,12.9,2.5,11.9,10.6
+SF049,Interdisz. Studien (Schwerp. Naturwissenschaften),1238,1334,11.2,45.0,-17.4,48.1
+SF072,Interdisz. Studien (Schwerp. Ingenieurwissensch.),3745,4229,11.0,26.1,-4.6,38.5
+SF222,Kommunikations- und Informationstechnik,1359,1174,10.8,-4.2,-16.7,57.8
+SF182,Internationale Betriebswirtschaft/Management,10764,10759,9.7,16.2,-14.4,55.9
+SF277,Wirtschaftsinformatik,10344,10237,8.8,9.2,-1.8,23.1
+SF107,Medizin (Allgemein-Medizin),10821,10802,8.4,16.1,9.2,19.4
+SF132,Psychologie,12033,11696,7.6,31.6,4.9,14.6
+SF263,"Bundeswehr, Justiz und Polizei",5997,6354,6.5,75.8,5.8,1.1
+SF188,Allgemeine Literaturwissenschaft,530,497,6.0,-10.9,1.1,32.8
+SF069,Grafikdesign/Kommunikationsgestaltung,3413,2961,4.5,28.4,0.5,30.9
+SF184,Wirtschaftswissenschaften,12085,13189,4.3,-15.7,-5.1,30.6
+SF172,Verwaltungswissenschaft/-wesen,4227,4403,4.2,38.5,1.9,5.1
+SF123,Ingenieurinformatik/Technische Informatik,2517,2430,3.1,35.5,-15.4,44.3
+SF264,"Arbeits- und Sozialverwaltung, Berufsberatung",726,1144,2.3,46.1,-1.0,6.1
+SF126,Pharmazie,2058,1986,1.9,-0.1,-0.9,22.3
+SF177,Werkstofftechnik,828,526,1.8,-36.8,-32.1,62.7
+SF134,Raumplanung,877,856,1.6,10.0,-4.1,41.3
+SF208,Soziale Arbeit,10725,11357,1.6,66.3,3.2,6.3
+SF320,Ernährungswissenschaft,964,1153,1.5,98.8,-0.5,17.4
+SF080,Instrumentalmusik,1034,1015,1.3,-9.1,-16.6,80.1
+SF050,Geografie/Erdkunde,3307,2826,-0.4,5.9,-4.8,12.1
+SF310,Regenerative Energien,672,705,-0.6,312.3,-24.9,47.0
+SF025,Biochemie,1520,1322,-0.7,8.6,-9.9,28.8
+SF149,Soziologie,2581,2382,-0.8,-9.5,-1.9,15.9
+SF269,"Finanz-, Zoll- und Steuerverwaltung",2253,3004,-1.0,76.0,-1.6,0.9
+SF245,Sozialpädagogik,1939,2218,-1.7,27.1,-4.1,5.9
+SF261,Innere Verwaltung,1242,1120,-1.9,43.9,-0.5,0.7
+SF092,"Kunstgeschichte, Kunstwissenschaft",1512,1275,-2.0,-7.6,0.5,12.4
+SF021,Betriebswirtschaftslehre,35321,36709,-2.6,-14.3,-9.8,23.9
+SF266,Finanzverwaltung (ab 2025 zu SF269),645,0,-3.0,34.7,-3.3,0.5
+SF007,Angewandte Kunst,503,503,-3.1,-17.5,-6.5,28.4
+SF282,Biotechnologie,2081,2133,-3.3,-10.7,-18.3,32.0
+SF152,Allgemeine Sprachwissenschaft,954,914,-3.5,-21.5,-10.4,36.7
+SF234,Pflegewissenschaft/-management,1775,2495,-3.5,-10.7,-7.5,10.5
+SF058,"Forstwissenschaft, -wirtschaft",1069,1082,-3.6,-0.7,2.8,15.2
+SF013,Architektur,5873,5669,-3.8,-11.1,-2.7,28.5
+SF128,Physik,7430,6531,-3.8,12.4,-11.7,25.1
+SF017,Bauingenieurwesen/Ingenieurbau,8515,8638,-3.9,-11.8,-4.8,24.8
+SF033,Chemie-Ingenieurwesen/Chemieverfahrenstechnik,1246,1123,-4.8,-32.7,-4.3,28.1
+SF185,Zahnmedizin,1350,1401,-5.5,-6.7,-7.4,17.5
+SF026,Biologie,8300,7891,-6.0,1.8,-10.7,21.7
+SF156,Tiermedizin/Veterinärmedizin,968,933,-6.3,-5.4,-6.6,13.4
+SF039,Geowissenschaften allgemein,1704,1573,-6.5,-4.2,-14.6,27.4
+SF091,Kunstpädagogik,593,567,-6.6,1.9,-3.6,13.2
+SF370,Wirtschaftsingenieurw. m. ingenieurwiss.Schwerpkt.,8934,8693,-6.7,-10.0,-10.5,26.9
+SF003,Agrarwissenschaft/Landwirtschaft,2199,2214,-7.0,-24.5,-23.0,32.7
+SF004,Interdisz. Studien (Schwerpunkt Geisteswiss.),3191,3384,-7.2,-12.0,-10.0,37.6
+SF113,Musikpädagogik,699,701,-7.3,-11.6,-10.4,16.5
+SF093,Landschaftsgestaltung,784,731,-8.7,-13.1,-9.3,10.1
+SF129,Politikwissenschaft/Politologie,4557,5150,-8.7,-1.9,-13.8,38.5
+SF135,Rechtswissenschaft,13954,13623,-8.7,-14.6,-10.6,17.1
+SF008,Anglistik/Englisch,6854,6116,-10.3,1.3,-10.7,17.9
+SF068,Geschichte,3822,3387,-11.6,-11.2,-12.2,15.2
+SF202,Fertigungs-/Produktionstechnik,668,575,-12.1,-44.1,-33.2,56.3
+SF098,Sportpädagogik/Sportpsychologie,1068,1171,-13.0,-2.8,-9.6,5.0
+SF303,Kommunikationswissenschaft/Publizistik,2261,2250,-13.2,-22.9,-14.2,15.5
+SF235,Fahrzeugtechnik,1753,1385,-13.6,-20.5,-25.0,34.5
+SF302,Medienwissenschaft,1526,1501,-13.6,-23.7,-13.0,16.7
+SF253,Sozialwesen,3276,3565,-14.1,-27.2,-12.7,6.7
+SF097,Lebensmitteltechnologie,581,579,-14.2,-35.2,-41.6,41.8
+SF086,"Katholische Theologie, - Religionslehre",565,477,-14.3,-14.3,-13.3,6.7
+SF247,Medizinische Informatik,537,600,-14.6,11.4,-33.9,46.2
+SF048,Elektrotechnik/Elektronik,9267,9304,-14.7,-23.7,-24.5,45.1
+SF173,Ethnologie,504,510,-15.7,-34.0,-29.2,32.1
+SF052,Erziehungswissenschaften (Pädagogik),7085,6563,-15.7,-22.3,-16.4,11.5
+SF032,Chemie,5472,5342,-15.8,-20.7,-20.0,23.8
+SF181,Wirtschaftspädagogik,710,616,-16.0,-37.0,-17.4,6.2
+SF195,Gesundheitspädagogik,833,773,-16.3,81.1,-19.0,7.0
+SF215,Gesundheitstechnik,1890,1807,-16.7,-9.7,-18.3,31.3
+SF121,Medieninformatik,2094,2055,-17.9,-28.3,-26.4,24.2
+SF179,Wirtschaftsingenieurw.m.wirtschaftswiss.Schwerpkt.,3972,3899,-18.0,-37.4,-17.6,19.7
+SF105,Mathematik,7277,6714,-18.5,-17.8,-26.4,21.1
+SF114,Musikwissenschaft/-geschichte,508,468,-18.8,-43.2,-24.9,26.6
+SF067,Germanistik/Deutsch,8911,8398,-20.8,-28.2,-13.1,18.4
+SF148,Sozialwissenschaften,2472,2646,-21.1,-26.0,-22.6,22.3
+SF304,Medienwirtschaft/Medienmanagement,1388,1512,-21.2,-2.3,-23.9,15.5
+SF104,Maschinenbau/-wesen,11660,11510,-21.6,-43.4,-27.4,33.5
+SF276,Wirtschaftsmathematik,921,1087,-21.9,-40.4,-26.1,23.2
+SF380,Mechatronik,2870,2955,-22.0,-13.2,-26.1,44.1
+SF171,Vermessungswesen (Geodäsie),784,914,-22.1,-30.7,-23.3,30.7
+SF190,Sonderpädagogik,1708,1691,-22.8,63.6,-24.0,4.6
+SF127,Philosophie,2373,2337,-26.2,-5.9,-28.8,25.5
+SF226,Verfahrenstechnik,1155,980,-26.4,-42.9,-36.9,34.8
+SF274,Tourismuswirtschaft,1462,1510,-29.0,-21.8,-28.3,16.6
+SF089,Verkehrsingenieurwesen,576,523,-29.9,-38.8,-41.9,42.7
+SF059,Französisch,550,445,-33.0,-49.4,-38.2,26.0
+SF232,Gesundheitswissenschaften/-management,4074,5646,-33.3,-21.3,-38.2,16.6
+SF071,Haushalts- und Ernährungswissenschaft,723,735,-33.5,-53.6,-36.6,17.2
+SF290,Sonstige Fächer,1407,1429,-33.6,11.1,-23.4,83.5
+SF211,Energieverfahrenstechnik,538,449,-33.8,-62.6,-55.6,50.9
+SF053,"Evangelische Theologie, - Religionslehre",725,654,-34.4,-37.9,-37.1,13.5
+SF271,Deutsch als Fremdsprache oder als Zweitsprache,537,524,-34.5,16.2,-19.9,69.3
+SF305,Medientechnik,880,843,-39.1,-42.8,-41.1,13.5
+SF457,Umwelttechnik (einschließlich Recycling),733,533,-43.9,-51.9,-53.0,33.0
+SF041,Sonstiges Orientierungsstudium,578,526,,,,1.7
+SF312,Statistik,610,561,,,,58.9
