@@ -1,0 +1,142 @@
+"""Step 6: score the 7 candidate programmes on the data from Steps 2-5.
+
+Run from the project folder (after the scripts of Steps 2-5):  python src/scoring.py
+
+Four criteria, equal weight (25 % each):
+  demand       Step 3  Are students interested?
+                       a) change of GERMAN first-years 2019 -> 2024 in the proxy subject (Destatis)
+                       b) share of the benchmark programmes in Bavaria that have an NC (more applicants than places)
+                       demand = average of a) and b) (only the parts that exist for a candidate)
+  jobs         Step 5  Do graduates find jobs?  -> read from data/processed/job_market.csv (see JOB_FILE)
+  competition  Step 4  How many Bachelor programmes in Bavaria already exist? Fewer = better.
+  fit          Step 2  Share of the core modules of a benchmark programme that EMI already teaches (Bachelor level).
+
+Scoring by RANK, not by raw value: the best of the 7 candidates gets 100, the worst 0, the rest in between
+(ties share a rank). Reason: the raw values have very different sizes (e.g. 70 Informatik programmes vs.
+5 Cyber programmes) and one extreme value would squeeze all others together.
+A missing value is NOT guessed: that criterion is left out for that candidate, and the column
+"criteria_used" shows it.
+
+Sensitivity check: the total is computed again with other weights (one criterion doubled, or left out).
+If a candidate wins in (almost) all versions, the result does not depend on our choice of weights.
+
+Output (data/processed/):
+  scores.csv              one row per candidate: raw values, criterion scores, total, rank
+  scores_sensitivity.csv  rank of every candidate under every weight version
+"""
+
+from pathlib import Path
+
+import pandas as pd
+
+PROJECT_DIR = Path(__file__).resolve().parent.parent
+DATA = PROJECT_DIR / "data" / "processed"
+
+CANDIDATES = ["Cybersecurity", "Robotics", "Games", "Data Science", "Informatik", "Medizininformatik",
+              "Energieinformatik"]
+# Names used in the Step 4 files -> our candidate names
+COMPETITION_NAMES = {"Robotics (proxy: Mechatronik)": "Robotics", "Games Engineering": "Games"}
+
+# Step 5 (teammate) should save this file. Needed columns:
+#   candidate  (one of CANDIDATES)
+#   jobs_value (a number, HIGHER = better job market, e.g. job ads per 100 first-years)
+#   source     (where the number comes from)
+JOB_FILE = DATA / "job_market.csv"
+
+WEIGHTS = {"demand": 0.25, "jobs": 0.25, "competition": 0.25, "fit": 0.25}
+
+
+def rank_score(values, higher_is_better=True):
+    """Best value -> 100, worst -> 0, evenly spaced by rank. Missing values stay missing."""
+    ranks = values.rank(ascending=higher_is_better, method="average")   # 1 = worst
+    n = values.notna().sum()
+    return (100 * (ranks - 1) / (n - 1)).round(1) if n > 1 else ranks * 0 + 50
+
+
+def raw_values():
+    """One row per candidate with the raw numbers from Steps 2-5."""
+    demand = pd.read_csv(DATA / "demand_by_candidate.csv")
+    demand = demand[demand["region"] == "Deutschland"].set_index("candidate")
+
+    comp = pd.read_csv(DATA / "competition_programs.csv")
+    comp["candidate"] = comp["candidate_field"].replace(COMPETITION_NAMES)
+    verified = comp[comp["source_type"] == "verified_public_haw"]
+    nc_share = verified.groupby("candidate")["nc_restricted"].apply(lambda s: round(100 * (s == "yes").mean()))
+
+    summary = pd.read_csv(DATA / "competition_summary.csv")
+    summary["candidate"] = summary["candidate_field"].replace(COMPETITION_NAMES)
+    bavaria = summary[summary["scope"] == "Bavaria"].set_index("candidate")["bachelor_count"]
+
+    reuse = pd.read_csv(DATA / "module_reuse_summary.csv").set_index("candidate")["reuse_pct_bachelor"]
+
+    df = pd.DataFrame(index=pd.Index(CANDIDATES, name="candidate"))
+    df["german_change_5y_pct"] = demand["german_change_5y_pct"]
+    df["proxy_quality"] = demand["proxy_quality"]
+    df["nc_share_pct"] = nc_share
+    df["bavaria_bachelor_programmes"] = bavaria
+    df["module_reuse_pct"] = reuse
+    if JOB_FILE.exists():
+        jobs = pd.read_csv(JOB_FILE).set_index("candidate")
+        df["jobs_value"] = jobs["jobs_value"]
+    else:
+        df["jobs_value"] = float("nan")
+    return df
+
+
+def criterion_scores(raw):
+    s = pd.DataFrame(index=raw.index)
+    trend = rank_score(raw["german_change_5y_pct"])
+    nc = rank_score(raw["nc_share_pct"])
+    s["demand"] = pd.concat([trend, nc], axis=1).mean(axis=1).round(1)   # mean of the parts that exist
+    s["jobs"] = rank_score(raw["jobs_value"])
+    s["competition"] = rank_score(raw["bavaria_bachelor_programmes"], higher_is_better=False)
+    s["fit"] = rank_score(raw["module_reuse_pct"])
+    return s
+
+
+def total(scores, weights):
+    """Weighted mean over the criteria that exist for each candidate (weights re-scaled to 100 %)."""
+    w = pd.Series(weights)
+    present = scores[w.index].notna()
+    weighted = (scores[w.index].fillna(0) * w).sum(axis=1)
+    return (weighted / (present * w).sum(axis=1)).round(1)
+
+
+def weight_versions():
+    versions = {"equal": dict(WEIGHTS)}
+    for c in WEIGHTS:
+        doubled = dict(WEIGHTS)
+        doubled[c] *= 2
+        versions[f"{c} x2"] = doubled
+        versions[f"without {c}"] = {k: v for k, v in WEIGHTS.items() if k != c}
+    return versions
+
+
+if __name__ == "__main__":
+    raw = raw_values()
+    scores = criterion_scores(raw)
+    if scores["jobs"].isna().all():
+        print(f"  NOTE: {JOB_FILE.name} not found - job market (Step 5) is left out. Result is PRELIMINARY.\n")
+        scores = scores.drop(columns="jobs")
+
+    weights = {k: v for k, v in WEIGHTS.items() if k in scores.columns}
+    out = raw.join(scores.add_prefix("score_"))
+    out["criteria_used"] = scores.notna().sum(axis=1).astype(str) + " of " + str(len(WEIGHTS))
+    out["total"] = total(scores, weights)
+    out["rank"] = out["total"].rank(ascending=False, method="min").astype(int)
+    out = out.sort_values("rank")
+
+    sens = pd.DataFrame({name: total(scores, {k: v for k, v in w.items() if k in scores.columns})
+                        .rank(ascending=False, method="min").astype(int)
+                         for name, w in weight_versions().items()
+                         if any(k in scores.columns for k in w)})
+    sens = sens.T.drop_duplicates().T                       # versions that only touch a missing criterion
+    sens["times_rank_1"] = (sens == 1).sum(axis=1)
+    sens = sens.loc[out.index]
+
+    out.to_csv(DATA / "scores.csv", encoding="utf-8")
+    sens.to_csv(DATA / "scores_sensitivity.csv", encoding="utf-8")
+    print(out[[c for c in out.columns if c.startswith("score_")] + ["criteria_used", "total", "rank"]].to_string())
+    print(f"\n  rank 1 in how many of {sens.shape[1] - 1} weight versions:")
+    print(sens["times_rank_1"].to_string())
+    print("\n  saved scores.csv, scores_sensitivity.csv")
