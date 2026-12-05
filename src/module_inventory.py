@@ -79,7 +79,7 @@ def read_legend(lines):
             break
         if code is None:
             first, _, rest = line.partition(" ")
-            if rest:                       # code and name on one line
+            if rest and not rest.isdigit():  # code and name on one line ("PK 2" is a code with a space)
                 pairs.append((first, rest.strip()))
             else:
                 code = line

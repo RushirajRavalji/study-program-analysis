@@ -22,7 +22,7 @@ gantt
 
     section Person A
     3a Destatis download and cleaning  :done,   s3a, 2026-12-02, 1d
-    2 Module inventory (timetables)    :active, s2,  2026-12-03, 2026-12-10
+    2 Module inventory (timetables)    :done,   s2,  2026-12-03, 2026-12-10
     3b Destatis analysis (notebook)    :        s3b, 2026-12-10, 2026-12-15
     3c Benchmark programmes (intake)   :        s3c, 2026-12-15, 2026-12-18
     6 Scoring and comparison with LLMs :crit,   s6,  2026-12-18, 2026-12-23
@@ -44,7 +44,7 @@ Legend: grey/dark = done, blue outline = in progress, red = critical (everything
 |---|---|---|---|---|---|
 | 0 | Repo setup | both | ✅ done | – | Old "Ecommerce" branch deleted |
 | 1 | LLM baseline (GPT-6, Claude Opus 5.5, Gemini free; 3 runs each) | both | ✅ done | `baseline` / #3, `baseline-gemini` | All 9 runs rank Cybersecurity first; web search was ON; Gemini added 05.12. |
-| 2 | Module inventory from timetable PDFs | A | 🔄 in progress | `step2-modules` | 2a done: 255 modules from SS 2026 + WS 2026/27 (`modules.csv`, `modules_by_group.csv`; only the "Fächer" pages are read, no lecturer names). 2b next: map modules to candidate fields. PDFs stay in `data/raw/` (never commit) |
+| 2 | Module inventory from timetable PDFs | A | ✅ done | `step2-modules` | 2a: 254 EMI modules (SS 2026 + WS 2026/27; only the "Fächer" pages are read, no lecturer names). 2b: official module handbooks of 1 benchmark programme per candidate (`data/raw/benchmarks/`), core modules paired 1:1 with EMI modules by topic → `module_reuse_summary.csv`. Keyword matching = rough measure, see limitations. PDFs stay in `data/raw/` (never commit) |
 | 3a | Destatis download + cleaning | A | ✅ done | `destatis` / #4 | Only winter semesters; summer adds ~15–20 % |
 | 3b | Destatis analysis: trends per subject, HAW share | A | ⬜ open | – | Treat Bavaria WS 2025/26 as special case (G9 gap) |
 | 3c | Benchmark programmes: real intake numbers | A | ⬜ open | – | Accreditation reports, university reports; check robots.txt |

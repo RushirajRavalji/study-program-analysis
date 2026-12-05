@@ -1,0 +1,8 @@
+candidate,benchmark,core_modules,matched_bachelor,reuse_pct_bachelor,matched_any_level,reuse_pct_any_level,not_covered
+Robotics,"Robotik und autonome Systeme (B.Eng.), TH Ingolstadt",21,21,100,21,100,
+Informatik,"Informatik (B.Sc.), OTH Regensburg",25,23,92,23,92,Grundlagen der Quanteninformatik; Operations Research
+Games,"Informatik - Game Engineering (B.Sc.), HS Kempten",21,18,86,19,90,Diskrete Mathematik für Games; Game Engineering
+Energieinformatik,"Energieinformatik (B.Sc.), HS Ruhr West",21,17,81,18,86,Elektrische Energietechnik; Energienetze; Netzintegration erneuerbarer Energieanlagen
+Cybersecurity,"Cybersicherheit (B.Sc.), TH Ingolstadt",22,17,77,21,95,Sicherheit
+Data Science,"Data Science in Technik und Wirtschaft (B.Eng.), TH Ingolstadt",27,20,74,20,74,Statistical Modeling; Statistical-Modeling-Lab; Wahrscheinlichkeitstheorie; Statistische Qualitätssicherung; Marketing; Forecasting; Investition und Finanzierung
+Medizininformatik,"Medizinische Informatik (B.Sc.), OTH Regensburg",22,14,64,15,68,Einführung in die Medizin; Medizinische Informationssysteme; Angewandte Medizinische Statistik; Medizinrecht; Angewandte Medizintechnik; Foundations of Digital Health; Klinische Anwendungen

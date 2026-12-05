@@ -1,0 +1,160 @@
+candidate,benchmark_university,benchmark_programme,module_name,module_type,topics,emi_match_bachelor,emi_match_any_level
+Cybersecurity,TH Ingolstadt,Cybersicherheit (B.Sc.),Grundlagen der Programmierung 1,compulsory,programming,Informatik 1,Informatik 1
+Cybersecurity,TH Ingolstadt,Cybersicherheit (B.Sc.),Grundlagen der Programmierung 2,compulsory,programming,Einführung in die Informatik für Medientechniker,Einführung in die Informatik für Medientechniker
+Cybersecurity,TH Ingolstadt,Cybersicherheit (B.Sc.),Einführung in die Informatik 1,compulsory,programming,Benutzeroberflächenprogrammierung,Benutzeroberflächenprogrammierung
+Cybersecurity,TH Ingolstadt,Cybersicherheit (B.Sc.),Einführung in die Informatik 2,compulsory,programming,Informatik Grundlagen,Informatik Grundlagen
+Cybersecurity,TH Ingolstadt,Cybersicherheit (B.Sc.),Grundlagen der IT-Sicherheit,compulsory,IT security,Kryptographie,Moderne Anwendungen der Kryptographie
+Cybersecurity,TH Ingolstadt,Cybersicherheit (B.Sc.),Mathematik 1,compulsory,mathematics,Mathematik 2,Mathematik 2
+Cybersecurity,TH Ingolstadt,Cybersicherheit (B.Sc.),Mathematik 2,compulsory,mathematics,Mathematik für Ingenieure 1,Mathematik für Ingenieure 1
+Cybersecurity,TH Ingolstadt,Cybersicherheit (B.Sc.),Gesellschaftliche Verantwortung sowie Innere und Äußere Sicherheit,compulsory,IT security; law / ethics / society,Grundlagen der Codierungstheorie und Kryptologie,Grundlagen der Informationssicherheit & Funktionalen Sicherheit
+Cybersecurity,TH Ingolstadt,Cybersicherheit (B.Sc.),Software-Entwicklungsmethodik,compulsory,software engineering,Software Engineering 1,Software Engineering 1
+Cybersecurity,TH Ingolstadt,Cybersicherheit (B.Sc.),Sichere Systeme,compulsory,IT security,Informationssicherheit,AI Security and Privacy
+Cybersecurity,TH Ingolstadt,Cybersicherheit (B.Sc.),Angewandte Mathematik für IT-Sicherheit,compulsory,mathematics; IT security,,Kryptographie
+Cybersecurity,TH Ingolstadt,Cybersicherheit (B.Sc.),Netzwerke,compulsory,networks,Industrielle Kommunikationstechnik,Industrielle Kommunikationstechnik
+Cybersecurity,TH Ingolstadt,Cybersicherheit (B.Sc.),Softwaresicherheit & Security Testing,compulsory,IT security,,Grundlagen der Codierungstheorie und Kryptologie
+Cybersecurity,TH Ingolstadt,Cybersicherheit (B.Sc.),"Software-Design, Software-Architektur und Datenbanken",compulsory,databases; software engineering,Datenbanksysteme,Datenbanksysteme
+Cybersecurity,TH Ingolstadt,Cybersicherheit (B.Sc.),Web-Technologien,compulsory,web,Web-Client-Technologien,Web-Client-Technologien
+Cybersecurity,TH Ingolstadt,Cybersicherheit (B.Sc.),Protokolle der Netzsicherheit,compulsory,networks; IT security,Digitale Kommunikationstechnik,Digitale Kommunikationstechnik
+Cybersecurity,TH Ingolstadt,Cybersicherheit (B.Sc.),Security Architektur & Security Engineering,compulsory,IT security,,Cybersicherheit
+Cybersecurity,TH Ingolstadt,Cybersicherheit (B.Sc.),Recht für IT-Sicherheit und Datenschutz,compulsory,IT security; law / ethics / society,,Informationssicherheit
+Cybersecurity,TH Ingolstadt,Cybersicherheit (B.Sc.),Cloud-Architekturen und -Dienste,compulsory,distributed / cloud,"BigData, Cloud & NoSQL","BigData, Cloud & NoSQL"
+Cybersecurity,TH Ingolstadt,Cybersicherheit (B.Sc.),Sicherheit,compulsory,IT security,,
+Cybersecurity,TH Ingolstadt,Cybersicherheit (B.Sc.),Incident Response und Netzwerkmonitoring,compulsory,networks; IT security,Internet Technologies,Internet Technologies
+Cybersecurity,TH Ingolstadt,Cybersicherheit (B.Sc.),Sichere Netzwerkarchitekturen und Sicherheit vernetzter Anwendungen,compulsory,networks; IT security,Computernetzwerke,Computernetzwerke
+Robotics,TH Ingolstadt,Robotik und autonome Systeme (B.Eng.),Ingenieurmathematik 1,compulsory,mathematics,Mathematik 2,Mathematik 2
+Robotics,TH Ingolstadt,Robotik und autonome Systeme (B.Eng.),Ingenieurmathematik 2,compulsory,mathematics,Mathematik für Ingenieure 1,Mathematik für Ingenieure 1
+Robotics,TH Ingolstadt,Robotik und autonome Systeme (B.Eng.),Grundlagen der Programmierung 1,compulsory,programming,Benutzeroberflächenprogrammierung,Benutzeroberflächenprogrammierung
+Robotics,TH Ingolstadt,Robotik und autonome Systeme (B.Eng.),Grundlagen der Programmierung 2,compulsory,programming,Informatik Grundlagen,Informatik Grundlagen
+Robotics,TH Ingolstadt,Robotik und autonome Systeme (B.Eng.),Technische Mechanik 1,compulsory,mechanics,Technische Mechanik (II) (Zweitfach Mechatronik),Technische Mechanik (II) (Zweitfach Mechatronik)
+Robotics,TH Ingolstadt,Robotik und autonome Systeme (B.Eng.),Technische Mechanik 2,compulsory,mechanics,Maschinendynamik,Maschinendynamik
+Robotics,TH Ingolstadt,Robotik und autonome Systeme (B.Eng.),Elektrotechnik,compulsory,electrical engineering,Elektronische Bauelemente und Schaltungstechnik 1,Elektronische Bauelemente und Schaltungstechnik 1
+Robotics,TH Ingolstadt,Robotik und autonome Systeme (B.Eng.),Sensorik,compulsory,sensors / actuators,Ingenieurvermessung und Sensorik,Ingenieurvermessung und Sensorik
+Robotics,TH Ingolstadt,Robotik und autonome Systeme (B.Eng.),Technische Informatik,compulsory,computer engineering,Grundlagen digitaler Systeme,Grundlagen digitaler Systeme
+Robotics,TH Ingolstadt,Robotik und autonome Systeme (B.Eng.),Digitale Signalverarbeitung,compulsory,signal processing,Digitale Signalverarbeitung,Digitale Signalverarbeitung (fortgeschritten)
+Robotics,TH Ingolstadt,Robotik und autonome Systeme (B.Eng.),Regelungstechnik 1,compulsory,control engineering,Einführung in die Systemtheorie und Regelungstechnik,Digitale Regelungstechnik
+Robotics,TH Ingolstadt,Robotik und autonome Systeme (B.Eng.),Regelungstechnik 2,compulsory,control engineering,Regelungstechnik,Regelungstechnik
+Robotics,TH Ingolstadt,Robotik und autonome Systeme (B.Eng.),Aktorik,compulsory,sensors / actuators,Elektrische Maschinen und Antriebe,Elektrische Maschinen und Antriebe
+Robotics,TH Ingolstadt,Robotik und autonome Systeme (B.Eng.),Bildverarbeitung und Maschinelles Lernen,compulsory,AI / machine learning; computer vision,Computer Vision,Computer Vision
+Robotics,TH Ingolstadt,Robotik und autonome Systeme (B.Eng.),Modellierung und Simulation,compulsory,simulation / optimisation,Simulation dynamischer Systeme,Simulation dynamischer Systeme
+Robotics,TH Ingolstadt,Robotik und autonome Systeme (B.Eng.),Industrieroboter,compulsory,robotics,Robotik,Grundlagen der Robotik
+Robotics,TH Ingolstadt,Robotik und autonome Systeme (B.Eng.),Mobile Roboter,compulsory,robotics,Grundlagen der Robotik,Robotics Starter
+Robotics,TH Ingolstadt,Robotik und autonome Systeme (B.Eng.),Grundlagen der Künstlichen Intelligenz,compulsory,AI / machine learning,Machine Learning 1,Machine Learning 1
+Robotics,TH Ingolstadt,Robotik und autonome Systeme (B.Eng.),Technik der Kommunikation und der verteilten Systeme,compulsory,networks; distributed / cloud,Computernetzwerke,Computernetzwerke
+Robotics,TH Ingolstadt,Robotik und autonome Systeme (B.Eng.),Sichere Robotik,compulsory,IT security; robotics,Informationssicherheit,Informationssicherheit
+Robotics,TH Ingolstadt,Robotik und autonome Systeme (B.Eng.),Mensch-Roboter-Kollaboration,compulsory,robotics,Robotics Starter,Autonomous robots
+Games,HS Kempten,Informatik - Game Engineering (B.Sc.),Lineare Algebra und Analytische Geometrie,compulsory,mathematics,Mathematik 1,Mathematik 1
+Games,HS Kempten,Informatik - Game Engineering (B.Sc.),IT-Systeme,compulsory,computer engineering,Grundlagen digitaler Systeme,Grundlagen digitaler Systeme
+Games,HS Kempten,Informatik - Game Engineering (B.Sc.),Einführung in die Informatik,compulsory,programming,Einführung in die Informatik für Medientechniker,Einführung in die Informatik für Medientechniker
+Games,HS Kempten,Informatik - Game Engineering (B.Sc.),Modellierung und Animation 1,compulsory,computer graphics / 3D,Visual Computing,Projekt: Animation / Motion Design
+Games,HS Kempten,Informatik - Game Engineering (B.Sc.),Programmieren 1,compulsory,programming,Benutzeroberflächenprogrammierung,Benutzeroberflächenprogrammierung
+Games,HS Kempten,Informatik - Game Engineering (B.Sc.),Analysis,compulsory,mathematics,Mathematik 2,Mathematik 2
+Games,HS Kempten,Informatik - Game Engineering (B.Sc.),Theoretische Informatik,compulsory,theoretical CS,Theoretische Informatik,Theoretische Informatik
+Games,HS Kempten,Informatik - Game Engineering (B.Sc.),Game Design,compulsory,games,KI-Projekt Gaming,KI-Projekt Gaming
+Games,HS Kempten,Informatik - Game Engineering (B.Sc.),Gestaltung und Zeichnen,compulsory,visual design,Mediengestaltung,Mediengestaltung
+Games,HS Kempten,Informatik - Game Engineering (B.Sc.),Programmieren 2,compulsory,programming,Informatik Grundlagen,Informatik Grundlagen
+Games,HS Kempten,Informatik - Game Engineering (B.Sc.),Algorithmen und Datenstrukturen,compulsory,algorithms,Algorithmen und Datenstrukturen,Algorithmen und Datenstrukturen
+Games,HS Kempten,Informatik - Game Engineering (B.Sc.),Diskrete Mathematik für Games,compulsory,mathematics; games,,
+Games,HS Kempten,Informatik - Game Engineering (B.Sc.),Datenbanken,compulsory,databases,Datenbanksysteme,Datenbanksysteme
+Games,HS Kempten,Informatik - Game Engineering (B.Sc.),Computergrafik,compulsory,computer graphics / 3D,Projekt: Animation / Motion Design,Anwendungsorientierte 3D-Modellierung und Animation
+Games,HS Kempten,Informatik - Game Engineering (B.Sc.),Softwaretechnik 1 / Software Engineering,compulsory,software engineering,Software-Engineering 2,Modellbasierte Entwicklung
+Games,HS Kempten,Informatik - Game Engineering (B.Sc.),Human Computer Interaction / Softwaretechnik 2,compulsory,software engineering; HCI / UX,Software Engineering 1,Software Engineering 1
+Games,HS Kempten,Informatik - Game Engineering (B.Sc.),Wahrscheinlichkeitsrechnung und Numerik,compulsory,mathematics; statistics,Mathematik für Ingenieure 1,Mathematik für Ingenieure 1
+Games,HS Kempten,Informatik - Game Engineering (B.Sc.),Game Engineering,compulsory,games,,
+Games,HS Kempten,Informatik - Game Engineering (B.Sc.),Character Animation,compulsory,computer graphics / 3D,,Animation und Postproduktion
+Games,HS Kempten,Informatik - Game Engineering (B.Sc.),Verteilte Softwaresysteme,compulsory,distributed / cloud,"BigData, Cloud & NoSQL","BigData, Cloud & NoSQL"
+Games,HS Kempten,Informatik - Game Engineering (B.Sc.),KI für Games,compulsory,AI / machine learning; games,Machine Learning 1,Machine Learning 1
+Data Science,TH Ingolstadt,Data Science in Technik und Wirtschaft (B.Eng.),Mathematik 1,compulsory,mathematics,Mathematik 2,Mathematik 2
+Data Science,TH Ingolstadt,Data Science in Technik und Wirtschaft (B.Eng.),Statistik,compulsory,statistics,Stochastik,Stochastik
+Data Science,TH Ingolstadt,Data Science in Technik und Wirtschaft (B.Eng.),Informatik für Data Science 1,compulsory,programming,Einführung in die Informatik für Medientechniker,Einführung in die Informatik für Medientechniker
+Data Science,TH Ingolstadt,Data Science in Technik und Wirtschaft (B.Eng.),Allgemeine BWL und VWL,compulsory,business,Medienmarketing,Medienmarketing
+Data Science,TH Ingolstadt,Data Science in Technik und Wirtschaft (B.Eng.),Mathematik 2,compulsory,mathematics,Mathematik für Ingenieure 1,Mathematik für Ingenieure 1
+Data Science,TH Ingolstadt,Data Science in Technik und Wirtschaft (B.Eng.),Statistical Modeling,compulsory,statistics,,
+Data Science,TH Ingolstadt,Data Science in Technik und Wirtschaft (B.Eng.),Informatik für Data Science 2,compulsory,programming,Benutzeroberflächenprogrammierung,Benutzeroberflächenprogrammierung
+Data Science,TH Ingolstadt,Data Science in Technik und Wirtschaft (B.Eng.),Statistical-Modeling-Lab,compulsory,statistics,,
+Data Science,TH Ingolstadt,Data Science in Technik und Wirtschaft (B.Eng.),Software-Development-Lab,compulsory,programming,Informatik Grundlagen,Informatik Grundlagen
+Data Science,TH Ingolstadt,Data Science in Technik und Wirtschaft (B.Eng.),Konstruktion und Produktentwicklung,compulsory,production / design engineering,Fertigungstechnik (Zweitfach Mechatronik),Fertigungstechnik (Zweitfach Mechatronik)
+Data Science,TH Ingolstadt,Data Science in Technik und Wirtschaft (B.Eng.),Wahrscheinlichkeitstheorie,compulsory,statistics,,
+Data Science,TH Ingolstadt,Data Science in Technik und Wirtschaft (B.Eng.),Applied Machine Learning,compulsory,AI / machine learning,Programmieren für KI 2,Master Deep Learning
+Data Science,TH Ingolstadt,Data Science in Technik und Wirtschaft (B.Eng.),Data Engineering 1,compulsory,data engineering,Data Engineering & Data Analytics,Data Engineering & Data Analytics
+Data Science,TH Ingolstadt,Data Science in Technik und Wirtschaft (B.Eng.),Machine-Learning-Lab,compulsory,AI / machine learning,Machine Learning 2,Deep Learning
+Data Science,TH Ingolstadt,Data Science in Technik und Wirtschaft (B.Eng.),Automatisierungstechnik,compulsory,automation,Automatisierungstechnik Grundlagen,Automatisierungstechnik Grundlagen
+Data Science,TH Ingolstadt,Data Science in Technik und Wirtschaft (B.Eng.),Produktionstechnik,compulsory,production / design engineering,Konstruktion,Konstruktion
+Data Science,TH Ingolstadt,Data Science in Technik und Wirtschaft (B.Eng.),Statistische Qualitätssicherung,compulsory,statistics; quality management,,
+Data Science,TH Ingolstadt,Data Science in Technik und Wirtschaft (B.Eng.),Practical Deep Learning,compulsory,AI / machine learning,KI-Projekt Gaming,Ausgewählte Methoden der Künstlichen Intelligenz
+Data Science,TH Ingolstadt,Data Science in Technik und Wirtschaft (B.Eng.),Data Engineering 2,compulsory,data engineering,Data Analytics,Data Analytics
+Data Science,TH Ingolstadt,Data Science in Technik und Wirtschaft (B.Eng.),Deep-Learning-Lab,compulsory,AI / machine learning,Machine Learning 1,Machine Learning 1
+Data Science,TH Ingolstadt,Data Science in Technik und Wirtschaft (B.Eng.),Business Information Systems,compulsory,business,Betriebswirtschaftslehre & Innovationsmanagement,Betriebswirtschaftslehre & Innovationsmanagement
+Data Science,TH Ingolstadt,Data Science in Technik und Wirtschaft (B.Eng.),Marketing,compulsory,business,,
+Data Science,TH Ingolstadt,Data Science in Technik und Wirtschaft (B.Eng.),Optimization,compulsory,simulation / optimisation,Simulation dynamischer Systeme,Simulation dynamischer Systeme
+Data Science,TH Ingolstadt,Data Science in Technik und Wirtschaft (B.Eng.),Forecasting,compulsory,statistics,,
+Data Science,TH Ingolstadt,Data Science in Technik und Wirtschaft (B.Eng.),Investition und Finanzierung,compulsory,business,,
+Data Science,TH Ingolstadt,Data Science in Technik und Wirtschaft (B.Eng.),Ethik und Recht in Data Science,compulsory,law / ethics / society,"Ethik, Kognition & Meeting","Ethik, Kognition & Meeting"
+Data Science,TH Ingolstadt,Data Science in Technik und Wirtschaft (B.Eng.),Industrial Internet of Things,compulsory,IoT / cyber-physical,Mobile and Ubiquitous Computing,Mobile and Ubiquitous Computing
+Informatik,OTH Regensburg,Informatik (B.Sc.),Betriebswirtschaftslehre,compulsory,business,Betriebswirtschaftslehre & Innovationsmanagement,Betriebswirtschaftslehre & Innovationsmanagement
+Informatik,OTH Regensburg,Informatik (B.Sc.),Computertechnik,compulsory,computer engineering,Grundlagen digitaler Systeme,Grundlagen digitaler Systeme
+Informatik,OTH Regensburg,Informatik (B.Sc.),Nachhaltigkeit in der Informatik,compulsory,law / ethics / society,"Ethik, Kognition & Meeting","Ethik, Kognition & Meeting"
+Informatik,OTH Regensburg,Informatik (B.Sc.),Mathematik 1,compulsory,mathematics,Mathematik 1,Mathematik 1
+Informatik,OTH Regensburg,Informatik (B.Sc.),Mathematik 2,compulsory,mathematics,Mathematik 2,Mathematik 2
+Informatik,OTH Regensburg,Informatik (B.Sc.),Programmieren 1,compulsory,programming,Informatik Grundlagen,Informatik Grundlagen
+Informatik,OTH Regensburg,Informatik (B.Sc.),Programmieren 2,compulsory,programming,Einführung in die Informatik für Medientechniker,Einführung in die Informatik für Medientechniker
+Informatik,OTH Regensburg,Informatik (B.Sc.),Theoretische Informatik,compulsory,theoretical CS,Theoretische Informatik,Theoretische Informatik
+Informatik,OTH Regensburg,Informatik (B.Sc.),Webtechnologien,compulsory,web,Web-Client-Technologien,Web-Client-Technologien
+Informatik,OTH Regensburg,Informatik (B.Sc.),Kommunikationssysteme,compulsory,networks,Computernetzwerke,Computernetzwerke
+Informatik,OTH Regensburg,Informatik (B.Sc.),Algorithmen und Datenstrukturen,compulsory,algorithms,Algorithmen und Datenstrukturen,Algorithmen und Datenstrukturen
+Informatik,OTH Regensburg,Informatik (B.Sc.),Betriebssysteme,compulsory,operating systems,Betriebssysteme,Betriebssysteme
+Informatik,OTH Regensburg,Informatik (B.Sc.),Datenbanken,compulsory,databases,Datenbanksysteme,Datenbanksysteme
+Informatik,OTH Regensburg,Informatik (B.Sc.),Grundlagen der Quanteninformatik,compulsory,quantum computing,,
+Informatik,OTH Regensburg,Informatik (B.Sc.),Numerische Mathematik,compulsory,mathematics,Mathematik für Ingenieure 1,Mathematik für Ingenieure 1
+Informatik,OTH Regensburg,Informatik (B.Sc.),Simulation,compulsory,simulation / optimisation,Simulation dynamischer Systeme,Simulation dynamischer Systeme
+Informatik,OTH Regensburg,Informatik (B.Sc.),Software Engineering,compulsory,software engineering,Software-Engineering 2,Modellbasierte Entwicklung
+Informatik,OTH Regensburg,Informatik (B.Sc.),Statistik,compulsory,statistics,Stochastik,Stochastik
+Informatik,OTH Regensburg,Informatik (B.Sc.),Computergraphik,specialisation,computer graphics / 3D,Projekt: Animation / Motion Design,Animation und Postproduktion
+Informatik,OTH Regensburg,Informatik (B.Sc.),Datawarehouse,specialisation,databases; data engineering,Data Analytics,Data Analytics
+Informatik,OTH Regensburg,Informatik (B.Sc.),Human Computer Interaction,specialisation,HCI / UX,Benutzeroberflächenprogrammierung,Benutzeroberflächenprogrammierung
+Informatik,OTH Regensburg,Informatik (B.Sc.),Informationssicherheit,specialisation,IT security,Informationssicherheit,Informationssicherheit
+Informatik,OTH Regensburg,Informatik (B.Sc.),Operations Research,specialisation,simulation / optimisation,,
+Informatik,OTH Regensburg,Informatik (B.Sc.),Software Entwicklung,specialisation,software engineering,Software Engineering 1,Software Engineering 1
+Informatik,OTH Regensburg,Informatik (B.Sc.),Verteilte Systeme,specialisation,distributed / cloud,"BigData, Cloud & NoSQL","BigData, Cloud & NoSQL"
+Medizininformatik,OTH Regensburg,Medizinische Informatik (B.Sc.),Ethik und Nachhaltigkeit,compulsory,law / ethics / society,"Ethik, Kognition & Meeting","Ethik, Kognition & Meeting"
+Medizininformatik,OTH Regensburg,Medizinische Informatik (B.Sc.),Medizinische Dokumentation,compulsory,medicine / health,,Medical Systems Engineering
+Medizininformatik,OTH Regensburg,Medizinische Informatik (B.Sc.),Mathematische Grundlagen,compulsory,mathematics,Mathematik für Ingenieure 1,Mathematik für Ingenieure 1
+Medizininformatik,OTH Regensburg,Medizinische Informatik (B.Sc.),Programmieren,compulsory,programming,Informatik Grundlagen,Informatik Grundlagen
+Medizininformatik,OTH Regensburg,Medizinische Informatik (B.Sc.),Theoretische Informatik,compulsory,theoretical CS,Theoretische Informatik,Theoretische Informatik
+Medizininformatik,OTH Regensburg,Medizinische Informatik (B.Sc.),Einführung in die Medizin,compulsory,medicine / health,,
+Medizininformatik,OTH Regensburg,Medizinische Informatik (B.Sc.),Technische Grundlagen der Informatik,compulsory,programming; computer engineering,Grundlagen digitaler Systeme,Grundlagen digitaler Systeme
+Medizininformatik,OTH Regensburg,Medizinische Informatik (B.Sc.),Medizinische Informationssysteme,compulsory,medicine / health,,
+Medizininformatik,OTH Regensburg,Medizinische Informatik (B.Sc.),Algorithmen und Datenstrukturen,compulsory,algorithms,Algorithmen und Datenstrukturen,Algorithmen und Datenstrukturen
+Medizininformatik,OTH Regensburg,Medizinische Informatik (B.Sc.),Betriebssysteme,compulsory,operating systems,Betriebssysteme,Betriebssysteme
+Medizininformatik,OTH Regensburg,Medizinische Informatik (B.Sc.),Kommunikationssysteme,compulsory,networks,Computernetzwerke,Computernetzwerke
+Medizininformatik,OTH Regensburg,Medizinische Informatik (B.Sc.),Medizinische Bildverarbeitung,compulsory,computer vision; medicine / health,Computer Vision,Computer Vision
+Medizininformatik,OTH Regensburg,Medizinische Informatik (B.Sc.),Physik,compulsory,physics,Physik 1,Physik 1
+Medizininformatik,OTH Regensburg,Medizinische Informatik (B.Sc.),Angewandte Medizinische Statistik,compulsory,statistics; medicine / health,,
+Medizininformatik,OTH Regensburg,Medizinische Informatik (B.Sc.),Software Engineering,compulsory,software engineering,Software Engineering 1,Software Engineering 1
+Medizininformatik,OTH Regensburg,Medizinische Informatik (B.Sc.),Medizinrecht,compulsory,law / ethics / society; medicine / health,,
+Medizininformatik,OTH Regensburg,Medizinische Informatik (B.Sc.),Datenbanken,compulsory,databases,Datenbanksysteme,Datenbanksysteme
+Medizininformatik,OTH Regensburg,Medizinische Informatik (B.Sc.),Human-Computer Interaction,compulsory,HCI / UX,Benutzeroberflächenprogrammierung,Benutzeroberflächenprogrammierung
+Medizininformatik,OTH Regensburg,Medizinische Informatik (B.Sc.),Angewandte Medizintechnik,compulsory,medicine / health,,
+Medizininformatik,OTH Regensburg,Medizinische Informatik (B.Sc.),Foundations of Digital Health,compulsory,medicine / health,,
+Medizininformatik,OTH Regensburg,Medizinische Informatik (B.Sc.),KI-basierte Medizinische Bildverarbeitung,compulsory,AI / machine learning; computer vision; medicine / health,Machine Learning 1,Machine Learning 1
+Medizininformatik,OTH Regensburg,Medizinische Informatik (B.Sc.),Klinische Anwendungen,compulsory,medicine / health,,
+Energieinformatik,HS Ruhr West,Energieinformatik (B.Sc.),Computernetze,compulsory,networks,Digitale Kommunikationstechnik,Digitale Kommunikationstechnik
+Energieinformatik,HS Ruhr West,Energieinformatik (B.Sc.),Einführung in Energiesysteme und Energiewirtschaft,compulsory,energy systems,Elektrische Energietechnik,Energy Management with AI Methods
+Energieinformatik,HS Ruhr West,Energieinformatik (B.Sc.),Grundlagen der Informatik und Programmierung,compulsory,programming,Benutzeroberflächenprogrammierung,Benutzeroberflächenprogrammierung
+Energieinformatik,HS Ruhr West,Energieinformatik (B.Sc.),Grundlagen der Ingenieurmathematik,compulsory,mathematics,Mathematik 2,Mathematik 2
+Energieinformatik,HS Ruhr West,Energieinformatik (B.Sc.),Physik,compulsory,physics,Physik 1,Physik 1
+Energieinformatik,HS Ruhr West,Energieinformatik (B.Sc.),Datenbanken,compulsory,databases,Datenbanksysteme,Datenbanksysteme
+Energieinformatik,HS Ruhr West,Energieinformatik (B.Sc.),Elektrotechnik,compulsory,electrical engineering,Elektronische Bauelemente und Schaltungstechnik 1,Elektronische Bauelemente und Schaltungstechnik 1
+Energieinformatik,HS Ruhr West,Energieinformatik (B.Sc.),Grundlagen der Energiewandlung und -speicherung,compulsory,energy systems,,Elektrische Energietechnik
+Energieinformatik,HS Ruhr West,Energieinformatik (B.Sc.),Höhere Mathematik,compulsory,mathematics,Mathematik für Ingenieure 1,Mathematik für Ingenieure 1
+Energieinformatik,HS Ruhr West,Energieinformatik (B.Sc.),Objektorientierte Programmierung,compulsory,programming,Informatik Grundlagen,Informatik Grundlagen
+Energieinformatik,HS Ruhr West,Energieinformatik (B.Sc.),Elektrische Energietechnik,compulsory,energy systems,,
+Energieinformatik,HS Ruhr West,Energieinformatik (B.Sc.),Energienetze,compulsory,energy systems,,
+Energieinformatik,HS Ruhr West,Energieinformatik (B.Sc.),Mess- und Regelungstechnik,compulsory,control engineering,Regelungstechnik,Regelungstechnik
+Energieinformatik,HS Ruhr West,Energieinformatik (B.Sc.),Prozess- und Leittechnik,compulsory,automation,Automatisierungstechnik Grundlagen,Automatisierungstechnik Grundlagen
+Energieinformatik,HS Ruhr West,Energieinformatik (B.Sc.),Digitale Signalverarbeitung,compulsory,signal processing,Digitale Signalverarbeitung,Digitale Signalverarbeitung (fortgeschritten)
+Energieinformatik,HS Ruhr West,Energieinformatik (B.Sc.),Sicherheit und Zuverlässigkeit in Energienetzen,compulsory,IT security; energy systems,Informationssicherheit,Informationssicherheit
+Energieinformatik,HS Ruhr West,Energieinformatik (B.Sc.),Softwaretechnik,compulsory,software engineering,Software Engineering 1,Software Engineering 1
+Energieinformatik,HS Ruhr West,Energieinformatik (B.Sc.),Wirtschaft und Recht,compulsory,business; law / ethics / society,Betriebswirtschaftslehre & Innovationsmanagement,Betriebswirtschaftslehre & Innovationsmanagement
+Energieinformatik,HS Ruhr West,Energieinformatik (B.Sc.),Kommunikations- und Nachrichtentechnik,compulsory,networks,Internet Technologies,Internet Technologies
+Energieinformatik,HS Ruhr West,Energieinformatik (B.Sc.),Netzintegration erneuerbarer Energieanlagen,compulsory,energy systems,,
+Energieinformatik,HS Ruhr West,Energieinformatik (B.Sc.),Kommunikation für Energiesysteme,compulsory,networks; energy systems,Computernetzwerke,Computernetzwerke
