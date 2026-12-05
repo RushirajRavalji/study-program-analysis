@@ -1,0 +1,414 @@
+Answer 1:
+Top 3 Study Program Suggestions (Ranked)
+
+Cybersecurity / IT-Sicherheit (B.Sc.)
+
+Smart Energy & Grid Informatics / Energieinformatik (B.Sc. or M.Sc. — recommended as B.Sc.)
+
+Interactive Media & Game Engineering (B.Sc.)
+
+Detailed Analysis of Each Suggestion
+
+Rank 1: Cybersecurity / IT-Sicherheit (Bachelor of Science)
+a. Name of the program and degree: Cybersecurity (or IT-Sicherheit), Bachelor of Science (B.Sc.).   
+Cyber Security Jobs
+
+b. Main reasons why it would attract many students:
+
+High student appeal and job security: Cybersecurity is consistently one of the most sought-after tech specializations among prospective students due to high starting salaries (€50,000–€65,000+ for entry-level roles) and near-zero unemployment.
+
+Fills a clear gap in EMI's portfolio: The faculty covers AI, Industrial 4.0, Media, and Electrical Engineering, and already conducts research in information security (Informationssicherheit), yet offers no dedicated security degree.   
+OTH Amberg-Weiden
+
+Regional draw in Northern/Eastern Bavaria: While Munich, Ingolstadt, Deggendorf, and Ansbach have dedicated programs, the Upper Palatinate (Oberpfalz) region lacks a local public bachelor's degree in this exact field.
+
+Stronger intake potential than a Master's: Bachelor's programs draw directly from regional Gymnasien and FOS/BOS graduates, whereas Master's programs rely on smaller applicant pools (though an English-taught track or consecutive Master's could follow later).
+
+c. Estimated number of first-year students per year at OTH Amberg-Weiden:
+
+45 to 65 first-year students per year.
+
+Basis for estimate: OTH Amberg-Weiden enrolls 984 total first-year students across 4 faculties and 51 programs (~349 at the Amberg campus, where EMI is primarily based, averaging ~20–35 per active undergraduate degree). High-demand applied CS programs at mid-sized Bavarian HAWs typically start with 45–65 freshmen.   
+OTH Amberg-Weiden
+
+d. How many universities in Bavaria and in Germany already offer a similar program:
+
+Bavaria: Approximately 6 to 8 universities (e.g., TH Ingolstadt, TH Deggendorf, HS Ansbach, Universität der Bundeswehr München, plus private providers like HDBW and MUDT).   
+MyGermanUniversity
+
+Germany: Approximately 35 to 45 universities (around 21 dedicated Bachelor's programs and 22 dedicated Master's programs across public and private universities, plus broader Computer Science degrees with security tracks).
+
+e. Job market demand for graduates (with numbers if possible):   
+MyGermanUniversity
+
+79,000 unfilled IT positions across Germany in 2026.   
+Bitkom e.V.
+
+97% of German companies with IT roles report difficulties filling open positions, and 76% expect the IT skills shortage to worsen over the coming years.   
+Bitkom e.V.
+
+Driven by EU regulatory mandates (such as NIS2 and the Cyber Resilience Act) and industrial OT (Operational Technology) security needs across Bavarian manufacturing firms.
+
+f. Which existing courses or strengths of the faculty it could reuse:
+
+Research & faculty expertise: EMI explicitly lists Informationssicherheit (Information Security) as an active research pillar within its Computer Science group.
+
+Core CS and networking modules: Software engineering, operating systems, computer networks, and programming modules from Industrie-4.0-Informatik and Medieninformatik.
+
+Industrial/OT crossover: Automation, control systems, and communication technology labs from Elektro- und Informationstechnik and the automations institut amberg (aia), enabling a unique specialization in Industrial & Critical Infrastructure Security.
+
+
+OTH Amberg-Weiden
++ 2
+g. Sources for every number given:
+
+Entry-level salaries (€50,000–€65,000): MS in Germany, "Emerging Fields of Study in German Master's Programs" (2024/2026).   
+MS in Germany
+
+OTH Amberg-Weiden student & campus figures (984 freshmen total, 349 in Amberg, 4 faculties, 51 programs): OTH Amberg-Weiden official statistics ("Daten und Fakten").   
+OTH Amberg-Weiden
+
+Number of programs in Bavaria & Germany (21 Bachelor's, 22 Master's; TH Ingolstadt, TH Deggendorf, HS Ansbach, HDBW, MUDT, UniBw München): Cyber-Security-Jobs.de ("Cyber Security studieren: Bachelor & Master", Oct 2026) and MyGermanUniversity (2026).   
+MyGermanUniversity
+
+Job market figures (79,000 unfilled IT jobs, 97% hiring difficulty, 76% expecting worsening shortage): Bitkom Research, "Der Arbeitsmarkt für IT-Fachkräfte" (published September 2026).   
+Bitkom e.V.
+
+Rank 2: Smart Energy & Grid Informatics / Energieinformatik (Bachelor of Science)
+a. Name of the program and degree: Energieinformatik / Smart Energy Systems (Bachelor of Science, B.Sc.).   
+OTH Amberg-Weiden
+
+b. Main reasons why it would attract many students:
+
+Appeals to sustainability-minded students: Many prospective students want careers tackling climate change and the energy transition (Energiewende), but hesitate to enroll in traditional Elektrotechnik (which often struggles with declining enrollment across Germany). Combining IT/AI with renewable energy makes electrical engineering attractive again.
+
+Strong local industry pull in Oberpfalz: Eastern Bavaria is a hub for energy technology, grid operators, battery/power electronics firms, and industrial energy management.
+
+Differentiates OTH Amberg-Weiden: Unlike general CS or AI degrees, Energieinformatik is still relatively rare in Germany, giving OTH-AW a clear unique selling proposition (USP).
+
+c. Estimated number of first-year students per year at OTH Amberg-Weiden:   
+OTH Amberg-Weiden
+
+30 to 45 first-year students per year.
+
+Basis for estimate: Interdisciplinary engineering-IT degrees at regional Bavarian HAWs generally start slightly smaller than pure IT/Cybersecurity programs, aligning with OTH-AW's average cohort size of ~25–40 students per technical bachelor's program.
+
+d. How many universities in Bavaria and in Germany already offer a similar program:
+
+Bavaria: Approximately 2 to 4 universities (mostly offered as focus tracks or related energy-management/smart-grid programs rather than pure Energieinformatik, e.g., at TH Ingolstadt, HS Landshut, or FAU Erlangen-Nürnberg specializations).
+
+Germany: Approximately 9 to 15 programs across 5 to 10 universities (including HTW Berlin, FH Aachen, and Hochschule Ruhr West).
+
+e. Job market demand for graduates (with numbers if possible):   
+MyGermanUniversity
+
+79,000 unfilled IT positions in Germany overall, compounded by acute shortages in electrical and energy engineering.   
+Bitkom e.V.
+
+Starting salaries for renewable energy and smart grid engineers in Germany typically range from €48,000 to €60,000, with utilities (E.ON, Bayernwerk), grid operators (TenneT), and Siemens Energy actively recruiting.
+
+No source for an isolated, nationwide vacancy count specific exclusively to the job title "Energy Informatician" (Energieinformatiker).
+
+f. Which existing courses or strengths of the faculty it could reuse:
+
+Power engineering & electronics: EMI's Elektro- und Informationstechnik specialization in Automatisierung und Energietechnik (power electronics, electrical drives) and its active membership in the ECPE (European Center for Power Electronics) network.
+
+Smart Energy AI track: The existing Künstliche Intelligenz (B.Sc.) already has a dedicated specialization in "Smart Energy & Smart Home".
+
+Spatial & industrial data: Geoinformatik (for grid/infrastructure mapping) and Industrie-4.0-Informatik (for IoT sensor networks and industrial load management).
+
+
+OTH Amberg-Weiden
++ 1
+g. Sources for every number given:
+
+OTH Amberg-Weiden cohort sizing context: OTH Amberg-Weiden official statistics ("Daten und Fakten").   
+OTH Amberg-Weiden
+
+Number of Energy Informatics programs in Germany (9 programs across 5 universities): MyGermanUniversity, "Energy Informatics: all 9 Study Programs (2026)".   
+MyGermanUniversity
+
+Starting salaries (€48,000–€60,000) and major employers: MS in Germany, "Emerging Fields of Study in German Master's Programs" (2024/2026).
+
+General IT vacancy baseline (79,000): Bitkom Research (September 2026).   
+Bitkom e.V.
+
+Exact nationwide vacancy count for Energy Informatics specialists alone: No source.
+
+Rank 3: Interactive Media & Game Engineering (Bachelor of Science)
+a. Name of the program and degree: Interactive Media & Game Engineering (Bachelor of Science, B.Sc.).
+
+b. Main reasons why it would attract many students:
+
+Massive youth appeal: Game development, real-time 3D engines (Unreal/Unity), and XR (AR/VR) are among the strongest hooks for high school graduates choosing a tech degree.   
+Games/Bavaria
+
+High conversion to industrial simulation: Framing it as Interactive Media & Game Engineering (rather than purely artistic Game Design) attracts students interested in games while qualifying them for industrial digital twins, automotive HMI, and VR training simulations.   
+Games/Bavaria
+
+Recent market opening in Bavaria: TU München discontinued admissions to its standalone Informatik: Games Engineering Bachelor's (converting it into a minor/application subject from WiSe 2025/26 onward), leaving fewer public, tuition-free options in Bavaria.   
+TUM School of Computation, Information and Technology
+
+c. Estimated number of first-year students per year at OTH Amberg-Weiden:   
+OTH Amberg-Weiden
+
+35 to 50 first-year students per year.
+
+Basis for estimate: Media-oriented bachelor's programs at OTH-AW (Medienproduktion und Medientechnik, Medieninformatik, Digital Design) are historically among the faculty's largest student magnets, so a game/real-time 3D engineering degree would likely draw strong interest if marketed well.   
+OTH Amberg-Weiden
+
+d. How many universities in Bavaria and in Germany already offer a similar program:
+
+Bavaria: Approximately 7 to 9 universities (public: HS Kempten, Uni Bayreuth, Uni Würzburg, HS Ansbach, HS Augsburg; private: Macromedia, Mediadesign Hochschule, SAE).   
+Games/Bavaria
+
+Germany: Approximately 17 to 30+ universities (around 17 focused on Game Programming/Engineering, plus additional Game Design and Interactive Media degrees at public HAWs like TH Köln, HS Darmstadt, HS Furtwangen, and private academies).   
+Designer in Action
+
+e. Job market demand for graduates (with numbers if possible):   
+MyGermanUniversity
+
+Mixed/competitive in pure gaming, strong in industrial 3D/XR: Starting salaries in the German games industry are lower than in core IT, typically €32,000–€38,000 for junior designers/artists and €40,000–€52,000 for intermediate roles (with software/engine programmers earning higher, closer to standard software engineering rates of €50,000+).
+
+However, graduates with strong C++/C#, computer graphics, and XR skills are absorbed into the broader 79,000-job German IT market (automotive visualization, medical simulation, industrial XR).
+
+No source for exact annual graduate-to-job placement ratios in the Bavarian games/XR sector.
+
+f. Which existing courses or strengths of the faculty it could reuse:
+
+Media & Design foundation: OTH-AW already runs Medieninformatik, Medienproduktion und Medientechnik, and the newer Digital Design (B.A.), providing ready-made courses in 3D modeling, audio/video production, UI/UX, and visual computing.
+
+XR & Simulation expertise: The Educational Technology group actively researches and teaches immersive learning in augmented and virtual worlds (AR/VR).
+
+AI & Robotics overlap: The Künstliche Intelligenz B.Sc. includes a "Smart Robotics & Smart Media" focus and Computer Vision modules that integrate directly into game AI and real-time rendering.
+
+
+OTH Amberg-Weiden
++ 2
+g. Sources for every number given:
+
+TUM Games Engineering B.Sc. discontinuation: TU München School of Computation, Information and Technology ("Bachelor Informatik: Games Engineering").
+
+Number of programs in Bavaria & Germany (7 Bachelor's in Bavaria; 17 Game Programming programs nationwide; institutional list): Studieren-Studium.com, StudyCheck ("Game Programming studieren - 17 Studiengänge"), and Designer in Action ("Game Design: Studium, Gehalt & Perspektiven 2026").   
+Studycheck
+
+Starting salaries (€32,000–€38,000 junior; €40,000–€52,000 intermediate): Designer in Action / GamesWirtschaft & StepStone survey data (2025/2026).
+
+Broader IT market demand (79,000 unfilled jobs): Bitkom Research (September 2026).   
+Bitkom e. V.
+
+Bavarian games/XR graduate placement ratio: No source.
+
+Confidence in Ranking
+
+Confidence Level: Medium-High
+
+Why:
+
+High confidence in the top choice (Cybersecurity B.Sc.) and faculty fit: EMI already has all the building blocks (Computer Science, Information Security research, Electrical/Automation labs, and Industrial 4.0) to launch a Cybersecurity Bachelor's with minimal new infrastructure, while addressing the largest, most well-documented labor shortage in German IT. Furthermore, Bachelor's programs consistently generate higher headcount than Master's programs at German universities of applied sciences.
+
+Medium confidence in exact first-year enrollment numbers: Prospective student numbers depend heavily on marketing budgets, whether an English-taught track is included (international students make up over half of OTH-AW's total student body, though mostly at the Master's level), and regional demographic dips following Bavaria's G8-to-G9 Abitur reform.
+
+Answer 2:
+1. **Top 3 Suggestions (Ranked)**
+
+**Rank 1: Cyber Security & Industrial IT-Sicherheit (Bachelor of Science / B.Sc.)**
+
+* **a. Name of the program and degree:** Cyber Security & Industrial IT-Sicherheit (Bachelor of Science / B.Sc.)
+* **b. Main reasons why it would attract many students:**
+* **High student appeal and clarity:** Cyber security is a tangible, high-interest career path with strong media visibility and high starting salaries (median salaries in German IT security often reach €75,000–€80,000+).
+* **Regulatory tailwinds:** The EU Cyber Resilience Act and NIS2 directive force regional industrial companies (automotive, automation, and manufacturing in Oberpfalz) to hire dedicated security specialists.
+* **Portfolio gap:** The EMI faculty covers AI, Industry 4.0, electrical engineering, and media, yet lacks a dedicated security degree. A Bachelor's degree attracts a broader pool of incoming high school graduates (*Abiturienten* / *FOS/BOS*) than a niche Master's program.
+
+
+* **c. Estimated number of first-year students per year at OTH Amberg-Weiden:** 35–55 students per year. (OTH Amberg-Weiden recorded 1,731 total first-year students in 2024/25 across all 54 programs—roughly 32 first-year students per program on average—with higher intake in Bachelor's programs than Master's).
+* **d. How many universities in Bavaria and in Germany already offer a similar program:**
+* **Bavaria:** Approximately 5–7 universities offer a dedicated Bachelor's in Cyber Security / IT-Sicherheit (including TH Ingolstadt, TH Deggendorf, Hochschule Ansbach, Hochschule Neu-Ulm, and private institutions like HDBW).
+* **Germany:** Approximately 24–37 Bachelor's programs across 21–32 universities, depending on whether pure "Cyber Security" or broader "IT-Sicherheit" titles are counted.
+
+
+* **e. Job market demand for graduates:**
+* Extremely high. According to the Bitkom study, Germany faces a structural shortage of roughly 109,000 unfilled IT positions, with over 80% of companies reporting acute shortages. While general IT hiring saw budget adjustments in 2024/2025, demand for specialized roles in cybersecurity and compliance (NIS2, BSI IT-Grundschutz) remains among the strongest in the sector.
+
+
+* **f. Which existing courses or strengths of the faculty it could reuse:**
+* **Computer Science & Networks:** Core programming, operating systems, databases, and network engineering modules from *Industrie-4.0-Informatik* and *Medieninformatik*.
+* **Operational Technology (OT) & Hardware:** Industrial communication protocols, embedded systems, and automation hardware from *Elektro- und Informationstechnik* and *Industrie-4.0-Informatik*—giving OTH Amberg-Weiden a unique "Industrial/OT Security" angle rather than pure office IT.
+* **AI:** Threat detection and anomaly analysis modules from *Künstliche Intelligenz*.
+
+
+* **g. Sources:**
+* OTH Amberg-Weiden *Jahresbericht 2024/25* (total first-year student intake of 1,731 across 54 study programs).
+* Study portals *studieren-studium.com*, *studysmarter.de*, and *univillage.de* (program counts in Bavaria and Germany).
+* Bitkom & German Economic Institute (IW) labor market reports via *AndersenLab IT Job Market Report 2026* (109,000 unfilled IT positions, salary ranges, and sector demand).
+
+
+
+---
+
+**Rank 2: Applied Robotics & Autonomous Systems (Bachelor of Engineering / B.Eng. or Master of Engineering / M.Eng. — recommended as B.Eng.)**
+
+* **a. Name of the program and degree:** Robotics & Autonomous Systems (Bachelor of Engineering / B.Eng.)
+* **b. Main reasons why it would attract many students:**
+* **Tangible, hands-on appeal:** Robotics combines visible hardware, autonomous movement, and AI, which strongly appeals to practically minded *FOS/BOS* and *Gymnasium* graduates looking for an engineering degree without the dry image of traditional electrical engineering.
+* **Regional industry alignment:** Eastern Bavaria (Oberpfalz) has a dense concentration of automation, machine building, and automotive suppliers (e.g., Siemens, Krones, Continental, and regional SMEs) actively deploying cobots and autonomous mobile robots (AMRs).
+* **Strong bridge between existing strengths:** It directly unites the faculty's two largest pillars—Electrical Engineering and AI/Informatics—into a single flagship degree.
+
+
+* **c. Estimated number of first-year students per year at OTH Amberg-Weiden:** 30–45 students per year (aligned with the university's average intake of ~32 students per program and strong regional demand for applied engineering).
+* **d. How many universities in Bavaria and in Germany already offer a similar program:**
+* **Bavaria:** Roughly 8–10 universities offer dedicated Robotics programs (including THWS Schweinfurt, TH Rosenheim, TH Deggendorf, OTH Regensburg, TH Augsburg, Hochschule Coburg, and TU München).
+* **Germany:** Approximately 67 study programs across 46–48 universities (covering Bachelor's and Master's degrees in Robotics, Autonomous Systems, and AI-driven Mechatronics).
+
+
+* **e. Job market demand for graduates:**
+* High, particularly in Southern Germany's manufacturing belt. Germany is Europe's largest robotics market, and regional manufacturers face demographic retirements alongside automation pressure—driving sustained demand for engineers who can integrate sensors, control systems, and AI vision. (Exact standalone national vacancy counts for "robotics engineers" are bundled into broader engineering/IT statistics like Bitkom's 109,000 IT gap; no standalone robotics-only vacancy figure).
+
+
+* **f. Which existing courses or strengths of the faculty it could reuse:**
+* **Hardware & Control:** Control engineering (*Regelungstechnik*), sensor technology, embedded systems, and drive technology from *Elektro- und Informationstechnik*.
+* **Perception & Intelligence:** Computer vision, machine learning, and path planning from *Künstliche Intelligenz* and *KI international*.
+* **Industrial Integration:** Automation architectures and digital twins from *Industrie-4.0-Informatik* (and optional cross-faculty electives with *Maschinenbau/Umwelttechnik*).
+
+
+* **g. Sources:**
+* OTH Amberg-Weiden *Jahresbericht 2024/25* (baseline intake averages across programs).
+* *MyGermanUniversity* Robotics Study Directory 2026 (67 programs across 48 universities in Germany; Bavarian university list).
+* *ZEIT Studienführer / HRK* (Robotics B.Eng. in Bavaria).
+* Standalone robotics vacancy numbers: no source.
+
+
+
+---
+
+**Rank 3: Game Engineering & Interactive Media (Bachelor of Science / B.Sc.)**
+
+* **a. Name of the program and degree:** Game Engineering & Interactive Media (Bachelor of Science / B.Sc.)
+* **b. Main reasons why it would attract many students:**
+* **High emotional pull for young applicants:** Game development is one of the strongest motivators for high school students to enter computer science, often drawing applicants who would otherwise hesitate to enroll in a pure Computer Science or Electrical Engineering degree.
+* **Broader applicability ("Serious Games" & XR):** Beyond entertainment, real-time 3D engines (Unreal, Unity) are heavily used in industrial simulation, digital twins, VR/AR training, and automotive HMI design—fitting OTH Amberg-Weiden's applied industrial profile.
+* **Leverages the "Medien" pillar:** The EMI faculty already has strong media production and digital design infrastructure that few technical faculties in northern/eastern Bavaria possess.
+
+
+* **c. Estimated number of first-year students per year at OTH Amberg-Weiden:** 30–40 students per year (based on OTH Amberg-Weiden's ~32-student per-program average and the historically high applicant interest in Bavarian game engineering programs).
+* **d. How many universities in Bavaria and in Germany already offer a similar program:**
+* **Bavaria:** Approximately 7 Bachelor's programs in Game Design / Games Engineering (including TU München, Hochschule Kempten, TH Würzburg-Schweinfurt, and private academies like Macromedia and MD.H). Noticeably, there is a geographic gap in Oberpfalz / Niederbayern.
+* **Germany:** Roughly 25–35 Bachelor's programs nationwide across public and private universities (exact HRK-filtered count across all naming variants: no source).
+
+
+* **e. Job market demand for graduates:**
+* Moderate in pure entertainment gaming, high in adjacent industrial sectors. While Germany's pure gaming studio market is smaller and competitive, graduates with strong C++, real-time 3D rendering, XR (VR/AR), and simulation skills are readily absorbed into automotive HMI, industrial digital twins, and software engineering roles (part of Germany's 109,000 unfilled IT roles).
+
+
+* **f. Which existing courses or strengths of the faculty it could reuse:**
+* **Media & Design:** 3D modeling, audio/video production, UI/UX, and visual storytelling from *Digital Design*, *Medienproduktion und Medientechnik*, and *Medieninformatik*.
+* **Core Informatics & AI:** Algorithms, software engineering, and NPC/procedural AI from *Medieninformatik* and *Künstliche Intelligenz*.
+* **Interactive Learning:** Gamification and XR learning environments from *Educational Technology*.
+
+
+* **g. Sources:**
+* OTH Amberg-Weiden *Jahresbericht 2024/25* (baseline intake averages).
+* *studieren-studium.com* and *Games/Bavaria* (7 Game Design/Engineering Bachelor's programs in Bavaria).
+* Bitkom report via *AndersenLab 2026* (broader German IT labor demand).
+* Exact nationwide HRK count for Game Engineering variants and standalone XR/gaming job vacancy numbers: no source.
+
+
+
+---
+
+3. **Confidence in Ranking: Medium**
+
+**Why:**
+
+* **High confidence in the fit and skill reuse:** The module overlap with EMI's existing portfolio (*Elektro- und Informationstechnik*, *Industrie-4.0-Informatik*, *Künstliche Intelligenz*, and *Medienproduktion/Digital Design*) is directly verifiable from the faculty's current degree structure, and national IT/security labor shortages (Bitkom/IW) are well-documented.
+* **Medium confidence in exact enrollment projections and regional cannibalization:** While university-wide intake averages (~32 first-year students per program) are documented in OTH Amberg-Weiden's 2024/25 Annual Report, internal program-level enrollment data for EMI is not publicly broken down by single degree. Additionally, a new Bachelor's program like *Cyber Security* or *Robotics* could partially draw applicants away from EMI's existing *Industrie-4.0-Informatik* or *Elektro- und Informationstechnik* programs rather than bringing 100% net-new students to the campus.
+Answer 3:
+
+1. Top 3 Program Suggestions (Ranked)
+1.	Cyber Security (B.Sc.)
+2.	Angewandte Informatik / Applied Computer Science (B.Sc.)
+3.	Robotik und Autonome Systeme / Robotics and Autonomous Systems (B.Eng.)
+2. Detailed Breakdown of Each Suggestion
+Rank 1: Cyber Security (B.Sc.)
+•	a. Name of the program and degree: Cyber Security (Bachelor of Science / B.Sc.) 
+•	b. Main reasons why it would attract many students:
+o	High student awareness and appeal: Unlike niche combinations (e.g., Industrie-4.0-Informatik or Geoinformatik), "Cyber Security" is immediately understood by high school graduates (Abiturienten / FOS/BOS-Absolventen) as a prestigious, high-impact, and future-proof career path.
+o	Fills a major portfolio gap without cannibalizing existing programs: EMI currently lacks a dedicated security degree, yet covers media, AI, electrical engineering, and industrial IT. Cyber Security attracts applicants who would otherwise leave the Upper Palatinate (Oberpfalz) for Regensburg, Deggendorf, or Ingolstadt.
+o	Bachelor-level volume advantage: Bachelor programs draw significantly larger cohorts than consecutive Master programs, especially at regional universities of applied sciences (HAW).
+•	c. Estimated number of first-year students per year at OTH Amberg-Weiden:
+o	35 to 55 first-year students per year (out of roughly 330 total winter-semester first-year enrollments at the Amberg campus).
+•	d. How many universities in Bavaria and in Germany already offer a similar program: 
+o	Bavaria: Approximately 5 to 17 universities offer dedicated Cyber Security / IT-Security programs depending on whether narrow or broad classifications are used (e.g., 5 dedicated Bachelor programs listed on Studieren-Studium, and up to 17 institutions in Bavaria including universities and HAWs like OTH Regensburg, TH Deggendorf, and TH Ingolstadt). 
+o	Germany: 42 to 57 universities nationwide offer dedicated Cyber Security degree programs (comprising around 55 to 90 distinct Bachelor and Master tracks). 
+•	e. Job market demand for graduates:
+o	Overall in Germany, 79,000 IT specialist positions remain unfilled in 2026, and 97% of companies with IT vacancies report difficulties filling them. 
+o	Following the enforcement of Germany's NIS2 Implementation Act (effective December 2025), mandatory information security obligations expanded to thousands of mid-sized industrial companies (Mittelstand)—the exact employer base of the Amberg-Weiden region.
+o	IT Security specialists and CISOs command median salaries between 70,000 € and 90,750 € gross per year in Germany. 
+•	f. Which existing courses or strengths of the faculty it could reuse:
+o	Existing Information Security & Computer Science modules: EMI already lists Informationssicherheit as a core computer science focus area alongside Industrie-4.0-Informatik and Medieninformatik.
+o	Industrial & Operational Technology (OT) synergy: Can directly reuse networking, communication technology (Informations- und Kommunikationstechnik), embedded systems, and automation modules from Elektro- und Informationstechnik and Industrie-4.0-Informatik to specialize in Industrial / OT Security.
+o	AI & Data Analytics overlap: Shared foundational programming, mathematics, and machine learning modules from Künstliche Intelligenz (for AI-based threat detection).
+•	g. Sources:
+o	OTH Amberg-Weiden press release on WS 2026/27 enrollment (331 first-year students in Amberg; 1,013 total new enrollments across campuses). 
+o	Studieren-Studium.com (5 Cyber Security Bachelor programs in Bavaria) & EduRank 2026 (17 universities in Bavaria for Cyber Security). 
+o	StudySmarter (42 universities / 55 programs in Germany; €70,000 median salary) & MyGermanUniversity 2026 (57 universities / 90 programs in Germany). 
+o	Bitkom Research Study 2026 (Der Arbeitsmarkt für IT-Fachkräfte 2026: 79,000 unfilled IT positions; 97% hiring difficulty). 
+o	ADVERGY Fachkräfte-Report 2026 & Jobriver IT-Arbeitsmarkt-Report 2026 (NIS2 law impact; €70,000–€90,750 salary benchmarks). 
+o	OTH Amberg-Weiden Faculty EMI profile (Informationssicherheit, Kommunikationstechnik, Industrie-4.0-Informatik). 
+o	No source for the exact internal cohort projection of 35–55 students at OTH-AW (estimated from campus enrollment proportions).
+Rank 2: Angewandte Informatik / Applied Computer Science (B.Sc.) 
+•	a. Name of the program and degree: Angewandte Informatik (Bachelor of Science / B.Sc.) — optionally with an English-taught international track or dual-study (Duales Studium) option.
+•	b. Main reasons why it would attract many students:
+o	Captures undecided mainstream applicants: Right now, EMI offers specialized informatics degrees (Medieninformatik, Industrie-4.0-Informatik, Geoinformatik, Künstliche Intelligenz), which inadvertently scare off prospective students who simply want a classic, broad Computer Science (Informatik) degree without committing early to media or factory automation. 
+o	High demand volume: Core Computer Science is consistently one of the top 3 most popular study subjects in Germany. Offering a generalist Angewandte Informatik degree acts as a broad funnel at the top of the admissions pipeline.
+o	Note on cannibalization: It would likely pull some applicants away from Industrie-4.0-Informatik and Medieninformatik, meaning the net gain is slightly lower than Cyber Security despite high gross enrollment.
+•	c. Estimated number of first-year students per year at OTH Amberg-Weiden: 
+o	45 to 70 gross first-year students per year (with an estimated 25 to 40 net new students after accounting for overlap with existing EMI informatics tracks).
+•	d. How many universities in Bavaria and in Germany already offer a similar program:
+o	Bavaria: 19 universities offer a dedicated Angewandte Informatik Bachelor program (out of 49 total Bachelor/Master programs in this subfield across Bavaria).
+o	Germany: 193 universities nationwide offer 681 Bachelor programs in Informatik / Angewandte Informatik. 
+•	e. Job market demand for graduates:
+o	Across Germany, 1.52 million ICT specialists are employed, with 1.12 million in roles subject to social security contributions (+4% year-over-year growth). 
+o	Software development and programming account for 30% of all ICT jobs, and 26% of companies with IT vacancies currently report their highest demand in IT administration/system operations, followed by 17% in software development and architecture.
+o	Average advertised IT salaries in Germany range from 50,381 € to 71,221 € gross per year (with software architects averaging 72,726 €). 
+•	f. Which existing courses or strengths of the faculty it could reuse:
+o	80%+ curriculum overlap: Almost the entire foundational curriculum (programming, algorithms, databases, software engineering, web technologies, mathematics) already exists across Medieninformatik, Industrie-4.0-Informatik, and Künstliche Intelligenz.
+o	Flexible elective tracks: Students could choose electives from EMI's existing pillars—Visual Computing, Mobile & Physical Computing, Data Analytics, or Automation—allowing the faculty to launch the degree with minimal new teaching load.
+•	g. Sources:
+o	CHE Hochschuldaten (Computer Science among the most popular subjects in Germany; 47,468+ first-year enrollments in WS 2025/26). 
+o	Studieren-Studium.com (19 Angewandte Informatik Bachelor programs in Bavaria) & ZEIT HeyStudium (49 Angewandte Informatik programs total in Bavaria). 
+o	StudySmarter (681 Computer Science Bachelor programs at 193 universities in Germany). 
+o	Bundesagentur für Arbeit (Der Arbeitsmarkt für IKT-Berufe: 1.52 million employed ICT specialists; 1.12 million subject to social security; 30% in software development). 
+o	Bitkom Research 2026 (26% demand in IT admin/ops; 17% in software development) & Jobriver IT-Arbeitsmarkt-Report 2026 (€50,381–€71,221 average salary range). 
+o	No source for the 45–70 gross / 25–40 net student estimate at OTH-AW (analytical projection).
+Rank 3: Robotik und Autonome Systeme / Robotics and Autonomous Systems (B.Eng.)
+•	a. Name of the program and degree: Robotik und Autonome Systeme (Bachelor of Engineering / B.Eng.) 
+•	b. Main reasons why it would attract many students:
+o	Tangible, high-appeal engineering brand: Robotics and autonomous vehicles/drones are visually exciting and attract hands-on students who want to build physical intelligent machines rather than write pure business software.
+o	Strong regional employer alignment: Upper Palatinate and Franconia have dense manufacturing, automotive supplier, and industrial automation sectors (e.g., Siemens in Amberg, Krones, Continental, BMW in Regensburg) where robotics engineers are heavily recruited.
+o	Modernizes traditional Electrical Engineering: Enrollment in classic Elektrotechnik has stagnated across Germany; repackaging electronics, control systems, and AI under "Robotics and Autonomous Systems" attracts younger cohorts to hardware-software integration.
+•	c. Estimated number of first-year students per year at OTH Amberg-Weiden: 
+o	25 to 40 first-year students per year (a realistic cohort size for a specialized engineering Bachelor at a mid-sized Bavarian HAW).
+•	d. How many universities in Bavaria and in Germany already offer a similar program:
+o	Bavaria: Approximately 9 universities in Bavaria offer robotics-focused computer science/engineering programs (such as TH Ingolstadt's Robotik und autonome Systeme, HS Coburg's Automatisierungstechnik und Robotik, and HS Kempten). 
+o	Germany: Roughly 25 to 35 universities nationwide offer dedicated Bachelor or Master degrees in Robotik, Autonome Systeme, or Automatisierungstechnik und Robotik (out of over 21,000 total degree programs in the HRK Hochschulkompass). 
+•	e. Job market demand for graduates:
+o	Germany's Federal Employment Agency (Bundesagentur für Arbeit) classifies 157 occupations as bottleneck professions (Engpassberufe), prominently including automation, electrical engineering, and mechatronics/robotics specialists. 
+o	Nationwide, 383,000 skilled positions cannot be filled arithmetically due to labor shortages, and 42% of companies report additional demand for tech specialists specifically driven by AI and automation adoption. 
+o	IT/Automation Engineers and AI Engineers in Germany earn median salaries around 65,000 € to 65,509 € gross per year.
+•	f. Which existing courses or strengths of the faculty it could reuse:
+o	Direct lab and research alignment: EMI already features the automations institut amberg (aia), Team Automotive, Smart Robotics & Smart Media (within the AI Bachelor), Elektrische Antriebe, Leistungselektronik, and Signalverarbeitung. 
+o	Cross-faculty synergy: Can easily share foundational mechanics or CAD modules with OTH-AW's Maschinenbau/Umwelttechnik faculty (which already runs Mechatronik und digitale Automation) while keeping the core focus on AI, sensors, control theory, and embedded software inside EMI.
+•	g. Sources:
+o	EduRank 2026 (9 universities in Bavaria with Robotics subfields), Bundesagentur für Arbeit Studiensuche (TH Ingolstadt Robotik und autonome Systeme), & Studieren.de (HS Coburg & HS Kempten). 
+o	DAAD / HRK Hochschulkompass (21,000+ total programs in Germany); no source for the exact nationwide count of 25–35 robotics degrees (aggregated estimate across varying program titles). 
+o	KOFA & Bundesagentur für Arbeit via ADVERGY Report 2026 (383,000 unfilled skilled positions; 157 bottleneck occupations). 
+o	Bitkom Research (42% of companies see additional specialist demand due to AI) & Jobriver IT-Arbeitsmarkt-Report 2026 (€65,000–€65,509 median salaries for AI/IT Engineers). 
+o	OTH Amberg-Weiden Faculty EMI website (automations institut amberg, Team Automotive, Smart Robotics & Smart Media, Elektrische Antriebe). 
+o	No source for the 25–40 first-year student projection at OTH-AW.
+3. Confidence in the Ranking
+•	Confidence Level: Medium–High
+•	Why:
+o	Why High: The strategic fit with EMI's existing chairs, laboratories (IKKI, automations institut amberg, Informationssicherheit), and regional Bavarian employer demand (NIS2 compliance for Mittelstand firms and industrial automation) is well-documented and directly supported by OTH-AW's published curriculum and labor market statistics. Furthermore, targeting a Bachelor program rather than another Master program is strongly supported by OTH-AW's portfolio structure, where EMI already has 5–6 Master programs serving a smaller total student pool. 
+o	Why Medium (limiting factors): First, exact internal per-program enrollment numbers at OTH Amberg-Weiden are not publicly broken down by individual degree in press releases, making the cohort size estimates (e.g., 35–55 students) educated projections rather than historical facts. Second, OTH-AW's Weiden campus already offers Angewandte Wirtschaftsinformatik and Digital Technology and Management, and nearby OTH Regensburg and TH Deggendorf already compete strongly in Cyber Security and Robotics—meaning actual student yield would depend heavily on marketing, dual-study (Duales Studium) partnerships with local companies, and whether English-language tracks are included.
+
