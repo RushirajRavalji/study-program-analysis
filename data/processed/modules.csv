@@ -1,0 +1,256 @@
+module_name,module_codes,programmes,n_programmes,levels,terms,n_groups
+Computernetzwerke,CNW,Elektro- und Informationstechnik; Geoinformatik und Landmanagement; Industrie-4.0-Informatik; Ingenieurpädagogik; KI international; Künstliche Intelligenz; Medieninformatik,7,Bachelor,SS 2026; WS 2026/27,8
+Datenbanksysteme,DBS,Digital Design; Geoinformatik und Landmanagement; Industrie-4.0-Informatik; Ingenieurpädagogik; KI international; Künstliche Intelligenz; Medieninformatik,7,Bachelor,SS 2026,7
+Mathematik für Ingenieure 1,MFI1,Elektro- und Informationstechnik; Geoinformatik und Landmanagement; Industrie-4.0-Informatik; Ingenieurpädagogik; KI international; Künstliche Intelligenz; Medieninformatik,7,Bachelor,SS 2026,8
+Software Engineering 1,SWE1,Elektro- und Informationstechnik; Geoinformatik und Landmanagement; Industrie-4.0-Informatik; Ingenieurpädagogik; KI international; Künstliche Intelligenz; Medieninformatik,7,Bachelor,WS 2026/27,7
+Bachelorseminar,BAS,Geoinformatik und Landmanagement; Industrie-4.0-Informatik; KI international; Künstliche Intelligenz; Medieninformatik; Medienproduktion und Medientechnik,6,Bachelor,SS 2026; WS 2026/27,13
+Mathematik 2,MA2,Industrie-4.0-Informatik; Ingenieurpädagogik; KI international; Künstliche Intelligenz; Medieninformatik; Medienproduktion und Medientechnik,6,Bachelor,SS 2026,7
+Algorithmen und Datenstrukturen,AUD,Geoinformatik und Landmanagement; Industrie-4.0-Informatik; KI international; Künstliche Intelligenz; Medieninformatik,5,Bachelor,WS 2026/27,5
+Data Analytics,DA,Geoinformatik und Landmanagement; Industrie-4.0-Informatik; KI international; Künstliche Intelligenz; Medieninformatik,5,Bachelor,WS 2026/27,5
+Data Engineering & Data Analytics,DAT,Geoinformatik und Landmanagement; Industrie-4.0-Informatik; KI international; Künstliche Intelligenz; Medieninformatik,5,Bachelor,WS 2026/27,5
+Informationssicherheit,INFSEC,Elektro- und Informationstechnik; Geoinformatik und Landmanagement; Industrie-4.0-Informatik; Künstliche Intelligenz; Medieninformatik,5,Bachelor,WS 2026/27,5
+Machine Learning 1,ML1,Geoinformatik und Landmanagement; Industrie-4.0-Informatik; KI international; Künstliche Intelligenz; Medieninformatik,5,Bachelor,SS 2026,5
+Mathematik 1,MA1,Industrie-4.0-Informatik; KI international; Künstliche Intelligenz; Medieninformatik; Medienproduktion und Medientechnik,5,Bachelor,WS 2026/27,6
+Mobile and Ubiquitous Computing,MAUC,Industrie-4.0-Informatik; Ingenieurpädagogik; KI international; Künstliche Intelligenz; Medieninformatik,5,Bachelor,SS 2026,5
+Projektmanagement und agile Entwicklungsmethoden,PMA,Geoinformatik und Landmanagement; Industrie-4.0-Informatik; KI international; Künstliche Intelligenz; Medieninformatik,5,Bachelor,SS 2026,6
+Computer Vision,CV; CVI,Elektro- und Informationstechnik; Industrie-4.0-Informatik; Künstliche Intelligenz; Medieninformatik,4,Bachelor,SS 2026; WS 2026/27,4
+Grundlagen digitaler Systeme,GDS,Geoinformatik und Landmanagement; Industrie-4.0-Informatik; KI international; Medieninformatik,4,Bachelor,WS 2026/27,4
+Informatik Grundlagen,INF,Geoinformatik und Landmanagement; Industrie-4.0-Informatik; KI international; Medieninformatik,4,Bachelor,WS 2026/27,4
+Informationsvisualisierung,IV,Geoinformatik und Landmanagement; KI international; Künstliche Intelligenz; Medieninformatik,4,Bachelor,SS 2026,4
+Praxisseminar,PS,Elektro- und Informationstechnik; Geoinformatik und Landmanagement; Industrie-4.0-Informatik; Medieninformatik,4,Bachelor,SS 2026,5
+Stochastik,STO,Industrie-4.0-Informatik; KI international; Künstliche Intelligenz; Medieninformatik,4,Bachelor,SS 2026,4
+Theoretische Informatik,THI,Industrie-4.0-Informatik; Ingenieurpädagogik; Künstliche Intelligenz; Medieninformatik,4,Bachelor,WS 2026/27,4
+Web-Client-Technologien,WCT,Digital Design; Geoinformatik und Landmanagement; Medieninformatik; Medienproduktion und Medientechnik,4,Bachelor,SS 2026,5
+Websysteme,WBS,Digital Design; Geoinformatik und Landmanagement; Medieninformatik; Medienproduktion und Medientechnik,4,Bachelor,SS 2026,5
+Ausgewählte Methoden der Künstlichen Intelligenz,AMKI,AI for Industrial Applications; IT und Automation; Medientechnik und Medienproduktion,3,Master,WS 2026/27,3
+Autonomous robots,AURE,AI for Industrial Applications; IT und Automation; Künstliche Intelligenz,3,Master,SS 2026,3
+Benutzeroberflächenprogrammierung,BOP,Industrie-4.0-Informatik; Ingenieurpädagogik; Medieninformatik,3,Bachelor,SS 2026,3
+"BigData, Cloud & NoSQL",BCN,Industrie-4.0-Informatik; KI international; Künstliche Intelligenz,3,Bachelor,SS 2026,3
+Cybersicherheit,CS,IT und Automation; Künstliche Intelligenz; Medientechnik und Medienproduktion,3,Master,WS 2026/27,3
+Deep Learning,DPLE,AI for Industrial Applications; IT und Automation; Künstliche Intelligenz,3,Master,SS 2026,3
+Embedded Intelligence,EMI,AI for Industrial Applications; IT und Automation; Künstliche Intelligenz,3,Master,SS 2026,3
+Embedded Systems,ESY,Elektro- und Informationstechnik; Industrie-4.0-Informatik; Ingenieurpädagogik,3,Bachelor,SS 2026,4
+Grundlagen der Codierungstheorie und Kryptologie,GCK,Elektro- und Informationstechnik; Industrie-4.0-Informatik; Medieninformatik,3,Bachelor,WS 2026/27,3
+Internet Technologies,INTT,Geoinformatik und Landmanagement; Industrie-4.0-Informatik; Medieninformatik,3,Bachelor,WS 2026/27,3
+Kryptographie,KRY,Geoinformatik und Landmanagement; Industrie-4.0-Informatik; Künstliche Intelligenz,3,Bachelor,SS 2026,4
+Master Deep Learning,MDL,AI for Industrial Applications; IT und Automation; Künstliche Intelligenz,3,Master,WS 2026/27,3
+Mathematik 3,MA3,Industrie-4.0-Informatik; KI international; Künstliche Intelligenz,3,Bachelor,WS 2026/27,3
+Natural Language Processing,NLP,IT und Automation; Künstliche Intelligenz; Medientechnik und Medienproduktion,3,Master,SS 2026; WS 2026/27,3
+Robotics Starter,ROS,AI for Industrial Applications; KI international; Künstliche Intelligenz,3,Bachelor; Master,SS 2026; WS 2026/27,4
+Technologien verteilter Systeme,TVS,AI for Industrial Applications; IT und Automation; Künstliche Intelligenz,3,Master,WS 2026/27,3
+Web-Anwendungsentwicklung,WAE,Geoinformatik und Landmanagement; Industrie-4.0-Informatik; Medieninformatik,3,Bachelor,SS 2026,3
+Web-Technologies,WEB,AI for Industrial Applications; KI international; Künstliche Intelligenz,3,Bachelor; Master,SS 2026,3
+2,PK,KI international; Künstliche Intelligenz,2,Bachelor,SS 2026,2
+AI Project,AIPR,AI for Industrial Applications; Künstliche Intelligenz,2,Master,WS 2026/27,2
+AI Security and Privacy,AISP,AI for Industrial Applications; Künstliche Intelligenz,2,Master,SS 2026,2
+Advanced Deep Learning,ADL,AI for Industrial Applications; Künstliche Intelligenz,2,Master,SS 2026; WS 2026/27,2
+Angewandte Systemtechnik,AST,Elektro- und Informationstechnik; Ingenieurpädagogik,2,Bachelor,WS 2026/27,3
+Audioproduktion (Grundlagen),AP,Digital Design; Medienproduktion und Medientechnik,2,Bachelor,WS 2026/27,3
+Audiovisuelle Medien,AVM,Digital Design; Medienproduktion und Medientechnik,2,Bachelor,WS 2026/27,3
+Automatisierungstechnik Grundlagen,AUT,Elektro- und Informationstechnik; Ingenieurpädagogik,2,Bachelor,SS 2026,2
+Betriebssysteme,BSY,Industrie-4.0-Informatik; Medieninformatik,2,Bachelor,SS 2026,2
+Betriebswirtschaftslehre & Innovationsmanagement,BWI,KI international; Künstliche Intelligenz,2,Bachelor,WS 2026/27,2
+Big Data Technologie,BDT,IT und Automation; Künstliche Intelligenz,2,Master,WS 2026/27,2
+Cloud-Computing Technologie,CCT,IT und Automation; Künstliche Intelligenz,2,Master,SS 2026,2
+Computer Vision and AI,CVAE,AI for Industrial Applications; Künstliche Intelligenz,2,Master,SS 2026,2
+Content-Entwicklung,CE,Digital Design; Medienproduktion und Medientechnik,2,Bachelor,SS 2026; WS 2026/27,4
+Crossmedia,CMDD,Digital Design; Medienproduktion und Medientechnik,2,Bachelor,SS 2026,3
+Cyberphysische Systeme 2,CPS_2,Elektro- und Informationstechnik; Industrie-4.0-Informatik,2,Bachelor,SS 2026,2
+Deep Computer Vision,DCV,KI international; Künstliche Intelligenz,2,Bachelor,WS 2026/27,2
+Deep Reinforcement Learning,DRL,AI for Industrial Applications; Künstliche Intelligenz,2,Master,WS 2026/27,2
+Deep Vision,DEV,AI for Industrial Applications; Künstliche Intelligenz,2,Master,SS 2026,2
+Design und Produktion digitaler Medien,DPDM,Digital Design; Medieninformatik,2,Bachelor,WS 2026/27,2
+Digitale Bildbearbeitung,DBB,Digital Design; Medienproduktion und Medientechnik,2,Bachelor,WS 2026/27,3
+Digitale Kommunikationstechnik,DKT,AI for Industrial Applications; Elektro- und Informationstechnik,2,Bachelor; Master,WS 2026/27,2
+Digitale Signalverarbeitung (fortgeschritten),DSF,IT und Automation; Künstliche Intelligenz,2,Master,SS 2026; WS 2026/27,2
+Digitaltechnik,DIG,Elektro- und Informationstechnik; Ingenieurpädagogik,2,Bachelor,WS 2026/27,3
+Einführung in die Informatik für Medientechniker,INF_MT,Digital Design; Medienproduktion und Medientechnik,2,Bachelor,WS 2026/27,3
+Elektrische Maschinen und Antriebe,EMA,Elektro- und Informationstechnik; Ingenieurpädagogik,2,Bachelor,SS 2026,2
+Elektrische Messtechnik,EMT,Elektro- und Informationstechnik; Ingenieurpädagogik,2,Bachelor,SS 2026,3
+Elektronische Bauelemente und Schaltungstechnik 1,EBS1,Elektro- und Informationstechnik; Ingenieurpädagogik,2,Bachelor,WS 2026/27,3
+Elektronische Bauelemente und Schaltungstechnik 2,EBS2,Elektro- und Informationstechnik; Ingenieurpädagogik,2,Bachelor,SS 2026,3
+Elektrotechnik,ET; ET1,Elektro- und Informationstechnik; Medienproduktion und Medientechnik,2,Bachelor,SS 2026; WS 2026/27,3
+Elektrotechnik 2,ET2,Elektro- und Informationstechnik; Ingenieurpädagogik,2,Bachelor,SS 2026,3
+Elektrotechnik 3,ET3,Elektro- und Informationstechnik; Ingenieurpädagogik,2,Bachelor,WS 2026/27,3
+English for Media Professionals,EMP,Digital Design; Medienproduktion und Medientechnik,2,Bachelor,WS 2026/27,3
+"Ethik, Kognition & Meeting",EKM,KI international; Künstliche Intelligenz,2,Bachelor,WS 2026/27,2
+Fahrzeugautomatisierung,FZA,Elektro- und Informationstechnik; Industrie-4.0-Informatik,2,Bachelor,SS 2026,3
+Foreign Language 2,FL2,AI for Industrial Applications; KI international,2,Bachelor; Master,SS 2026; WS 2026/27,4
+German for Technical Studies,GTS,AI for Industrial Applications; KI international,2,Bachelor; Master,SS 2026,3
+Geschäftsmodellinnovation und Entrepreneurship,GUE,Educational Technology; Medientechnik und Medienproduktion,2,Master,SS 2026,2
+Grundlagen Compositing Motiondesign,GCM,Digital Design; Medienproduktion und Medientechnik,2,Bachelor,WS 2026/27,3
+Grundlagen der Informationssicherheit & Funktionalen Sicherheit,IFS,IT und Automation; Künstliche Intelligenz,2,Master,SS 2026,2
+Grundlagen der Medienproduktion und Medientechnik,MPT,Digital Design; Medienproduktion und Medientechnik,2,Bachelor,SS 2026; WS 2026/27,5
+Grundlagen der Robotik,GRO,KI international; Künstliche Intelligenz,2,Bachelor,SS 2026,2
+Hochfrequenztechnik,HFT,Elektro- und Informationstechnik; Ingenieurpädagogik,2,Bachelor,SS 2026,2
+Industrielle Kommunikationstechnik,IKT,Elektro- und Informationstechnik; Industrie-4.0-Informatik,2,Bachelor,SS 2026,2
+Informatik 1,INF1,Elektro- und Informationstechnik; Ingenieurpädagogik,2,Bachelor,SS 2026,3
+Informatik 2,INF2,Elektro- und Informationstechnik; Ingenieurpädagogik,2,Bachelor,WS 2026/27,3
+Informationsethik und Technikphilosophie,IETP,Industrie-4.0-Informatik; Medieninformatik,2,Bachelor,SS 2026,2
+Innovationsmanagement,IM,Educational Technology; Medientechnik und Medienproduktion,2,Master,SS 2026,2
+International Affairs & Intercultural Meeting,INT,AI for Industrial Applications; KI international,2,Bachelor; Master,SS 2026; WS 2026/27,3
+KI-Projekt Gaming,KPG,KI international; Künstliche Intelligenz,2,Bachelor,SS 2026,2
+Kolloquium und Spring School,KSS,KI international; Künstliche Intelligenz,2,Bachelor,WS 2026/27,2
+Konstruktion,KON,Elektro- und Informationstechnik; Ingenieurpädagogik,2,Bachelor,SS 2026,3
+Machine Learning,MAL,IT und Automation; Künstliche Intelligenz,2,Master,WS 2026/27,2
+Machine Learning 2,ML2,KI international; Künstliche Intelligenz,2,Bachelor,SS 2026,2
+Mathematik für Ingenieure 2,MFI2,Elektro- und Informationstechnik; Ingenieurpädagogik,2,Bachelor,SS 2026,3
+Mathematik für Ingenieure 3,MFI3,Elektro- und Informationstechnik; Ingenieurpädagogik,2,Bachelor,WS 2026/27,2
+Mathematik für Ingenieurwesen 1,MFI1,Elektro- und Informationstechnik; Geoinformatik und Landmanagement,2,Bachelor,WS 2026/27,2
+Mediengestaltung,MG,Digital Design; Medieninformatik,2,Bachelor,WS 2026/27,2
+Methoden digitaler Automatisierung,MDIA,IT und Automation; Künstliche Intelligenz,2,Master,WS 2026/27,2
+Modellbasierte Entwicklung,MBE,IT und Automation; Künstliche Intelligenz,2,Master,WS 2026/27,2
+Moderne Anwendungen der Kryptographie,MAK,IT und Automation; Künstliche Intelligenz,2,Master,SS 2026,2
+Nonfiktionaler Film,NF,Digital Design; Medienproduktion und Medientechnik,2,Bachelor,WS 2026/27,3
+Optoelektronische Systeme,OES,Elektro- und Informationstechnik; Ingenieurpädagogik,2,Bachelor,SS 2026; WS 2026/27,3
+Physical Computing,PC,Industrie-4.0-Informatik; Medieninformatik,2,Bachelor,SS 2026,3
+Physik 1,PHY1,Elektro- und Informationstechnik; Geoinformatik und Landmanagement,2,Bachelor,WS 2026/27,2
+Praxisseminar & Praxismeeting,PRM,KI international; Künstliche Intelligenz,2,Bachelor,WS 2026/27,2
+Programmieren 1 (Python),PK1,KI international; Künstliche Intelligenz,2,Bachelor,WS 2026/27,2
+Programmieren 3,PK3,KI international; Künstliche Intelligenz,2,Bachelor,WS 2026/27,2
+Programmierung 1,PGM1,Industrie-4.0-Informatik; Medieninformatik,2,Bachelor,WS 2026/27,2
+Programmierung 2,PGM2,Industrie-4.0-Informatik; Medieninformatik,2,Bachelor,SS 2026,2
+Programming Starter,PRS,AI for Industrial Applications; KI international,2,Bachelor; Master,SS 2026; WS 2026/27,3
+Regelungstechnik,REG,Elektro- und Informationstechnik; Ingenieurpädagogik,2,Bachelor,SS 2026,3
+Reinforcement Learning,RLE,KI international; Künstliche Intelligenz,2,Bachelor,SS 2026,3
+Robotik,RO,Elektro- und Informationstechnik; Ingenieurpädagogik,2,Bachelor,WS 2026/27,2
+SAP-Anwendungsentwicklung für Logistik 4.0,SAP,Industrie-4.0-Informatik; Medieninformatik,2,Bachelor,WS 2026/27,2
+Screen Design,SD,Digital Design; Medieninformatik,2,Bachelor,SS 2026,2
+Simulation dynamischer Systeme,SDS,Elektro- und Informationstechnik; Ingenieurpädagogik,2,Bachelor,SS 2026; WS 2026/27,4
+Software-Engineering 2,SWE_2,Industrie-4.0-Informatik; Medieninformatik,2,Bachelor,SS 2026,2
+Software-Projekt,SWP,Industrie-4.0-Informatik; Medieninformatik,2,Bachelor,SS 2026,2
+Symbolic AI & Rule Based Agents,SARA,AI for Industrial Applications; Künstliche Intelligenz,2,Master,SS 2026,2
+Symbolische Künstliche Intelligenz 1,SK1,KI international; Künstliche Intelligenz,2,Bachelor,WS 2026/27,2
+Symbolische Künstliche Intelligenz 2,SK2,KI international; Künstliche Intelligenz,2,Bachelor,SS 2026,2
+Visuelle Effekte für Bewegtbild,VFX,Digital Design; Medienproduktion und Medientechnik,2,Bachelor,SS 2026; WS 2026/27,5
+für KI 2,Programmieren,KI international; Künstliche Intelligenz,2,Bachelor,SS 2026,2
+1-2-3 Campus TV,CTV,Medienproduktion und Medientechnik,1,Bachelor,SS 2026,2
+123 Campus TV,CTV,Medienproduktion und Medientechnik,1,Bachelor,WS 2026/27,2
+AI Conference,AICO,AI for Industrial Applications,1,Master,SS 2026,1
+Animation und Postproduktion,PPA,Educational Technology,1,Master,WS 2026/27,1
+Anwendungsorientierte 3D-Modellierung und Animation,A3DA,Medientechnik und Medienproduktion,1,Master,WS 2026/27,1
+App-Programmierung,APPP,Medieninformatik,1,Bachelor,WS 2026/27,1
+Applikationsdesign,APD,Medientechnik und Medienproduktion,1,Master,SS 2026; WS 2026/27,1
+"Audio, Video, Licht",AVL,Educational Technology,1,Master,SS 2026,1
+Audioproduktion für Veranstaltungen,APV,Medienproduktion und Medientechnik,1,Bachelor,SS 2026,1
+Augmented/Virtual Reality in der Weiterbildung,VRAR,Educational Technology,1,Master,SS 2026,1
+Ausgleichsrechnung,AGR,Geoinformatik und Landmanagement,1,Bachelor,WS 2026/27,1
+Automatisierungssysteme,AUS,IT und Automation,1,Master,SS 2026,1
+Bachelorseminar für Medientechnik,BAS_MT,Medienproduktion und Medientechnik,1,Bachelor,SS 2026,1
+Berufliche Weiterbildung und Lernen im Prozess der Arbeit,BLPA; BWP,Ingenieurpädagogik,1,Bachelor,SS 2026; WS 2026/27,2
+Bewegtbild-Projekte,BBP,Medienproduktion und Medientechnik,1,Bachelor,WS 2026/27,2
+Building Information Modeling,BIM,Geoinformatik und Landmanagement,1,Bachelor,WS 2026/27,1
+CAD,CAD,Geoinformatik und Landmanagement,1,Bachelor,SS 2026,1
+CNC-Programmierung & Koordinatenmesstechnik (Zweitfach Mechatronik),CNC_M,Ingenieurpädagogik,1,Bachelor,SS 2026,1
+Color Grading,COG,Medienproduktion und Medientechnik,1,Bachelor,SS 2026,2
+Cyberphysische Systeme 1,CPS1,Industrie-4.0-Informatik,1,Bachelor,WS 2026/27,1
+Design Computation,DC,Medientechnik und Medienproduktion,1,Master,WS 2026/27,1
+Digitale Modellfabrik,DMF,IT und Automation,1,Master,WS 2026/27,1
+Digitale Regelungstechnik,DRT,IT und Automation,1,Master,SS 2026,1
+Digitale Signalverarbeitung,DSV,Elektro- und Informationstechnik,1,Bachelor,SS 2026,2
+Digitaler Systementwurf,DSE,IT und Automation,1,Master,WS 2026/27,1
+Digitalisierung in der Frühen Bildung,DF,Educational Technology,1,Master,WS 2026/27,1
+E-Assessments in MINT-Fächern,EASS,Educational Technology,1,Master,WS 2026/27,1
+Echtzeitbetriebssysteme,EZB,Industrie-4.0-Informatik,1,Bachelor,WS 2026/27,1
+Einführung in die Musikgrundlagen,EMG,Medienproduktion und Medientechnik,1,Bachelor,WS 2026/27,2
+Einführung in die Systemtheorie und Regelungstechnik,RTI,Industrie-4.0-Informatik,1,Bachelor,SS 2026,1
+Einführung in die empirisch-pädagogische Forschung,EEPF,Ingenieurpädagogik,1,Bachelor,SS 2026,1
+Elektrische Energietechnik,EET,Elektro- und Informationstechnik,1,Bachelor,SS 2026,1
+Elektrotechnik & Cyber-Physische Systeme,ELC,Künstliche Intelligenz,1,Bachelor,SS 2026,1
+Elektrotechnik 1,ET1,Elektro- und Informationstechnik,1,Bachelor,WS 2026/27,1
+Empirisch-pädagogische Forschung,EPF,Educational Technology,1,Master,WS 2026/27,1
+Energy Management with AI Methods,EMAI,AI for Industrial Applications,1,Master,WS 2026/27,1
+Ethik in der Medientechnik,ETH,Medienproduktion und Medientechnik,1,Bachelor,SS 2026,1
+Fernerkundung,FE,Geoinformatik und Landmanagement,1,Bachelor,SS 2026,2
+Fertigungstechnik (Zweitfach Mechatronik),FT_M,Ingenieurpädagogik,1,Bachelor,SS 2026,1
+Foreign Language,FL,AI for Industrial Applications,1,Master,WS 2026/27,1
+Foreign Language 1,FL1,KI international,1,Bachelor,SS 2026,3
+Forschungsseminar,FOS,Künstliche Intelligenz,1,Master,SS 2026,1
+Fotodesign,FD,Digital Design,1,Bachelor,SS 2026,1
+Geo Data Analytics,GDA,Geoinformatik und Landmanagement,1,Bachelor,SS 2026,1
+Geo-Mathematik,GMATH,Geoinformatik und Landmanagement,1,Bachelor,SS 2026,1
+Geo-Programmierung,GPROG,Geoinformatik und Landmanagement,1,Bachelor,SS 2026,1
+Geodatenmanagement,GDM,Geoinformatik und Landmanagement,1,Bachelor,SS 2026,2
+Geodätische Netze,GN,Geoinformatik und Landmanagement,1,Bachelor,WS 2026/27,1
+Geodätisches Rechnen,GR,Geoinformatik und Landmanagement,1,Bachelor,WS 2026/27,1
+Geoinformatik-Projekt,GIP,Geoinformatik und Landmanagement,1,Bachelor,SS 2026,1
+Geoinformationssysteme,GIS,Geoinformatik und Landmanagement,1,Bachelor,WS 2026/27,1
+Geovisualisierung,GVIS,Geoinformatik und Landmanagement,1,Bachelor,WS 2026/27,1
+German for technical studies 1,GTS1,AI for Industrial Applications,1,Master,WS 2026/27,1
+Gesprächsführung u. Vortragstechnik,GVT,Elektro- und Informationstechnik,1,Bachelor,WS 2026/27,1
+Grundlagen Bewegtbild & Interaktion,GBI,Digital Design,1,Bachelor,WS 2026/27,1
+Grundlagen Compositing und Motiondesign,GCM,Medienproduktion und Medientechnik,1,Bachelor,SS 2026,2
+Grundlagen Elektromobilität,EMOB,Industrie-4.0-Informatik,1,Bachelor,SS 2026,1
+Grundlagen Gestaltung,GRG,Digital Design,1,Bachelor,WS 2026/27,1
+Grundlagen der Berufspädagogik und Didaktik,GBD,Ingenieurpädagogik,1,Bachelor,SS 2026,1
+Grundlagen der Informatik,GDI,Elektro- und Informationstechnik,1,Bachelor,WS 2026/27,1
+Grundlagen der digitalen Signalverarbeitung,GDSV,Medienproduktion und Medientechnik,1,Bachelor,SS 2026,2
+Grundlagen digitaler Medien,DIME,Geoinformatik und Landmanagement,1,Bachelor,WS 2026/27,1
+Hör- und Psychoakustik,HPA,Medientechnik und Medienproduktion,1,Master,WS 2026/27,1
+Industrielle Kommunikationssysteme,IKS,IT und Automation,1,Master,SS 2026,1
+Informationsdesign,IND,Educational Technology,1,Master,WS 2026/27,1
+"Informationstheorie, Codierung und Digitale Kommunikationssysteme",ICK,IT und Automation,1,Master,WS 2026/27,1
+Ingenieurbau,INB,Geoinformatik und Landmanagement,1,Bachelor,SS 2026,1
+Ingenieurvermessung und Sensorik,IVS,Geoinformatik und Landmanagement,1,Bachelor,SS 2026,1
+KI in der Lehre und Bildungstechnologien in Unternehmen,KIB,Educational Technology,1,Master,SS 2026,1
+Kartographie,KARTO,Geoinformatik und Landmanagement,1,Bachelor,WS 2026/27,1
+Klangerzeugung und Klanggestaltung,KUK,Medientechnik und Medienproduktion,1,Master,WS 2026/27,1
+Kreatitivät in der Beleuchtungstechnik,KBT,Medienproduktion und Medientechnik,1,Bachelor,SS 2026,2
+Kreative Fototechniken,KFT,Medienproduktion und Medientechnik,1,Bachelor,WS 2026/27,2
+Kreativität in der Beleuchtungstechnik,KRB,Medienproduktion und Medientechnik,1,Bachelor,WS 2026/27,2
+Layout,LAY,Medienproduktion und Medientechnik,1,Bachelor,WS 2026/27,2
+Leistungselektronik,LE,Elektro- und Informationstechnik,1,Bachelor,WS 2026/27,1
+"Liegenschaftskataster, Grundbuch und Recht",LIEGR,Geoinformatik und Landmanagement,1,Bachelor,WS 2026/27,1
+Ländliche Entwicklung,LEW,Geoinformatik und Landmanagement,1,Bachelor,SS 2026,2
+Machine Learning (Englisch),MALE,AI for Industrial Applications,1,Master,WS 2026/27,1
+Maschinendynamik,MADY,Ingenieurpädagogik,1,Bachelor,WS 2026/27,1
+Masterseminar,MAS,Educational Technology,1,Master,SS 2026; WS 2026/27,1
+Mathematics Starter & Technical Language,MAT,KI international,1,Bachelor,SS 2026,1
+Mathematik Brückenkurs,MABC,AI for Industrial Applications,1,Master,WS 2026/27,1
+Mechatronische Systeme,MS,Ingenieurpädagogik,1,Bachelor,WS 2026/27,1
+Medical Systems Engineering,MESE,AI for Industrial Applications,1,Master,SS 2026,1
+Medienkunst,MK,Medientechnik und Medienproduktion,1,Master,SS 2026,1
+Medienlehre und -gestaltung,MLG,Medienproduktion und Medientechnik,1,Bachelor,WS 2026/27,2
+Medienlehre und Mediengestaltung,MLG,Medienproduktion und Medientechnik,1,Bachelor,SS 2026,2
+Medienmarketing,MM,Medienproduktion und Medientechnik,1,Bachelor,SS 2026,2
+Mensch-Computer-Interaktion,MCI,Medieninformatik,1,Bachelor,SS 2026,1
+Methoden der Visualisierung,MdV,Medientechnik und Medienproduktion,1,Master,SS 2026,1
+Modern Databases and NoSQL,MDN,AI for Industrial Applications,1,Master,WS 2026/27,1
+Multimedia-Didaktik A,MDA,Educational Technology,1,Master,WS 2026/27,1
+Multimedia-Didaktik B,MDB,Educational Technology,1,Master,SS 2026,1
+Natural Language Processing & Information Retrieval,IRN,Künstliche Intelligenz,1,Bachelor,WS 2026/27,1
+Natural Language Processing (Englisch),NLPE,AI for Industrial Applications,1,Master,WS 2026/27,1
+Onlinekursentwicklung A,OKE-A,Educational Technology,1,Master,WS 2026/27,1
+Onlinekursentwicklung B,OKE-B,Educational Technology,1,Master,SS 2026,1
+Photogrammetrie,PHOTO,Geoinformatik und Landmanagement,1,Bachelor,SS 2026,2
+Programmieren für Elektrotechniker 1,PRET1,Elektro- und Informationstechnik,1,Bachelor,WS 2026/27,1
+Projekt: Animation / Motion Design,AMD,Medienproduktion und Medientechnik,1,Bachelor,SS 2026,2
+Projektmanagement und Medienrecht,PUM,Educational Technology,1,Master,WS 2026/27,1
+"Projektmanagement, Rhetorik und Präsentation",PRP,Geoinformatik und Landmanagement,1,Bachelor,SS 2026,2
+Psychoakkustik und Audiokommunikation,PUA,Educational Technology,1,Master,SS 2026,1
+Raumordnung und Raumplanung,RORP,Geoinformatik und Landmanagement,1,Bachelor,WS 2026/27,1
+Referenzsysteme und Abbildungen,RSA,Geoinformatik und Landmanagement,1,Bachelor,WS 2026/27,1
+Regelung elektrischer Antriebe,REA,IT und Automation,1,Master,WS 2026/27,1
+Regionalmanagement,RM,Geoinformatik und Landmanagement,1,Bachelor,SS 2026,2
+Satellitenpositionierung,SATPOS,Geoinformatik und Landmanagement,1,Bachelor,SS 2026,2
+Schaltplanerstellung und Platinenlayout,SE,Elektro- und Informationstechnik,1,Bachelor,WS 2026/27,1
+Scientific Writing,SCWR,AI for Industrial Applications,1,Master,SS 2026,1
+Sounddesign bei AV-Medien,SAM,Medienproduktion und Medientechnik,1,Bachelor,SS 2026,2
+Speicherprogrammierbare Steuerungen,SPS,Elektro- und Informationstechnik,1,Bachelor,SS 2026,1
+Story- und Drehbuchentwicklung,SDE,Medientechnik und Medienproduktion,1,Master,SS 2026,1
+TV-Produktion und -Redaktion,TVP,Medienproduktion und Medientechnik,1,Bachelor,SS 2026,2
+Technische Akustik,TA,Medienproduktion und Medientechnik,1,Bachelor,WS 2026/27,2
+Technische Mechanik (II) (Zweitfach Mechatronik),TM_M,Ingenieurpädagogik,1,Bachelor,SS 2026,1
+Typografie & Layout,TYL,Digital Design,1,Bachelor,WS 2026/27,1
+Umwelt und Natur,UN,Geoinformatik und Landmanagement,1,Bachelor,WS 2026/27,2
+Unternehmenskommunikation,UK,Medienproduktion und Medientechnik,1,Bachelor,SS 2026,2
+Vermessungskunde 1,VK1,Geoinformatik und Landmanagement,1,Bachelor,WS 2026/27,1
+Vermessungskunde 2,VK2,Geoinformatik und Landmanagement,1,Bachelor,SS 2026,1
+Vermessungskunde 3,VK3,Geoinformatik und Landmanagement,1,Bachelor,SS 2026; WS 2026/27,2
+Vertiefungsprojekt,VPGL,Geoinformatik und Landmanagement,1,Bachelor,SS 2026,1
+Visual Computing,VC,Medienproduktion und Medientechnik,1,Bachelor,SS 2026,2
+Visuelle Konzeption und Skizze,VKS,Digital Design,1,Bachelor,SS 2026,1
+Web Engineering,WE,Medientechnik und Medienproduktion,1,Master,SS 2026,1
+Werbefilm,WF,Medientechnik und Medienproduktion,1,Master,WS 2026/27,1
+Wissenschaftliches Arbeiten,WA,Elektro- und Informationstechnik,1,Bachelor,SS 2026,2
+Wissensmanagement und Bildungsmanagement,WIMA,Educational Technology,1,Master,WS 2026/27,1
