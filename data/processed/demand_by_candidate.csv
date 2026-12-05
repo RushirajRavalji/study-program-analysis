@@ -1,0 +1,15 @@
+candidate,region,proxy_subjects,proxy_quality,proxy_note,first_years_2014,first_years_2019,first_years_2024,first_years_2025,change_5y_pct,change_10y_pct,change_2025_pct,german_change_5y_pct,german_change_10y_pct,foreign_share_pct,haw_share_2025_pct
+Informatik,Deutschland,SF079 Informatik,direct,the subject itself,14653,18586,22083,21428,18.8,50.7,-3.0,-1.0,12.9,40.5,45.9
+Informatik,Bayern,SF079 Informatik,direct,the subject itself,2187,3053,4110,3355,34.6,87.9,-18.4,11.8,29.9,45.1,
+Medizininformatik,Deutschland,SF247 Medizinische Informatik,direct,the subject itself,482,629,537,600,-14.6,11.4,11.7,-33.9,-23.3,46.2,80.7
+Medizininformatik,Bayern,SF247 Medizinische Informatik,direct,the subject itself,71,211,238,231,12.8,235.2,-2.9,-46.3,5.5,75.6,
+Robotics,Deutschland,SF380 Mechatronik,partial,robotics programmes are mostly counted as Mechatronik,3308,3679,2870,2955,-22.0,-13.2,3.0,-26.1,-38.3,44.1,75.2
+Robotics,Bayern,SF380 Mechatronik,partial,robotics programmes are mostly counted as Mechatronik,835,785,762,594,-2.9,-8.7,-22.0,-16.1,-45.2,48.8,
+Energieinformatik,Deutschland,SF310 Regenerative Energien + SF316 Elektronische Energietechnik,weak,no own subject; Regenerative Energien + Elektronische Energietechnik,731,959,829,819,-13.6,13.4,-1.2,-28.3,-18.4,44.5,73.2
+Energieinformatik,Bayern,SF310 Regenerative Energien + SF316 Elektronische Energietechnik,weak,no own subject; Regenerative Energien + Elektronische Energietechnik,107,109,147,106,34.9,37.4,-27.9,41.2,-34.2,67.3,
+Data Science,Deutschland,SF312 Statistik,weak,no own subject; many Data Science programmes are counted as Informatik or Statistik,0,0,610,561,,,-8.0,,,58.9,32.3
+Data Science,Bayern,SF312 Statistik,weak,no own subject; many Data Science programmes are counted as Informatik or Statistik,0,0,243,165,,,-32.1,,,42.0,
+Cybersecurity,Deutschland,SF079 Informatik,weak,no own subject; counted inside Informatik,14653,18586,22083,21428,18.8,50.7,-3.0,-1.0,12.9,40.5,45.9
+Cybersecurity,Bayern,SF079 Informatik,weak,no own subject; counted inside Informatik,2187,3053,4110,3355,34.6,87.9,-18.4,11.8,29.9,45.1,
+Games,Deutschland,SF079 Informatik + SF121 Medieninformatik,weak,no own subject; counted as Informatik or Medieninformatik,17574,21135,24177,23483,14.4,37.6,-2.9,-4.5,3.3,39.1,47.8
+Games,Bayern,SF079 Informatik + SF121 Medieninformatik,weak,no own subject; counted as Informatik or Medieninformatik,2455,3269,4251,3440,30.0,73.2,-19.1,7.0,19.7,44.4,

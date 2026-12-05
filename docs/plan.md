@@ -22,19 +22,21 @@ gantt
 
     section Person A
     3a Destatis download and cleaning  :done,   s3a, 2026-12-02, 1d
-    2 Module inventory (timetables)    :done,   s2,  2026-12-03, 2026-12-10
-    3b Destatis analysis (notebook)    :        s3b, 2026-12-10, 2026-12-15
-    3c Benchmark programmes (intake)   :        s3c, 2026-12-15, 2026-12-18
-    6 Scoring and comparison with LLMs :crit,   s6,  2026-12-18, 2026-12-23
+    2 Module inventory (timetables)    :done,   s2,  2026-12-03, 2026-12-05
+    3b Destatis analysis               :done,   s3b, 2026-12-05, 1d
+    3c Benchmark programmes (intake)   :        s3c, 2026-12-07, 2026-12-11
+    6 Scoring and comparison with LLMs :crit,   s6,  2026-12-14, 2026-12-18
 
     section Person B
-    4 Competition (Hochschulkompass)   :done,   s4,  2026-12-03, 2026-12-12
-    5 Job market                       :        s5,  2026-12-10, 2026-12-18
-    7 Charts                           :        s7,  2026-12-18, 2026-12-24
+    4 Competition (Hochschulkompass)   :done,   s4,  2026-12-03, 2026-12-05
+    5 Job market                       :        s5,  2026-12-06, 2026-12-13
+    7 Charts                           :        s7,  2026-12-14, 2026-12-20
 
     section Break
     Christmas                          :        brk, 2026-12-24, 2026-12-28
 ```
+
+Dates moved forward on 05.12. (Steps 2 and 4 finished early).
 
 Legend: grey/dark = done, blue outline = in progress, red = critical (everything after it depends on it).
 
@@ -46,7 +48,7 @@ Legend: grey/dark = done, blue outline = in progress, red = critical (everything
 | 1 | LLM baseline (GPT-6, Claude Opus 5.5, Gemini free; 3 runs each) | both | ✅ done | `baseline` / #3, `baseline-gemini` | All 9 runs rank Cybersecurity first; web search was ON; Gemini added 05.12. |
 | 2 | Module inventory from timetable PDFs | A | ✅ done | `step2-modules` | 2a: 254 EMI modules (SS 2026 + WS 2026/27; only the "Fächer" pages are read, no lecturer names). 2b: official module handbooks of 1 benchmark programme per candidate (`data/raw/benchmarks/`), core modules paired 1:1 with EMI modules by topic → `module_reuse_summary.csv`. Keyword matching = rough measure, see limitations. PDFs stay in `data/raw/` (never commit) |
 | 3a | Destatis download + cleaning | A | ✅ done | `destatis` / #4 | Only winter semesters; summer adds ~15–20 % |
-| 3b | Destatis analysis: trends per subject, HAW share | A | ⬜ open | – | Treat Bavaria WS 2025/26 as special case (G9 gap) |
+| 3b | Destatis analysis: trends per subject, HAW share | A | ✅ done | `step3b-demand` | `src/demand_analysis.py` → `demand_by_candidate.csv`, `demand_subject_trends.csv`. Trends end WS 2024/25 (Bavaria 2025 = G9 gap). Growth in Informatik is international; German first-years flat. Candidates measured via proxy subjects |
 | 3c | Benchmark programmes: real intake numbers | A | ⬜ open | – | Accreditation reports, university reports; check robots.txt |
 | 4 | Competition: programmes in Bavaria/Germany | B | ✅ done | `step4-competition` | Hochschulkompass blocked in robots.txt → used Plan B (`studieren-studium.com` + verified public Bavarian HAWs); recorded NC & start years in `data/processed/competition_*.csv`. Fixes on `step4-fixes`: studieren-studium.com has no "robotik" page (checked 05.12.), so the Robotics counts use Mechatronik as proxy (field "Robotics (proxy: Mechatronik)"); the 2 hand-checked Robotik programmes (THI, THWS) stay "Robotics"; all hand-checked HAW rows link to the programme page (NC/start year re-checked, THD row removed); pages saved in `data/raw/competition/`, `retrieved_on` column added. `step4-links`: 5 broken links (THD, THI x3, Ansbach) replaced by the real pages and re-checked; Ansbach has no Cyber Security bachelor (closest: Datenschutz und IT-Sicherheit); THI Cybersicherheit is NC |
 | 5 | Job market per field | B | ⬜ open | – | Legitimate public source only (no app keys / impersonation) |
