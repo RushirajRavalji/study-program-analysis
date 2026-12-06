@@ -32,7 +32,7 @@ CANDIDATE_SLUGS = {
 OBERPFALZ_KEYWORDS = {"amberg", "weiden", "regensburg", "neumarkt", "cham", "schwandorf"}
 DISTANCE_PRIVATE_KEYWORDS = {"iu ", "fernstudium", "wilhelm buechner", "fom ", "akad", "macromedia", "srh ", "ism "}
 
-# Checked by hand on the programme's own page (last check 2026-12-05; all 12 links opened and checked).
+# Checked by hand on the programme's own page (last check 2026-12-05; THWS Informationssicherheit 2026-12-06).
 # start_year "" = the page does not say when the programme started (we do not guess).
 VERIFIED_PUBLIC_BAVARIA_HAWS = [
     {
@@ -78,6 +78,21 @@ VERIFIED_PUBLIC_BAVARIA_HAWS = [
         "source_type": "verified_public_haw",
         "source_url": "https://www.hs-ansbach.de/bachelor/datenschutz-und-it-sicherheit-1",
         "note": "related, not a dedicated Cybersecurity degree (data protection + IT security; Ansbach has no 'Cyber Security' bachelor)",
+    },
+    {
+        "candidate_field": "Cybersecurity",
+        "scope": "Bavaria",
+        "university": "Technische Hochschule Würzburg-Schweinfurt (THWS)",
+        "university_type": "HAW",
+        "is_private_or_distance": False,
+        "is_oberpfalz": False,
+        "program_name": "Informationssicherheit",
+        "degree": "Bachelor",
+        "nc_restricted": "no",  # page: no NC
+        "start_year": 2023,
+        "source_type": "verified_public_haw",
+        "source_url": "https://www.thws.de/en/studies-at-thws/studying-at-thws/degree-programmes/information-security/",
+        "retrieved_on": "2026-12-06",
     },
     {
         "candidate_field": "Data Science",
@@ -362,7 +377,7 @@ def main():
                 time.sleep(WAIT_SECONDS)  # be polite: pause only after a real request
 
     for row in VERIFIED_PUBLIC_BAVARIA_HAWS:
-        program_rows.append({**row, "retrieved_on": VERIFIED_ON})
+        program_rows.append({"retrieved_on": VERIFIED_ON, **row})
     programs_df = pd.DataFrame(program_rows).drop_duplicates(
         subset=["candidate_field", "university", "program_name"], keep="last"
     )

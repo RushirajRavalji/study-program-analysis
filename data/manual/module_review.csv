@@ -1,0 +1,160 @@
+candidate;module_name;covered;emi_module
+Cybersecurity;Grundlagen der Programmierung 1;yes;Programmierung 1
+Cybersecurity;Grundlagen der Programmierung 2;yes;Programmierung 2
+Cybersecurity;Einführung in die Informatik 1;yes;Informatik Grundlagen
+Cybersecurity;Einführung in die Informatik 2;yes;Algorithmen und Datenstrukturen
+Cybersecurity;Grundlagen der IT-Sicherheit;yes;Informationssicherheit
+Cybersecurity;Mathematik 1;yes;Mathematik 1
+Cybersecurity;Mathematik 2;yes;Mathematik 2
+Cybersecurity;Gesellschaftliche Verantwortung sowie Innere und Äußere Sicherheit;partly;Informationsethik und Technikphilosophie
+Cybersecurity;Software-Entwicklungsmethodik;yes;Software Engineering 1
+Cybersecurity;Sichere Systeme;no;
+Cybersecurity;Angewandte Mathematik für IT-Sicherheit;yes;Grundlagen der Codierungstheorie und Kryptologie
+Cybersecurity;Netzwerke;yes;Computernetzwerke
+Cybersecurity;Softwaresicherheit & Security Testing;no;
+Cybersecurity;Software-Design, Software-Architektur und Datenbanken;yes;Datenbanksysteme
+Cybersecurity;Web-Technologien;yes;Web-Technologies
+Cybersecurity;Protokolle der Netzsicherheit;partly;Kryptographie
+Cybersecurity;Security Architektur & Security Engineering;no;
+Cybersecurity;Recht für IT-Sicherheit und Datenschutz;no;
+Cybersecurity;Cloud-Architekturen und -Dienste;yes;BigData, Cloud & NoSQL
+Cybersecurity;Sicherheit;no;
+Cybersecurity;Incident Response und Netzwerkmonitoring;no;
+Cybersecurity;Sichere Netzwerkarchitekturen und Sicherheit vernetzter Anwendungen;no;
+Robotics;Ingenieurmathematik 1;yes;Mathematik für Ingenieure 1
+Robotics;Ingenieurmathematik 2;yes;Mathematik für Ingenieure 2
+Robotics;Grundlagen der Programmierung 1;yes;Programmierung 1
+Robotics;Grundlagen der Programmierung 2;yes;Programmierung 2
+Robotics;Technische Mechanik 1;partly;Technische Mechanik (II) (Zweitfach Mechatronik)
+Robotics;Technische Mechanik 2;partly;Maschinendynamik
+Robotics;Elektrotechnik;yes;Elektrotechnik 1
+Robotics;Sensorik;yes;Elektrische Messtechnik
+Robotics;Technische Informatik;yes;Digitaltechnik
+Robotics;Digitale Signalverarbeitung;yes;Digitale Signalverarbeitung
+Robotics;Regelungstechnik 1;yes;Einführung in die Systemtheorie und Regelungstechnik
+Robotics;Regelungstechnik 2;yes;Regelungstechnik
+Robotics;Aktorik;yes;Elektrische Maschinen und Antriebe
+Robotics;Bildverarbeitung und Maschinelles Lernen;yes;Computer Vision
+Robotics;Modellierung und Simulation;yes;Simulation dynamischer Systeme
+Robotics;Industrieroboter;yes;Robotik
+Robotics;Mobile Roboter;partly;Fahrzeugautomatisierung
+Robotics;Grundlagen der Künstlichen Intelligenz;yes;Symbolische Künstliche Intelligenz 1
+Robotics;Technik der Kommunikation und der verteilten Systeme;yes;Industrielle Kommunikationstechnik
+Robotics;Sichere Robotik;no;
+Robotics;Mensch-Roboter-Kollaboration;no;
+Games;Lineare Algebra und Analytische Geometrie;yes;Mathematik 1
+Games;IT-Systeme;yes;Grundlagen digitaler Systeme
+Games;Einführung in die Informatik;yes;Informatik Grundlagen
+Games;Modellierung und Animation 1;partly;Projekt: Animation / Motion Design
+Games;Programmieren 1;yes;Programmierung 1
+Games;Analysis;yes;Mathematik 2
+Games;Theoretische Informatik;yes;Theoretische Informatik
+Games;Game Design;no;
+Games;Gestaltung und Zeichnen;yes;Visuelle Konzeption und Skizze
+Games;Programmieren 2;yes;Programmierung 2
+Games;Algorithmen und Datenstrukturen;yes;Algorithmen und Datenstrukturen
+Games;Diskrete Mathematik für Games;partly;Mathematik 3
+Games;Datenbanken;yes;Datenbanksysteme
+Games;Computergrafik;yes;Visual Computing
+Games;Softwaretechnik 1 / Software Engineering;yes;Software Engineering 1
+Games;Human Computer Interaction / Softwaretechnik 2;yes;Mensch-Computer-Interaktion
+Games;Wahrscheinlichkeitsrechnung und Numerik;yes;Stochastik
+Games;Game Engineering;no;
+Games;Character Animation;no;
+Games;Verteilte Softwaresysteme;partly;Websysteme
+Games;KI für Games;yes;KI-Projekt Gaming
+Data Science;Mathematik 1;yes;Mathematik 1
+Data Science;Statistik;yes;Stochastik
+Data Science;Informatik für Data Science 1;yes;Informatik Grundlagen
+Data Science;Allgemeine BWL und VWL;yes;Betriebswirtschaftslehre & Innovationsmanagement
+Data Science;Mathematik 2;yes;Mathematik 2
+Data Science;Statistical Modeling;no;
+Data Science;Informatik für Data Science 2;yes;Algorithmen und Datenstrukturen
+Data Science;Statistical-Modeling-Lab;no;
+Data Science;Software-Development-Lab;yes;Software-Projekt
+Data Science;Konstruktion und Produktentwicklung;yes;Konstruktion
+Data Science;Wahrscheinlichkeitstheorie;no;
+Data Science;Applied Machine Learning;yes;Machine Learning 1
+Data Science;Data Engineering 1;yes;Data Engineering & Data Analytics
+Data Science;Machine-Learning-Lab;yes;Machine Learning 2
+Data Science;Automatisierungstechnik;yes;Automatisierungstechnik Grundlagen
+Data Science;Produktionstechnik;partly;Fertigungstechnik (Zweitfach Mechatronik)
+Data Science;Statistische Qualitätssicherung;no;
+Data Science;Practical Deep Learning;yes;Deep Computer Vision
+Data Science;Data Engineering 2;yes;BigData, Cloud & NoSQL
+Data Science;Deep-Learning-Lab;partly;Natural Language Processing & Information Retrieval
+Data Science;Business Information Systems;partly;SAP-Anwendungsentwicklung für Logistik 4.0
+Data Science;Marketing;partly;Medienmarketing
+Data Science;Optimization;no;
+Data Science;Forecasting;no;
+Data Science;Investition und Finanzierung;no;
+Data Science;Ethik und Recht in Data Science;partly;Informationsethik und Technikphilosophie
+Data Science;Industrial Internet of Things;yes;Cyberphysische Systeme 1
+Informatik;Betriebswirtschaftslehre;yes;Betriebswirtschaftslehre & Innovationsmanagement
+Informatik;Computertechnik;yes;Grundlagen digitaler Systeme
+Informatik;Nachhaltigkeit in der Informatik;partly;Informationsethik und Technikphilosophie
+Informatik;Mathematik 1;yes;Mathematik 1
+Informatik;Mathematik 2;yes;Mathematik 2
+Informatik;Programmieren 1;yes;Programmierung 1
+Informatik;Programmieren 2;yes;Programmierung 2
+Informatik;Theoretische Informatik;yes;Theoretische Informatik
+Informatik;Webtechnologien;yes;Web-Technologies
+Informatik;Kommunikationssysteme;yes;Computernetzwerke
+Informatik;Algorithmen und Datenstrukturen;yes;Algorithmen und Datenstrukturen
+Informatik;Betriebssysteme;yes;Betriebssysteme
+Informatik;Datenbanken;yes;Datenbanksysteme
+Informatik;Grundlagen der Quanteninformatik;no;
+Informatik;Numerische Mathematik;partly;Mathematik 3
+Informatik;Simulation;yes;Simulation dynamischer Systeme
+Informatik;Software Engineering;yes;Software Engineering 1
+Informatik;Statistik;yes;Stochastik
+Informatik;Computergraphik;yes;Visual Computing
+Informatik;Datawarehouse;partly;Data Engineering & Data Analytics
+Informatik;Human Computer Interaction;yes;Mensch-Computer-Interaktion
+Informatik;Informationssicherheit;yes;Informationssicherheit
+Informatik;Operations Research;no;
+Informatik;Software Entwicklung;yes;Software-Engineering 2
+Informatik;Verteilte Systeme;partly;Websysteme
+Medizininformatik;Ethik und Nachhaltigkeit;yes;Informationsethik und Technikphilosophie
+Medizininformatik;Medizinische Dokumentation;no;
+Medizininformatik;Mathematische Grundlagen;yes;Mathematik 1
+Medizininformatik;Programmieren;yes;Programmierung 1
+Medizininformatik;Theoretische Informatik;yes;Theoretische Informatik
+Medizininformatik;Einführung in die Medizin;no;
+Medizininformatik;Technische Grundlagen der Informatik;yes;Grundlagen digitaler Systeme
+Medizininformatik;Medizinische Informationssysteme;no;
+Medizininformatik;Algorithmen und Datenstrukturen;yes;Algorithmen und Datenstrukturen
+Medizininformatik;Betriebssysteme;yes;Betriebssysteme
+Medizininformatik;Kommunikationssysteme;yes;Computernetzwerke
+Medizininformatik;Medizinische Bildverarbeitung;partly;Computer Vision
+Medizininformatik;Physik;yes;Physik 1
+Medizininformatik;Angewandte Medizinische Statistik;partly;Stochastik
+Medizininformatik;Software Engineering;yes;Software Engineering 1
+Medizininformatik;Medizinrecht;no;
+Medizininformatik;Datenbanken;yes;Datenbanksysteme
+Medizininformatik;Human-Computer Interaction;yes;Mensch-Computer-Interaktion
+Medizininformatik;Angewandte Medizintechnik;no;
+Medizininformatik;Foundations of Digital Health;no;
+Medizininformatik;KI-basierte Medizinische Bildverarbeitung;partly;Deep Computer Vision
+Medizininformatik;Klinische Anwendungen;no;
+Energieinformatik;Computernetze;yes;Computernetzwerke
+Energieinformatik;Einführung in Energiesysteme und Energiewirtschaft;no;
+Energieinformatik;Grundlagen der Informatik und Programmierung;yes;Programmierung 1
+Energieinformatik;Grundlagen der Ingenieurmathematik;yes;Mathematik für Ingenieure 1
+Energieinformatik;Physik;yes;Physik 1
+Energieinformatik;Datenbanken;yes;Datenbanksysteme
+Energieinformatik;Elektrotechnik;yes;Elektrotechnik 1
+Energieinformatik;Grundlagen der Energiewandlung und -speicherung;partly;Leistungselektronik
+Energieinformatik;Höhere Mathematik;yes;Mathematik für Ingenieure 2
+Energieinformatik;Objektorientierte Programmierung;yes;Programmierung 2
+Energieinformatik;Elektrische Energietechnik;yes;Elektrische Energietechnik
+Energieinformatik;Energienetze;no;
+Energieinformatik;Mess- und Regelungstechnik;yes;Regelungstechnik
+Energieinformatik;Prozess- und Leittechnik;yes;Automatisierungstechnik Grundlagen
+Energieinformatik;Digitale Signalverarbeitung;yes;Digitale Signalverarbeitung
+Energieinformatik;Sicherheit und Zuverlässigkeit in Energienetzen;no;
+Energieinformatik;Softwaretechnik;yes;Software Engineering 1
+Energieinformatik;Wirtschaft und Recht;partly;Betriebswirtschaftslehre & Innovationsmanagement
+Energieinformatik;Kommunikations- und Nachrichtentechnik;yes;Digitale Kommunikationstechnik
+Energieinformatik;Netzintegration erneuerbarer Energieanlagen;no;
+Energieinformatik;Kommunikation für Energiesysteme;partly;Industrielle Kommunikationstechnik
