@@ -1,8 +1,8 @@
-candidate,german_change_5y_pct,proxy_quality,nc_share_pct,bavaria_bachelor_programmes,module_reuse_pct,jobs_value,score_demand,score_competition,score_fit,criteria_used,total,rank
-Cybersecurity,-1.0,weak,33.0,5.0,77,,75.0,90.0,33.3,3 of 4,66.1,1
-Informatik,-1.0,direct,100.0,70.0,92,,95.0,0.0,83.3,3 of 4,59.4,2
-Robotics,-26.1,partial,0.0,18.0,100,,30.0,40.0,100.0,3 of 4,56.7,3
-Games,-4.5,weak,0.0,7.0,86,,40.0,60.0,66.7,3 of 4,55.6,4
-Data Science,,weak,50.0,25.0,74,,80.0,20.0,16.7,3 of 4,38.9,5
-Energieinformatik,-28.3,weak,,,81,,20.0,,50.0,2 of 4,35.0,6
-Medizininformatik,-33.9,direct,0.0,5.0,64,,10.0,90.0,0.0,3 of 4,33.3,7
+candidate,german_change_5y_pct,proxy_quality,nc_share_pct,bavaria_public_programmes,module_fit_pct,jobs_value,score_demand,score_competition,score_fit,criteria_used,total,rank
+Informatik,-1.0,direct,100.0,25,84,,95.0,0.0,100.0,3 of 4,65.0,1
+Games,-4.5,weak,0.0,3,79,,40.0,83.3,66.7,3 of 4,63.3,2
+Energieinformatik,-28.3,weak,,0,74,,20.0,100.0,50.0,3 of 4,56.7,3
+Robotics,-26.1,partial,0.0,5,83,,30.0,41.7,83.3,3 of 4,51.7,4
+Cybersecurity,-1.0,weak,25.0,5,64,,75.0,41.7,16.7,3 of 4,44.5,5
+Data Science,,weak,50.0,16,65,,80.0,16.7,33.3,3 of 4,43.3,6
+Medizininformatik,-33.9,direct,0.0,4,61,,10.0,66.7,0.0,3 of 4,25.6,7

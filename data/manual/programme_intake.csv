@@ -1,0 +1,24 @@
+candidate;university;programme;measure;value;informatik_same_university;year;source_url
+Cybersecurity;Ruhr-Universität Bochum;IT-Sicherheit / Informationstechnik (B.Sc.);first-years;183;154;2025;https://einrichtungen.ruhr-uni-bochum.de/sites/einrichtungen.ruhr-uni-bochum.de/files/2025-12/Studienanfaenger_im_1FS_pro_Studiengang_0.pdf
+Cybersecurity;HS Bonn-Rhein-Sieg;Cyber Security & Privacy (B.Sc.);first-years;163;;2025;https://www.h-brs.de/de/inf/news/erfolgreicher-semesterstart-am-cybercampus-nrw-rekordzahlen-den-studiengaengen-cyber
+Cybersecurity;TH Deggendorf;Cyber Security;first-years;50;46;2022;https://www.th-deg.de/Hochschule/qualitaetsmanagement/2022-02-24_Qualit%C3%A4tsbericht_B-CY_unterzeichnet.pdf
+Cybersecurity;HS Mainz;Cyber Security Management (first cohort);first-years;31;;2025;https://www.hs-mainz.de/en/news-1/?tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=2478&cHash=64d6ca992c1870538a4776c2faea42f0
+Cybersecurity;TH Ingolstadt;Cybersicherheit;places (cap);40;44;2026;data/processed/admission_caps.csv
+Cybersecurity;HAW Kiel;Cybersicherheit (new);places (cap);30;;2026;https://idw-online.de/en/news870283
+Cybersecurity;Universität Erlangen-Nürnberg;Informatik/IT-Sicherheit (B.Sc.);all students;114;768;2025;https://www.fau.de/wp-content/uploads/sites/4/2025/11/studierende_nach_lehreinheiten.pdf
+Games;HS Kempten;Informatik - Game Engineering;all students;309;237;2019;https://www.hs-kempten.de/fileadmin/Hochschule/Ueber_uns/Jahresberichte/Jahresbericht_WiSe_2019-20_u_SoSe_2020.pdf
+Games;HTW Berlin;Game Design;places (cap);40;;2026;https://gamedesign.htw-berlin.de/bachelor/alles-auf-einen-blick/
+Games;HS Flensburg;Interactive Media & Games (new);places (cap);20;70;2025;https://backend.deqar.eu/reports/AQAS/352872_20250714_0139_akkreditierungsbericht-hs-flensburg-informatik.pdf
+Data Science;Universität Erlangen-Nürnberg;Data Science (B.Sc.);all students;145;768;2025;https://www.fau.de/wp-content/uploads/sites/4/2025/11/studierende_nach_lehreinheiten.pdf
+Data Science;OTH Regensburg;Künstliche Intelligenz und Data Science;places (cap);52;60;2026;data/processed/admission_caps.csv
+Data Science;TH Mittelhessen;Applied Data Science (new, per semester);places (cap);50;;2025;https://backend.deqar.eu/reports/ASIIN/371139_20251220_0230_akkreditierungsbericht-ar-thm-ba-ads-2025-06-27.pdf
+Robotics;TH Deggendorf;Mechatronik (40-60);first-years;50;46;2025;https://www.th-deg.de/Hochschule/qualitaetsmanagement/2025-04-15_Qualit%C3%A4tsbericht_B-MK_erweitert_unterzeichnet.pdf
+Robotics;HS Hamm-Lippstadt;Mechatronik (64 places, 39 filled);first-years;39;;2025;https://backend.deqar.eu/reports/AQAS/371237_20251220_0233_hshl_etr_mtr_wng_akkreditierungsbericht_mrz25.pdf
+Medizininformatik;TH Deggendorf;Gesundheitsinformatik (20-25);first-years;22.5;46;2021;https://www.th-deg.de/Hochschule/qualitaetsmanagement/2021-11-15_Qualit%C3%A4tsbericht_B-GI_unterschrieben.pdf
+Medizininformatik;OTH Regensburg;Medizinische Informatik;all students;199;365;2016;https://www.oth-regensburg.de/fileadmin/Bereiche/Stabsstelle_Kommunikation/Publikationen/Jahresbericht/Jahresbericht_2016.pdf
+Informatik;TH Würzburg-Schweinfurt;Informatik;first-years;140;140;2025;https://backend.deqar.eu/reports/ASIIN/395898_20260325_0954_Abschlussbericht-ASIIN_THWS-BaInf-Is_2025-06-27.pdf
+Informatik;HS Flensburg;Angewandte Informatik;first-years;88;88;2024;https://backend.deqar.eu/reports/AQAS/352872_20250714_0139_akkreditierungsbericht-hs-flensburg-informatik.pdf
+Informatik;TH Deggendorf;Angewandte Informatik/Infotronik;first-years;46;46;2026;https://www.th-deg.de/Hochschule/qualitaetsmanagement/2026-01-08_Qualit%C3%A4tsbericht_AI-B_unterzeichnet.pdf
+KI (EMI has it);TH Deggendorf;Artificial Intelligence (English);first-years;84;46;2026;https://www.th-deg.de/Hochschule/qualitaetsmanagement/2026-05-13_Qualit%C3%A4tsbericht_KI-B_AIN-B_erweitert_dual_unterz.pdf
+KI (EMI has it);TH Deggendorf;Künstliche Intelligenz;first-years;75;46;2026;https://www.th-deg.de/Hochschule/qualitaetsmanagement/2026-05-13_Qualit%C3%A4tsbericht_KI-B_AIN-B_erweitert_dual_unterz.pdf
+KI (EMI has it);TH Rosenheim;Applied Artificial Intelligence;first-years;60;;2024;https://backend.deqar.eu/reports/ASIIN/295263_20241229_0232_ar-bericht-th-rosenheim-ba-aai-ma-inf-2024.pdf

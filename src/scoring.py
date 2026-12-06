@@ -8,17 +8,21 @@ Four criteria, equal weight (25 % each):
                        b) share of the benchmark programmes in Bavaria that have an NC (more applicants than places)
                        demand = average of a) and b) (only the parts that exist for a candidate)
   jobs         Step 5  Do graduates find jobs?  -> read from data/processed/job_market.csv (see JOB_FILE)
-  competition  Step 4  How many Bachelor programmes in Bavaria already exist? Fewer = better.
+  competition  Step 4  How many PUBLIC, on-campus Bachelor programmes in Bavaria already exist? Fewer = better.
+                       Only programmes with the field in their name (competition_public.py).
   fit          Step 2  Share of the core modules of a benchmark programme that EMI already teaches (Bachelor level).
+                       Reviewed module by module (module_fit.py), not yet confirmed by EMI.
 
 Scoring by RANK, not by raw value: the best of the 7 candidates gets 100, the worst 0, the rest in between
-(ties share a rank). Reason: the raw values have very different sizes (e.g. 70 Informatik programmes vs.
+(ties share a rank). Reason: the raw values have very different sizes (e.g. 25 Informatik programmes vs.
 5 Cyber programmes) and one extreme value would squeeze all others together.
 A missing value is NOT guessed: that criterion is left out for that candidate, and the column
 "criteria_used" shows it.
 
 Sensitivity check: the total is computed again with other weights (one criterion doubled, or left out).
 If a candidate wins in (almost) all versions, the result does not depend on our choice of weights.
+Ranks also hide distances (3 vs. 4 programmes counts as much as 5 vs. 16). So the column "equal, real distances"
+repeats the equal-weight version with min-max scores: best = 100, worst = 0, the rest by their real distance.
 
 Output (data/processed/):
   scores.csv              one row per candidate: raw values, criterion scores, total, rank
@@ -53,6 +57,12 @@ def rank_score(values, higher_is_better=True):
     return (100 * (ranks - 1) / (n - 1)).round(1) if n > 1 else ranks * 0 + 50
 
 
+def distance_score(values, higher_is_better=True):
+    """Min-max: best value -> 100, worst -> 0, the rest by real distance. Only used as a test."""
+    share = 100 * (values - values.min()) / (values.max() - values.min())
+    return (share if higher_is_better else 100 - share).round(1)
+
+
 def raw_values():
     """One row per candidate with the raw numbers from Steps 2-5."""
     demand = pd.read_csv(DATA / "demand_by_candidate.csv")
@@ -63,18 +73,15 @@ def raw_values():
     verified = comp[comp["source_type"] == "verified_public_haw"]
     nc_share = verified.groupby("candidate")["nc_restricted"].apply(lambda s: round(100 * (s == "yes").mean()))
 
-    summary = pd.read_csv(DATA / "competition_summary.csv")
-    summary["candidate"] = summary["candidate_field"].replace(COMPETITION_NAMES)
-    bavaria = summary[summary["scope"] == "Bavaria"].set_index("candidate")["bachelor_count"]
-
-    reuse = pd.read_csv(DATA / "module_reuse_summary.csv").set_index("candidate")["reuse_pct_bachelor"]
+    public = pd.read_csv(DATA / "competition_public_counts.csv").set_index("candidate")["public_programmes"]
+    fit = pd.read_csv(DATA / "module_fit.csv").set_index("candidate")["fit_pct"]
 
     df = pd.DataFrame(index=pd.Index(CANDIDATES, name="candidate"))
     df["german_change_5y_pct"] = demand["german_change_5y_pct"]
     df["proxy_quality"] = demand["proxy_quality"]
     df["nc_share_pct"] = nc_share
-    df["bavaria_bachelor_programmes"] = bavaria
-    df["module_reuse_pct"] = reuse
+    df["bavaria_public_programmes"] = public
+    df["module_fit_pct"] = fit
     if JOB_FILE.exists():
         jobs = pd.read_csv(JOB_FILE).set_index("candidate")
         df["jobs_value"] = jobs["jobs_value"]
@@ -83,14 +90,14 @@ def raw_values():
     return df
 
 
-def criterion_scores(raw):
+def criterion_scores(raw, score=rank_score):
     s = pd.DataFrame(index=raw.index)
-    trend = rank_score(raw["german_change_5y_pct"])
-    nc = rank_score(raw["nc_share_pct"])
+    trend = score(raw["german_change_5y_pct"])
+    nc = score(raw["nc_share_pct"])
     s["demand"] = pd.concat([trend, nc], axis=1).mean(axis=1).round(1)   # mean of the parts that exist
-    s["jobs"] = rank_score(raw["jobs_value"])
-    s["competition"] = rank_score(raw["bavaria_bachelor_programmes"], higher_is_better=False)
-    s["fit"] = rank_score(raw["module_reuse_pct"])
+    s["jobs"] = score(raw["jobs_value"])
+    s["competition"] = score(raw["bavaria_public_programmes"], higher_is_better=False)
+    s["fit"] = score(raw["module_fit_pct"])
     return s
 
 
@@ -129,14 +136,15 @@ if __name__ == "__main__":
     sens = pd.DataFrame({name: total(scores, {k: v for k, v in w.items() if k in scores.columns})
                         .rank(ascending=False, method="min").astype(int)
                          for name, w in weight_versions().items()
-                         if any(k in scores.columns for k in w)})
-    sens = sens.T.drop_duplicates().T                       # versions that only touch a missing criterion
+                         if name == "equal" or name.split()[0 if name.endswith("x2") else 1] in scores.columns})
+    sens["equal, real distances"] = (total(criterion_scores(raw, distance_score), weights)
+                                     .rank(ascending=False, method="min").astype(int))
     sens["times_rank_1"] = (sens == 1).sum(axis=1)
     sens = sens.loc[out.index]
 
     out.to_csv(DATA / "scores.csv", encoding="utf-8")
     sens.to_csv(DATA / "scores_sensitivity.csv", encoding="utf-8")
     print(out[[c for c in out.columns if c.startswith("score_")] + ["criteria_used", "total", "rank"]].to_string())
-    print(f"\n  rank 1 in how many of {sens.shape[1] - 1} weight versions:")
-    print(sens["times_rank_1"].to_string())
+    print(f"\n  rank 1 in how many of {sens.shape[1] - 1} versions:")
+    print(sens.to_string())
     print("\n  saved scores.csv, scores_sensitivity.csv")

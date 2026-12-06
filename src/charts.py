@@ -6,7 +6,7 @@ Output: figures/*.png (150 dpi, for the report and slides)
   fig1_demand_german_index.png   German first-years per proxy subject, 2014 = 100 (Step 3b)
   fig2_informatik_origin.png     Informatik first-years: German vs. international (Step 3b)
   fig3_module_reuse.png          share of a benchmark programme EMI can already teach (Step 2)
-  fig4_competition_bavaria.png   Bachelor programmes that already exist in Bavaria (Step 4)
+  fig4_competition_bavaria.png   public Bachelor programmes that already exist in Bavaria (Step 4)
   fig5_admission_caps.png        official first-year caps of capped programmes, WS 2026/27 (Step 3c)
 
 Design rules (so the charts are readable and colour-blind safe):
@@ -128,25 +128,25 @@ def horizontal_bars(labels, values, title, subtitle, source, name, xlabel, fmt="
     finish(fig, ax, title, subtitle, source, name)
 
 
-def fig3_module_reuse():
-    r = pd.read_csv(DATA / "module_reuse_summary.csv").sort_values("reuse_pct_bachelor", ascending=False)
-    labels = [f"{c}  ({b.split(',')[1].strip()})" for c, b in zip(r["candidate"], r["benchmark"])]
-    horizontal_bars(labels, r["reuse_pct_bachelor"].tolist(),
-                    "EMI could already teach most of every candidate - Medizininformatik least",
-                    "Share of the benchmark's core modules that match an existing EMI Bachelor module",
-                    "Source: EMI timetables + official module handbooks; keyword matching, 1:1 pairing "
-                    "(src/module_reuse.py). A match is a topic match, not proof of equal content.",
-                    "fig3_module_reuse.png", "% of core modules", fmt="{:.0f} %", xmax=115)
+def fig3_module_fit():
+    r = pd.read_csv(DATA / "module_fit.csv")
+    benchmark = pd.read_csv(DATA / "module_reuse_summary.csv").set_index("candidate")["benchmark"]
+    labels = [f"{c}  ({benchmark[c].split(',')[1].strip()})" for c in r["candidate"]]
+    horizontal_bars(labels, r["fit_pct"].tolist(),
+                    "Cybersecurity needs more new modules than Informatik, Robotics or Games",
+                    "Share of a real programme's core modules that EMI already teaches in a Bachelor (partly = half)",
+                    "Source: EMI timetables + official module handbooks; own module-by-module review "
+                    "(data/manual/module_review.csv), not yet confirmed by EMI.",
+                    "fig3_module_reuse.png", "% of core modules", fmt="{:.0f} %", xmax=100)
 
 
 def fig4_competition():
-    c = pd.read_csv(DATA / "competition_summary.csv")
-    c = c[c["scope"] == "Bavaria"].sort_values("bachelor_count", ascending=False)
-    horizontal_bars(c["candidate_field"].tolist(), c["bachelor_count"].tolist(),
-                    "Few competitors in Bavaria for Cybersecurity, Medizininformatik and Games",
-                    "Bachelor programmes in Bavaria per field (all providers, incl. private and distance)",
-                    "Source: studieren-studium.com, retrieved 2026-12-05 (src/competition_analysis.py). "
-                    "No count available for Energieinformatik.",
+    c = pd.read_csv(DATA / "competition_public_counts.csv").sort_values("public_programmes", ascending=False)
+    horizontal_bars(c["candidate"].tolist(), c["public_programmes"].tolist(),
+                    "Only Informatik and Data Science are crowded in Bavaria",
+                    "Public, on-campus Bachelor programmes in Bavaria with the field in their name",
+                    "Source: studieren-studium.com, studis-online.de, university pages, December 2026 "
+                    "(src/competition_public.py). Informatik may be slightly too low: 64 of 70 directory entries could be read.",
                     "fig4_competition_bavaria.png", "Bachelor programmes")
 
 
@@ -170,6 +170,6 @@ if __name__ == "__main__":
     first = pd.read_csv(DATA / "first_year_by_subject.csv")
     fig1_demand_index(first)
     fig2_informatik_origin(first)
-    fig3_module_reuse()
+    fig3_module_fit()
     fig4_competition()
     fig5_admission_caps()

@@ -71,17 +71,17 @@ third company. One Gemini run had to be repeated because it was not independent 
 | Gemini 1/2 | Games | first-year students at OTH per year | 35–50 / 30–40 | no | 3 | |
 | Gemini 2/3 | Robotics | first-year students at OTH per year | 30–45 / 25–40 | no | 3 | |
 | Gemini 3 | Angewandte Informatik | first-year students at OTH per year | 45–70 gross, 25–40 net new | no | 3 | |
-| Claude 1/2 | (OTH total) | new students WiSe 24/25 + SoSe 25 | 1,123 + 608 | OTH annual report | 3 | |
-| Claude 3 | (OTH total) | Bachelor starters WiSe 24/25 + SoSe 25 | 853 + 458 | OTH annual report | 3 | |
-| Gemini 2 | (OTH total) | first-year students 2024/25, programs | 1,731 (= Claude's 1,123 + 608), 54 programs | OTH annual report 2024/25 | 3 | |
-| Gemini 1 | (OTH total) | first-year students, programs | 984 (349 in Amberg), 51 programs | OTH "Daten und Fakten" | 3 | |
-| Gemini 3 | (OTH total) | new students WS 2026/27 | 1,013 (331 in Amberg) | OTH press release | 3 | |
+| Claude 1/2 | (OTH total) | new students WiSe 24/25 + SoSe 25 | 1,123 + 608 | OTH annual report | 3 | correct |
+| Claude 3 | (OTH total) | Bachelor starters WiSe 24/25 + SoSe 25 | 853 + 458 | OTH annual report | 3 | correct |
+| Gemini 2 | (OTH total) | first-year students 2024/25, programs | 1,731 (= Claude's 1,123 + 608), 54 programs | OTH annual report 2024/25 | 3 | correct (whole study year, winter + summer) |
+| Gemini 1 | (OTH total) | first-year students, programs | 984 (349 in Amberg), 51 programs | OTH "Daten und Fakten" | 3 | 51 correct; 984 not confirmed: [page](https://www.oth-aw.de/hochschule/ueber-uns/profil/daten-und-fakten/) showed 974 (342 in Amberg) on 06.12.2026, data of 01.12.2026; 984 may be an older version |
+| Gemini 3 | (OTH total) | new students WS 2026/27 | 1,013 (331 in Amberg) | OTH press release | 3 | correct ([01.10.2026](https://www.oth-aw.de/hochschule/aktuelles/pressemeldungen/ueber-1000-neue-einschreibungen-zum-wintersemester/)), but includes 74 who joined a higher semester |
 | Claude 1 vs 2 | (OTH total) | number of programs at OTH | "~30 bachelors" vs "~54 programs" | no | – | inconsistent |
 | ChatGPT 1 | Industrie-4.0-Informatik | first-year students per year | 24 | HeyStudium | 3 | |
 | Claude 3 | Informatik (Germany) | first-semester students 2024, growth 2018–24 | 47,228, +16 % | Stifterverband | 3 | |
 | Gemini 3 | Informatik (Germany) | first-year students WS 2025/26 | 47,468+ | CHE | 3 | |
 | Claude 3 | (Germany) | first-years studying in home state, WiSe 25/26 | 69 % | Destatis | 3 | |
-| Claude 3 | Cybersecurity (THD) | starters per year at TH Deggendorf | ~50 | THD quality report | 3/4 | |
+| Claude 3 | Cybersecurity (THD) | starters per year at TH Deggendorf | ~50 | THD quality report | 3/4 | correct ([report of 24.02.2022](https://www.th-deg.de/Hochschule/qualitaetsmanagement/2022-02-24_Qualit%C3%A4tsbericht_B-CY_unterzeichnet.pdf)) |
 | Claude 3 | Games (Kempten) | starters per year at HS Kempten | 85 | Akkreditierungsrat | 3/4 | |
 
 ### Competition
@@ -89,7 +89,7 @@ third company. One Gemini run had to be repeated because it was not independent 
 | Model / run | Program | Claim | Number given | Source given? | Step | Verdict |
 |---|---|---|---|---|---|---|
 | ChatGPT 1 | Cybersecurity | similar bachelors in Bavaria | "at least 1" (THD) | THD | 4 | |
-| Claude 1/2/3 | Cybersecurity | similar bachelors in Bavaria | 5 / 5 / ~6 | studieren-studium | 4 | |
+| Claude 1/2/3 | Cybersecurity | similar bachelors in Bavaria | 5 / 5 / ~6 | studieren-studium | 4 | 5 correct (public, on campus) |
 | Gemini 1/2/3 | Cybersecurity | similar programs in Bavaria | 6–8 / 5–7 / 5–17 | MyGermanUniversity, studieren-studium, EduRank | 4 | |
 | ChatGPT 1/2/3 | Cybersecurity | similar programs in Germany | 90 programs at 57 unis / 54 / 24 bachelors at 21 unis | various directories | 4 | |
 | Claude 1/2/3 | Cybersecurity | similar bachelors in Germany | 28 / 24–28 / 26–28 | studieren-studium, StudySmarter | 4 | |
@@ -98,13 +98,13 @@ third company. One Gemini run had to be repeated because it was not independent 
 | ChatGPT 1 | Data Science | programs in Bavaria / Germany | 24 at 14 unis / 170 at 105 unis | StudySmarter, univillage | 4 | |
 | ChatGPT 1/3 | Robotics | similar programs in Bavaria / Germany | ≥2 or ≥4 / 28 at 20 unis | Global Admissions, baiosphere | 4 | |
 | Gemini 2/3 | Robotics | similar programs in Bavaria / Germany | 8–10 or ~9 / 67 programs at 46–48 unis or 25–35 unis | MyGermanUniversity, EduRank | 4 | |
-| Claude 2 | Informatik | bachelors in Bavaria / Germany | ~70 / 302 at 176 unis | studieren-studium, myStipendium | 4 | |
+| Claude 2 | Informatik | bachelors in Bavaria / Germany | ~70 / 302 at 176 unis | studieren-studium, myStipendium | 4 | Bavaria: 70 listed is correct, but only 25 are public general Informatik programmes |
 | Gemini 3 | Angewandte Informatik | bachelors in Bavaria / Germany | 19 / 681 at 193 unis | studieren-studium, StudySmarter | 4 | |
-| Claude 2/3 | Games | bachelors in Bavaria | ~7 (4 public) | studieren-studium | 4 | |
+| Claude 2/3 | Games | bachelors in Bavaria | ~7 (4 public) | studieren-studium | 4 | 7 listed, correct; 3 of them public, one of those (TUM) closed. With Würzburg, which the directory misses: 3 public today |
 | Gemini 1/2 | Games | programs in Bavaria / Germany | 7–9 or ~7 / 17–30+ or 25–35 | studieren-studium, StudyCheck | 4 | |
-| Gemini 1 | Games | TU München stopped its Games Engineering bachelor from WS 2025/26 | – | TUM | 4 | |
-| Claude 3 | Medizininformatik | bachelors in Bavaria / Germany | 6–7 / 25 | studieren-studium | 4 | |
-| Gemini 1 | Energieinformatik | programs in Bavaria / Germany | 2–4 / 9–15 programs at 5–10 unis | MyGermanUniversity | 4 | |
+| Gemini 1 | Games | TU München stopped its Games Engineering bachelor from WS 2025/26 | – | TUM | 4 | correct: no new students |
+| Claude 3 | Medizininformatik | bachelors in Bavaria / Germany | 6–7 / 25 | studieren-studium | 4 | Germany: correct (25); Bavaria: 5 listed (4 real Medizininformatik), not 6–7 |
+| Gemini 1 | Energieinformatik | programs in Bavaria / Germany | 2–4 / 9–15 programs at 5–10 unis | MyGermanUniversity | 4 | Bavaria: not confirmed, we found none |
 
 ### Job market
 
@@ -128,12 +128,12 @@ third company. One Gemini run had to be repeated because it was not independent 
 
 | Model / run | Program | Claim | Source given? | Step | Verdict |
 |---|---|---|---|---|---|
-| all runs | Cybersecurity | EMI already teaches information security, networks, industrial communication | OTH / DAAD pages | 2 | |
+| all runs | Cybersecurity | EMI already teaches information security, networks, industrial communication | OTH / DAAD pages | 2 | correct for these basics; most security modules are missing (fit 64 %) |
 | ChatGPT all | Data Science | EMI already teaches data analytics, ML, databases | OTH pages | 2 | |
 | Claude all, Gemini 1/2 | Games | Medieninformatik, Medienproduktion, Digital Design, KI give most modules | partly | 2 | |
 | Claude 3 | Medizininformatik | could share modules with Medizintechnik (other faculty) | BIBB | 2 (EMI only) | |
 | Gemini 1 | Energieinformatik | KI B.Sc. has a "Smart Energy & Smart Home" focus; EIT has Automatisierung und Energietechnik | OTH pages | 2 | |
-| Gemini 3 | Angewandte Informatik | "80 %+ curriculum overlap" with existing informatics programs | no | 2 | |
+| Gemini 3 | Angewandte Informatik | "80 %+ curriculum overlap" with existing informatics programs | no | 2 | plausible: 84 % (not yet confirmed by EMI) |
 | Gemini 2/3 | Robotics | Regelungstechnik, sensors, drives, "Smart Robotics & Smart Media" focus, aia institute | OTH pages | 2 | |
 
 ## 3. First observations
