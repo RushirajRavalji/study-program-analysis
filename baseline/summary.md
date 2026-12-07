@@ -128,7 +128,7 @@ third company. One Gemini run had to be repeated because it was not independent 
 
 | Model / run | Program | Claim | Source given? | Step | Verdict |
 |---|---|---|---|---|---|
-| all runs | Cybersecurity | EMI already teaches information security, networks, industrial communication | OTH / DAAD pages | 2 | correct for these basics; most security modules are missing (fit 64 %) |
+| all runs | Cybersecurity | EMI already teaches information security, networks, industrial communication | OTH / DAAD pages | 2 | correct for these basics; most security modules would be new (64 % reusable, within the allowed 40–80 %) |
 | ChatGPT all | Data Science | EMI already teaches data analytics, ML, databases | OTH pages | 2 | |
 | Claude all, Gemini 1/2 | Games | Medieninformatik, Medienproduktion, Digital Design, KI give most modules | partly | 2 | |
 | Claude 3 | Medizininformatik | could share modules with Medizintechnik (other faculty) | BIBB | 2 (EMI only) | |

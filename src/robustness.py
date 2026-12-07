@@ -10,9 +10,9 @@ Output: data/processed/robustness.csv   rank of every candidate per test
 
 import pandas as pd
 
-from scoring import DATA, PROJECT_DIR, criterion_scores, raw_values, total
+from scoring import DATA, NOT_NEW, PROJECT_DIR, criterion_scores, rank_score, raw_values, total
 
-TREND, NC, COMP, FIT = "german_change_5y_pct", "nc_share_pct", "bavaria_public_programmes", "module_fit_pct"
+TREND, NC, COMP = "german_change_5y_pct", "nc_share_pct", "bavaria_public_programmes"
 
 
 def real_programme_size():
@@ -29,11 +29,6 @@ def variants(raw):
     yield "all first-years, not only German", raw.assign(**{TREND: demand["change_5y_pct"].where(raw[TREND].notna())})
     yield "without NC data", raw.assign(**{NC: float("nan")})
     yield "demand = real programme size", raw.assign(**{TREND: real_programme_size(), NC: float("nan")})
-    keyword = pd.read_csv(DATA / "module_reuse_summary.csv").set_index("candidate")["reuse_pct_bachelor"]
-    yield "fit = old keyword matching", raw.assign(**{FIT: keyword})
-    fit = pd.read_csv(DATA / "module_fit.csv").set_index("candidate")
-    yield "fit: partly = yes", raw.assign(**{FIT: 100 * (fit["yes"] + fit["partly"]) / fit["core_modules"]})
-    yield "fit: partly = no", raw.assign(**{FIT: 100 * fit["yes"] / fit["core_modules"]})
     loose = pd.read_csv(DATA / "competition_public.csv").query("status == 'public'").groupby("directory_field").size()
     yield "competition = all public directory entries", raw.assign(**{COMP: loose.reindex(raw.index).fillna(0)})
     no_energy = raw.copy()
@@ -42,17 +37,25 @@ def variants(raw):
     no_games = raw.copy()
     no_games.loc["Games", TREND] = float("nan")
     yield "no borrowed trend for Games", no_games
-    cyber = raw.copy()
-    cyber.loc["Cybersecurity", FIT] = 80
-    yield "what if Cybersecurity fit were 80 %", cyber
+    yield "no borrowed trend for Cybersecurity, Games", raw.assign(
+        **{TREND: raw[TREND].drop(["Cybersecurity", "Games"])})
+
+
+def ranking(data, module_points=False):
+    scores = criterion_scores(data).dropna(axis=1, how="all")
+    if module_points:                     # old method (until 07.12.2026): more reusable modules = more points
+        scores["fit"] = rank_score(data["module_fit_pct"])
+    return total(scores, {c: 1 for c in scores}).rank(ascending=False, method="min").astype("Int64")
 
 
 if __name__ == "__main__":
-    ranks = {}
-    for name, data in variants(raw_values()):
-        scores = criterion_scores(data).dropna(axis=1, how="all")
-        ranks[name] = total(scores, {c: 1 for c in scores}).rank(ascending=False, method="min").astype(int)
-    out = pd.DataFrame(ranks).T.rename_axis("test")
+    everything = raw_values()
+    new = everything.drop(index=NOT_NEW)
+    ranks = {name: ranking(data) for name, data in variants(new)}
+    ranks["with Informatik in the ranking"] = ranking(everything)
+    ranks["old method: points for module reuse"] = ranking(new, module_points=True)
+    ranks["old method, with Informatik"] = ranking(everything, module_points=True)
+    out = pd.DataFrame(ranks).T[list(everything.index)].rename_axis("test")
     out.to_csv(DATA / "robustness.csv", encoding="utf-8")
     print(out.to_string())
     print("\n  programme size compared with Informatik at the same university:")

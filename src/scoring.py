@@ -1,8 +1,8 @@
-"""Step 6: score the 7 candidate programmes on the data from Steps 2-5.
+"""Step 6: score the new candidate programmes on the data from Steps 2-5.
 
 Run from the project folder (after the scripts of Steps 2-5):  python src/scoring.py
 
-Four criteria, equal weight (25 % each):
+Three criteria, equal weight (one third each):
   demand       Step 3  Are students interested?
                        a) change of GERMAN first-years 2019 -> 2024 in the proxy subject (Destatis)
                        b) share of the benchmark programmes in Bavaria that have an NC (more applicants than places)
@@ -10,12 +10,16 @@ Four criteria, equal weight (25 % each):
   jobs         Step 5  Do graduates find jobs?  -> read from data/processed/job_market.csv (see JOB_FILE)
   competition  Step 4  How many PUBLIC, on-campus Bachelor programmes in Bavaria already exist? Fewer = better.
                        Only programmes with the field in their name (competition_public.py).
-  fit          Step 2  Share of the core modules of a benchmark programme that EMI already teaches (Bachelor level).
-                       Reviewed module by module (module_fit.py), not yet confirmed by EMI.
 
-Scoring by RANK, not by raw value: the best of the 7 candidates gets 100, the worst 0, the rest in between
-(ties share a rank). Reason: the raw values have very different sizes (e.g. 25 Informatik programmes vs.
-5 Cyber programmes) and one extreme value would squeeze all others together.
+Module reuse is a CHECK, not points (changed 07.12.2026): the official project text says that reusing approx.
+40-80 % of existing EMI courses is fine, so 79 % is not better than 64 %. See reuse_check().
+
+Informatik is not ranked (changed 07.12.2026): the task asks for a NEW programme, and EMI already has several
+Informatik programmes. It stays in the data as a comparison; robustness.py tests the ranking with it.
+
+Scoring by RANK, not by raw value: the best candidate gets 100, the worst 0, the rest in between
+(ties share a rank). Reason: the raw values have very different sizes (e.g. 16 Data Science programmes vs.
+3 Games programmes) and one extreme value would squeeze all others together.
 A missing value is NOT guessed: that criterion is left out for that candidate, and the column
 "criteria_used" shows it.
 
@@ -47,7 +51,20 @@ COMPETITION_NAMES = {"Robotics (proxy: Mechatronik)": "Robotics", "Games Enginee
 #   source     (where the number comes from)
 JOB_FILE = DATA / "job_market.csv"
 
-WEIGHTS = {"demand": 0.25, "jobs": 0.25, "competition": 0.25, "fit": 0.25}
+WEIGHTS = {"demand": 1 / 3, "jobs": 1 / 3, "competition": 1 / 3}
+
+NOT_NEW = ["Informatik"]                  # shown in the data, but not ranked
+REUSE_MIN, REUSE_MAX = 40, 80             # official project text: "approx. 40%-80%"
+REUSE_TOLERANCE = 5                       # our reading of "approx."
+
+
+def reuse_check(pct):
+    """Does the share of reusable EMI modules match the official rule?"""
+    if REUSE_MIN <= pct <= REUSE_MAX:
+        return "ok"
+    if REUSE_MIN - REUSE_TOLERANCE <= pct <= REUSE_MAX + REUSE_TOLERANCE:
+        return "borderline"
+    return "outside"
 
 
 def rank_score(values, higher_is_better=True):
@@ -97,7 +114,6 @@ def criterion_scores(raw, score=rank_score):
     s["demand"] = pd.concat([trend, nc], axis=1).mean(axis=1).round(1)   # mean of the parts that exist
     s["jobs"] = score(raw["jobs_value"])
     s["competition"] = score(raw["bavaria_public_programmes"], higher_is_better=False)
-    s["fit"] = score(raw["module_fit_pct"])
     return s
 
 
@@ -120,7 +136,8 @@ def weight_versions():
 
 
 if __name__ == "__main__":
-    raw = raw_values()
+    raw = raw_values().drop(index=NOT_NEW)
+    raw.insert(raw.columns.get_loc("module_fit_pct") + 1, "reuse_check", raw["module_fit_pct"].map(reuse_check))
     scores = criterion_scores(raw)
     if scores["jobs"].isna().all():
         print(f"  NOTE: {JOB_FILE.name} not found - job market (Step 5) is left out. Result is PRELIMINARY.\n")
@@ -144,7 +161,7 @@ if __name__ == "__main__":
 
     out.to_csv(DATA / "scores.csv", encoding="utf-8")
     sens.to_csv(DATA / "scores_sensitivity.csv", encoding="utf-8")
-    print(out[[c for c in out.columns if c.startswith("score_")] + ["criteria_used", "total", "rank"]].to_string())
+    print(out[[c for c in out.columns if c.startswith("score_")] + ["reuse_check", "criteria_used", "total", "rank"]].to_string())
     print(f"\n  rank 1 in how many of {sens.shape[1] - 1} versions:")
     print(sens.to_string())
     print("\n  saved scores.csv, scores_sensitivity.csv")
