@@ -6,12 +6,12 @@ Informatik (EMI).
 **Question:** Which new Bachelor programme would attract students and fit EMI, and does public data
 support what AI chatbots recommend?
 
-**Status (06.12.2026):** preliminary. The job-market data (Step 5) is still missing.
+**Status (07.12.2026):** preliminary. The job-market data (Step 5) is still missing.
 
-**Preliminary answer:** The data does not confirm the AI answer. All 9 AI answers put Cybersecurity first;
-in our data it ranks 5th of 7 and is never first in any of our tests. Students do want Cybersecurity, but EMI
-would have to build most of the security modules from scratch. Informatik (65 points) and Games (63) are
-almost level at the top, so there is no clear winner yet.
+**Preliminary answer:** There is no clear winner yet. Games (65 points), Energieinformatik (63) and
+Cybersecurity (59) are close together. All 9 AI answers put Cybersecurity first; our data neither confirms
+nor refutes this. EMI could reuse enough of its modules for each of the three (64–79 %; the task allows
+about 40–80 %). The job-market data can decide between them.
 
 - Method, results and limitations: [docs/documentation.md](docs/documentation.md)
 - AI answers and their claims: [baseline/summary.md](baseline/summary.md)
@@ -36,7 +36,7 @@ To rebuild the data, run the scripts in this order:
 | 4 Competition | `competition_analysis.py`, `competition_public.py` | – |
 | 6 Scores, 7 Charts | `scoring.py`, `robustness.py`, `charts.py` | results of the steps above |
 
-Two tables were made by hand: `data/manual/module_review.csv` (module fit) and
+Two tables were made by hand: `data/manual/module_review.csv` (module reuse) and
 `data/manual/programme_intake.csv` (real first-year numbers).
 
 Never commit `.env` or anything in `data/raw/`.

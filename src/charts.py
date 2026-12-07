@@ -112,10 +112,13 @@ def fig2_informatik_origin(df):
            "fig2_informatik_origin.png")
 
 
-def horizontal_bars(labels, values, title, subtitle, source, name, xlabel, fmt="{:.0f}", xmax=None):
-    """One series -> one colour. Sorted, largest on top, value written at the end of each bar."""
+def horizontal_bars(labels, values, title, subtitle, source, name, xlabel, fmt="{:.0f}", xmax=None, band=None):
+    """One series -> one colour. Sorted, largest on top, value written at the end of each bar.
+    band = (from, to): grey area for an allowed range."""
     fig, ax = plt.subplots(figsize=(9, 0.55 * len(labels) + 1.8))
     y = range(len(labels))[::-1]
+    if band:
+        ax.axvspan(*band, color=GRID, zorder=0)
     ax.barh(list(y), values, color=BLUE, height=0.6, edgecolor="white", linewidth=2)
     for yi, v in zip(y, values):
         ax.text(v, yi, "  " + fmt.format(v), va="center", fontsize=9, color=TEXT)
@@ -133,11 +136,11 @@ def fig3_module_fit():
     benchmark = pd.read_csv(DATA / "module_reuse_summary.csv").set_index("candidate")["benchmark"]
     labels = [f"{c}  ({benchmark[c].split(',')[1].strip()})" for c in r["candidate"]]
     horizontal_bars(labels, r["fit_pct"].tolist(),
-                    "Cybersecurity needs more new modules than Informatik, Robotics or Games",
-                    "Share of a real programme's core modules that EMI already teaches in a Bachelor (partly = half)",
+                    "EMI could reuse enough modules for every candidate",
+                    "Share of a real programme's core modules EMI already teaches (partly = half). Grey: allowed range, about 40-80 %",
                     "Source: EMI timetables + official module handbooks; own module-by-module review "
                     "(data/manual/module_review.csv), not yet confirmed by EMI.",
-                    "fig3_module_reuse.png", "% of core modules", fmt="{:.0f} %", xmax=100)
+                    "fig3_module_reuse.png", "% of core modules", fmt="{:.0f} %", xmax=100, band=(40, 80))
 
 
 def fig4_competition():
