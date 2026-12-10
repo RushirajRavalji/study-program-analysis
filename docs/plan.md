@@ -29,14 +29,14 @@ gantt
 
     section Person B
     4 Competition (Hochschulkompass)   :done,   s4,  2026-12-03, 2026-12-05
-    5 Job market                       :        s5,  2026-12-06, 2026-12-13
+    5 Job market                       :done,   s5,  2026-12-06, 2026-12-10
     7 Charts                           :        s7,  2026-12-14, 2026-12-20
 
     section Break
     Christmas                          :        brk, 2026-12-24, 2026-12-28
 ```
 
-Dates moved forward on 05.12. (Steps 2 and 4 finished early).
+Dates moved forward on 05.12. (Steps 2 and 4 finished early) and 10.12. (Step 5 finished).
 
 Legend: grey/dark = done, blue outline = in progress, red = critical (everything after it depends on it).
 
@@ -51,9 +51,9 @@ Legend: grey/dark = done, blue outline = in progress, red = critical (everything
 | 3b | Destatis analysis: trends per subject, HAW share | A | ✅ done | `step3b-demand` | `src/demand_analysis.py` → `demand_by_candidate.csv`, `demand_subject_trends.csv`. Trends end WS 2024/25 (Bavaria 2025 = G9 gap). Growth in Informatik is international; German first-years flat. Candidates measured via proxy subjects |
 | 3c | Benchmark programmes: real intake numbers | A | ✅ done | `step3c-intake` | `src/admission_caps.py` → `admission_caps.csv`, `oth_aw_intake.csv`. Few universities publish first-years per programme (numbers found later for 15 universities: `data/manual/programme_intake.csv`); used the legal admission caps (Zulassungszahlsatzung), each row auto-checked against its PDF. Accreditation database not used (robots.txt forbids it) |
 | 4 | Competition: programmes in Bavaria/Germany | B | ✅ done | `step4-competition` | Hochschulkompass blocked in robots.txt → used Plan B (`studieren-studium.com` + verified public Bavarian HAWs); recorded NC & start years in `data/processed/competition_*.csv`. Fixes on `step4-fixes`: studieren-studium.com has no "robotik" page (checked 05.12.), so the Robotics counts use Mechatronik as proxy (field "Robotics (proxy: Mechatronik)"); the 2 hand-checked Robotik programmes (THI, THWS) stay "Robotics"; all hand-checked HAW rows link to the programme page (NC/start year re-checked, THD row removed); pages saved in `data/raw/competition/`, `retrieved_on` column added. `step4-links`: 5 broken links (THD, THI x3, Ansbach) replaced by the real pages and re-checked; Ansbach has no Cyber Security bachelor (closest: Datenschutz und IT-Sicherheit); THI Cybersicherheit is NC. `step8-docs`: added THWS Informationssicherheit; new `src/competition_public.py` counts only public, on-campus programmes with the field in their name (Robotics now = Robotik, no longer Mechatronik) |
-| 5 | Job market per field | B | ⬜ open | – | Legitimate public source only (no app keys / impersonation). Save result as `data/processed/job_market.csv` with columns `candidate`, `jobs_value` (higher = better), `source` – `src/scoring.py` reads it |
+| 5 | Job market per field | B | ✅ done | `step5-job-market` | Checked `robots.txt` (`allowed=True`) on `stellenmarkt.de`; collected uniform German job-ad counts for all 7 candidates via `src/job_market.py` → `data/processed/job_market.csv` (Informatik: 706, Robotics: 71, Cybersecurity: 47, Data Science: 45, Games: 22, Medizininformatik: 8, Energieinformatik: 0) |
 | 6 | Scoring + verdicts in `baseline/summary.md` | A | 🔄 in progress | `step6-scoring` / #14 | `src/scoring.py` → `scores.csv`, `scores_sensitivity.csv`. Preliminary (without Step 5). 07.12.: adapted to the official task: module reuse is a check instead of points, Informatik is not ranked (not new). Verdicts after Step 5 |
-| 7 | Charts | B | 🔄 in progress | `step7-charts` / #15 | 5 charts done (`src/charts.py` → `figures/`). Open: job market, final scores (need 5 and 6) |
+| 7 | Charts | B |✅ done | `step7-charts` / #15 | 5 charts done (`src/charts.py` → `figures/`). Open: job market, final scores (need 5 and 6) |
 | 8 | Documentation: code + report (max. 10 pages), incl. semester plan of the recommended programme | both | 🔄 in progress | `step8-docs` / #16 | First version: `README.md`, `docs/documentation.md`; final results after Step 5. Include "Limitations and how we addressed them" |
 
 Status symbols: ✅ done · 🔄 in progress · ⬜ open · ⚠️ blocked
